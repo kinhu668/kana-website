@@ -1,31 +1,34 @@
 import { minutes, planToday } from '../lib/session'
 import { dayOf } from '../lib/srs'
 import { unlock } from '../lib/sound'
-import { KANA } from '../lib/content'
+import { KANA, kanaById } from '../lib/content'
 import { useStore } from './app'
-import { Grid } from './Table'
+import { Grid, Legend, SECTIONS } from './Table'
 
 const isIos = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
 export const installed = () => matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone === true
 
+const show5 = (fresh: unknown[]) => (fresh.length ? 8 : 5)
+
 export function Home() {
   const store = useStore(), { cards, meta } = store, now = Date.now()
-  const plan = planToday(cards, meta.settings, now), todo = plan.reviews.length + plan.fresh.length
+  const plan = planToday(cards, meta.settings, now), todo = plan.reviews.length + plan.fresh.length + plan.writes.length
   const done = meta.lastDone > 0 && dayOf(meta.lastDone) === dayOf(now)
   const started = cards.size > 0
   const all = KANA.every((k) => cards.has(`${k.id}:read`))
   const backupDue = started && now - Math.max(meta.lastBackup, meta.started) > 14 * 86400000
-  const show = plan.fresh.length ? plan.fresh : plan.reviews.map((r) => KANA.find((k) => k.id === r.item)!).filter((k, i, a) => a.indexOf(k) === i).slice(0, 5)
+  const show = plan.fresh.length ? plan.fresh : [...plan.reviews.map((r) => kanaById.get(r.item)!), ...plan.writes].filter((k, i, a) => a.indexOf(k) === i).slice(0, show5(plan.fresh))
   return (
     <>
       <section class="today">
         <h1>今日任務</h1>
         {todo > 0 ? (
           <>
-            <p class="chars" lang="ja">{show.map((k) => <span key={k.id}>{k.kana}</span>)}</p>
+            <p class={`chars ${show.some((k) => k.kana.length > 1) ? 'small' : ''}`} lang="ja">{show.map((k) => <span key={k.id}>{k.kana}</span>)}</p>
             <p class="sum">
               {plan.reviews.length > 0 && <span>複習 <b>{plan.reviews.length}</b> 題</span>}
               {plan.fresh.length > 0 && <span>新字 <b>{plan.fresh.length}</b> 個</span>}
+              {plan.writes.length > 0 && <span>學寫 <b>{plan.writes.length}</b> 個</span>}
               <span>約 <b>{minutes(plan)}</b> 分鐘</span>
             </p>
             {plan.later > 0 && <p class="soft">先做這些就好，其餘 {plan.later} 題會分到之後幾天。</p>}
@@ -34,7 +37,7 @@ export function Home() {
         ) : (
           <>
             <p class="chars done" lang="ja"><span>いい</span></p>
-            <p class="sum"><span><span lang="ja">いい</span> 就是「很好」。今天的份做完了。</span>{all && '這十五個字都學過了，每天回來複習就好。'}</p>
+            <p class="sum"><span><span lang="ja">いい</span> 就是「很好」。今天的份做完了。</span>{all && '平假名都學過了，每天回來複習就好。'}</p>
             <a class="button big quiet" href="#/practice/more" onClick={unlock}>再練一會兒</a>
           </>
         )}
@@ -48,7 +51,15 @@ export function Home() {
         </section>
       )}
       {backupDue && <p class="notice">有兩週沒備份了。<a href="#/settings">到設定匯出一份</a>，換手機也不怕。</p>}
-      <section><h2>掌握度</h2><Grid /></section>
+      <section>
+        <h2>掌握度</h2>
+        <Grid kinds={['seion']} />
+        <Legend />
+        <ul class="counts">{SECTIONS.slice(1).map((x) => {
+          const list = KANA.filter((k) => x.kinds.includes(k.kind)), n = list.filter((k) => cards.has(`${k.id}:read`)).length
+          return <li key={x.id}><a href="#/table">{x.name}<span>學過 {n} / {list.length}</span></a></li>
+        })}</ul>
+      </section>
     </>
   )
 }

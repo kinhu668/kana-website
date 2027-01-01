@@ -225,6 +225,1714 @@
    "written": "草",
    "zh": "草",
    "level": null
+  },
+  {
+   "id": "tako",
+   "kana": "たこ",
+   "written": "蛸",
+   "zh": "章魚",
+   "level": null
+  },
+  {
+   "id": "uta",
+   "kana": "うた",
+   "written": "歌",
+   "zh": "歌",
+   "level": null
+  },
+  {
+   "id": "shita",
+   "kana": "した",
+   "written": "下",
+   "zh": "下面",
+   "level": null
+  },
+  {
+   "id": "takai",
+   "kana": "たかい",
+   "written": "高い",
+   "zh": "高、貴",
+   "level": null
+  },
+  {
+   "id": "chichi",
+   "kana": "ちち",
+   "written": "父",
+   "zh": "爸爸（說自己的）",
+   "level": null
+  },
+  {
+   "id": "kuchi",
+   "kana": "くち",
+   "written": "口",
+   "zh": "嘴巴",
+   "level": null
+  },
+  {
+   "id": "uchi",
+   "kana": "うち",
+   "written": "家",
+   "zh": "家、家裡",
+   "level": null
+  },
+  {
+   "id": "tsuki",
+   "kana": "つき",
+   "written": "月",
+   "zh": "月亮",
+   "level": null
+  },
+  {
+   "id": "kutsu",
+   "kana": "くつ",
+   "written": "靴",
+   "zh": "鞋子",
+   "level": null
+  },
+  {
+   "id": "tsukue",
+   "kana": "つくえ",
+   "written": "机",
+   "zh": "書桌",
+   "level": null
+  },
+  {
+   "id": "te",
+   "kana": "て",
+   "written": "手",
+   "zh": "手",
+   "level": null
+  },
+  {
+   "id": "chikatetsu",
+   "kana": "ちかてつ",
+   "written": "地下鉄",
+   "zh": "地鐵",
+   "level": null
+  },
+  {
+   "id": "tetsu",
+   "kana": "てつ",
+   "written": "鉄",
+   "zh": "鐵",
+   "level": null
+  },
+  {
+   "id": "toshi",
+   "kana": "とし",
+   "written": "年",
+   "zh": "年、年紀",
+   "level": null
+  },
+  {
+   "id": "oto",
+   "kana": "おと",
+   "written": "音",
+   "zh": "聲響",
+   "level": null
+  },
+  {
+   "id": "ito",
+   "kana": "いと",
+   "written": "糸",
+   "zh": "線",
+   "level": null
+  },
+  {
+   "id": "soto",
+   "kana": "そと",
+   "written": "外",
+   "zh": "外面",
+   "level": null
+  },
+  {
+   "id": "naka",
+   "kana": "なか",
+   "written": "中",
+   "zh": "裡面",
+   "level": null
+  },
+  {
+   "id": "sakana",
+   "kana": "さかな",
+   "written": "魚",
+   "zh": "魚",
+   "level": null
+  },
+  {
+   "id": "natsu",
+   "kana": "なつ",
+   "written": "夏",
+   "zh": "夏天",
+   "level": null
+  },
+  {
+   "id": "niku",
+   "kana": "にく",
+   "written": "肉",
+   "zh": "肉",
+   "level": null
+  },
+  {
+   "id": "nishi",
+   "kana": "にし",
+   "written": "西",
+   "zh": "西邊",
+   "level": null
+  },
+  {
+   "id": "kuni",
+   "kana": "くに",
+   "written": "国",
+   "zh": "國家",
+   "level": null
+  },
+  {
+   "id": "inu",
+   "kana": "いぬ",
+   "written": "犬",
+   "zh": "狗",
+   "level": null
+  },
+  {
+   "id": "nuno",
+   "kana": "ぬの",
+   "written": "布",
+   "zh": "布",
+   "level": null
+  },
+  {
+   "id": "kinu",
+   "kana": "きぬ",
+   "written": "絹",
+   "zh": "絲綢",
+   "level": null
+  },
+  {
+   "id": "neko",
+   "kana": "ねこ",
+   "written": "猫",
+   "zh": "貓",
+   "level": null
+  },
+  {
+   "id": "okane",
+   "kana": "おかね",
+   "written": "お金",
+   "zh": "錢",
+   "level": null
+  },
+  {
+   "id": "netsu",
+   "kana": "ねつ",
+   "written": "熱",
+   "zh": "發燒",
+   "level": null
+  },
+  {
+   "id": "kinoko",
+   "kana": "きのこ",
+   "written": "きのこ",
+   "zh": "菇",
+   "level": null
+  },
+  {
+   "id": "tsuno",
+   "kana": "つの",
+   "written": "角",
+   "zh": "動物的角",
+   "level": null
+  },
+  {
+   "id": "hana",
+   "kana": "はな",
+   "written": "花",
+   "zh": "花",
+   "level": null
+  },
+  {
+   "id": "hashi",
+   "kana": "はし",
+   "written": "箸",
+   "zh": "筷子",
+   "level": null
+  },
+  {
+   "id": "ha",
+   "kana": "は",
+   "written": "歯",
+   "zh": "牙齒",
+   "level": null
+  },
+  {
+   "id": "hito",
+   "kana": "ひと",
+   "written": "人",
+   "zh": "人",
+   "level": null
+  },
+  {
+   "id": "hi",
+   "kana": "ひ",
+   "written": "火",
+   "zh": "火",
+   "level": null
+  },
+  {
+   "id": "hitotsu",
+   "kana": "ひとつ",
+   "written": "一つ",
+   "zh": "一個",
+   "level": null
+  },
+  {
+   "id": "fune",
+   "kana": "ふね",
+   "written": "船",
+   "zh": "船",
+   "level": null
+  },
+  {
+   "id": "fuku",
+   "kana": "ふく",
+   "written": "服",
+   "zh": "衣服",
+   "level": null
+  },
+  {
+   "id": "futatsu",
+   "kana": "ふたつ",
+   "written": "二つ",
+   "zh": "兩個",
+   "level": null
+  },
+  {
+   "id": "heta",
+   "kana": "へた",
+   "written": "下手",
+   "zh": "做得不好",
+   "level": null
+  },
+  {
+   "id": "heso",
+   "kana": "へそ",
+   "written": "へそ",
+   "zh": "肚臍",
+   "level": null
+  },
+  {
+   "id": "hoshi",
+   "kana": "ほし",
+   "written": "星",
+   "zh": "星星",
+   "level": null
+  },
+  {
+   "id": "hosoi",
+   "kana": "ほそい",
+   "written": "細い",
+   "zh": "細",
+   "level": null
+  },
+  {
+   "id": "hone",
+   "kana": "ほね",
+   "written": "骨",
+   "zh": "骨頭",
+   "level": null
+  },
+  {
+   "id": "machi",
+   "kana": "まち",
+   "written": "町",
+   "zh": "城鎮",
+   "level": null
+  },
+  {
+   "id": "ima",
+   "kana": "いま",
+   "written": "今",
+   "zh": "現在",
+   "level": null
+  },
+  {
+   "id": "uma",
+   "kana": "うま",
+   "written": "馬",
+   "zh": "馬",
+   "level": null
+  },
+  {
+   "id": "mise",
+   "kana": "みせ",
+   "written": "店",
+   "zh": "商店",
+   "level": null
+  },
+  {
+   "id": "michi",
+   "kana": "みち",
+   "written": "道",
+   "zh": "路",
+   "level": null
+  },
+  {
+   "id": "umi",
+   "kana": "うみ",
+   "written": "海",
+   "zh": "海",
+   "level": null
+  },
+  {
+   "id": "mimi",
+   "kana": "みみ",
+   "written": "耳",
+   "zh": "耳朵",
+   "level": null
+  },
+  {
+   "id": "mushi",
+   "kana": "むし",
+   "written": "虫",
+   "zh": "蟲",
+   "level": null
+  },
+  {
+   "id": "musuko",
+   "kana": "むすこ",
+   "written": "息子",
+   "zh": "兒子",
+   "level": null
+  },
+  {
+   "id": "samui",
+   "kana": "さむい",
+   "written": "寒い",
+   "zh": "（天氣）冷",
+   "level": null
+  },
+  {
+   "id": "me",
+   "kana": "め",
+   "written": "目",
+   "zh": "眼睛",
+   "level": null
+  },
+  {
+   "id": "ame",
+   "kana": "あめ",
+   "written": "雨",
+   "zh": "雨",
+   "level": null
+  },
+  {
+   "id": "tsumetai",
+   "kana": "つめたい",
+   "written": "冷たい",
+   "zh": "冰涼",
+   "level": null
+  },
+  {
+   "id": "mochi",
+   "kana": "もち",
+   "written": "餅",
+   "zh": "年糕",
+   "level": null
+  },
+  {
+   "id": "momo",
+   "kana": "もも",
+   "written": "桃",
+   "zh": "桃子",
+   "level": null
+  },
+  {
+   "id": "kumo",
+   "kana": "くも",
+   "written": "雲",
+   "zh": "雲",
+   "level": null
+  },
+  {
+   "id": "yama",
+   "kana": "やま",
+   "written": "山",
+   "zh": "山",
+   "level": null
+  },
+  {
+   "id": "yasui",
+   "kana": "やすい",
+   "written": "安い",
+   "zh": "便宜",
+   "level": null
+  },
+  {
+   "id": "heya",
+   "kana": "へや",
+   "written": "部屋",
+   "zh": "房間",
+   "level": null
+  },
+  {
+   "id": "yuki",
+   "kana": "ゆき",
+   "written": "雪",
+   "zh": "雪",
+   "level": null
+  },
+  {
+   "id": "fuyu",
+   "kana": "ふゆ",
+   "written": "冬",
+   "zh": "冬天",
+   "level": null
+  },
+  {
+   "id": "yume",
+   "kana": "ゆめ",
+   "written": "夢",
+   "zh": "夢",
+   "level": null
+  },
+  {
+   "id": "yomu",
+   "kana": "よむ",
+   "written": "読む",
+   "zh": "讀",
+   "level": null
+  },
+  {
+   "id": "yoko",
+   "kana": "よこ",
+   "written": "横",
+   "zh": "旁邊",
+   "level": null
+  },
+  {
+   "id": "tsuyoi",
+   "kana": "つよい",
+   "written": "強い",
+   "zh": "強",
+   "level": null
+  },
+  {
+   "id": "sakura",
+   "kana": "さくら",
+   "written": "桜",
+   "zh": "櫻花",
+   "level": null
+  },
+  {
+   "id": "tora",
+   "kana": "とら",
+   "written": "虎",
+   "zh": "老虎",
+   "level": null
+  },
+  {
+   "id": "sora",
+   "kana": "そら",
+   "written": "空",
+   "zh": "天空",
+   "level": null
+  },
+  {
+   "id": "tori",
+   "kana": "とり",
+   "written": "鳥",
+   "zh": "鳥",
+   "level": null
+  },
+  {
+   "id": "risu",
+   "kana": "りす",
+   "written": "りす",
+   "zh": "松鼠",
+   "level": null
+  },
+  {
+   "id": "ari",
+   "kana": "あり",
+   "written": "蟻",
+   "zh": "螞蟻",
+   "level": null
+  },
+  {
+   "id": "haru",
+   "kana": "はる",
+   "written": "春",
+   "zh": "春天",
+   "level": null
+  },
+  {
+   "id": "yoru",
+   "kana": "よる",
+   "written": "夜",
+   "zh": "晚上",
+   "level": null
+  },
+  {
+   "id": "kuruma",
+   "kana": "くるま",
+   "written": "車",
+   "zh": "汽車",
+   "level": null
+  },
+  {
+   "id": "kore",
+   "kana": "これ",
+   "written": "これ",
+   "zh": "這個",
+   "level": null
+  },
+  {
+   "id": "rekishi",
+   "kana": "れきし",
+   "written": "歴史",
+   "zh": "歷史",
+   "level": null
+  },
+  {
+   "id": "shiroi",
+   "kana": "しろい",
+   "written": "白い",
+   "zh": "白色的",
+   "level": null
+  },
+  {
+   "id": "iro",
+   "kana": "いろ",
+   "written": "色",
+   "zh": "顏色",
+   "level": null
+  },
+  {
+   "id": "roku",
+   "kana": "ろく",
+   "written": "六",
+   "zh": "六",
+   "level": null
+  },
+  {
+   "id": "watashi",
+   "kana": "わたし",
+   "written": "私",
+   "zh": "我",
+   "level": null
+  },
+  {
+   "id": "kawa",
+   "kana": "かわ",
+   "written": "川",
+   "zh": "河",
+   "level": null
+  },
+  {
+   "id": "warui",
+   "kana": "わるい",
+   "written": "悪い",
+   "zh": "壞、不好",
+   "level": null
+  },
+  {
+   "id": "teoarau",
+   "kana": "てをあらう",
+   "written": "手を洗う",
+   "zh": "洗手",
+   "level": null
+  },
+  {
+   "id": "honoyomu",
+   "kana": "ほんをよむ",
+   "written": "本を読む",
+   "zh": "看書",
+   "level": null
+  },
+  {
+   "id": "hon",
+   "kana": "ほん",
+   "written": "本",
+   "zh": "書",
+   "level": null
+  },
+  {
+   "id": "nihon",
+   "kana": "にほん",
+   "written": "日本",
+   "zh": "日本",
+   "level": null
+  },
+  {
+   "id": "mikan",
+   "kana": "みかん",
+   "written": "みかん",
+   "zh": "橘子",
+   "level": null
+  },
+  {
+   "id": "kagami",
+   "kana": "かがみ",
+   "written": "鏡",
+   "zh": "鏡子",
+   "level": null
+  },
+  {
+   "id": "nagai",
+   "kana": "ながい",
+   "written": "長い",
+   "zh": "長",
+   "level": null
+  },
+  {
+   "id": "kagi",
+   "kana": "かぎ",
+   "written": "鍵",
+   "zh": "鑰匙",
+   "level": null
+  },
+  {
+   "id": "migi",
+   "kana": "みぎ",
+   "written": "右",
+   "zh": "右邊",
+   "level": null
+  },
+  {
+   "id": "gin",
+   "kana": "ぎん",
+   "written": "銀",
+   "zh": "銀",
+   "level": null
+  },
+  {
+   "id": "kagu",
+   "kana": "かぐ",
+   "written": "家具",
+   "zh": "家具",
+   "level": null
+  },
+  {
+   "id": "sugu",
+   "kana": "すぐ",
+   "written": "すぐ",
+   "zh": "馬上",
+   "level": null
+  },
+  {
+   "id": "guai",
+   "kana": "ぐあい",
+   "written": "具合",
+   "zh": "身體狀況",
+   "level": null
+  },
+  {
+   "id": "genki",
+   "kana": "げんき",
+   "written": "元気",
+   "zh": "有精神",
+   "level": null
+  },
+  {
+   "id": "hige",
+   "kana": "ひげ",
+   "written": "ひげ",
+   "zh": "鬍子",
+   "level": null
+  },
+  {
+   "id": "kage",
+   "kana": "かげ",
+   "written": "影",
+   "zh": "影子",
+   "level": null
+  },
+  {
+   "id": "gohan",
+   "kana": "ごはん",
+   "written": "ご飯",
+   "zh": "飯",
+   "level": null
+  },
+  {
+   "id": "gogo",
+   "kana": "ごご",
+   "written": "午後",
+   "zh": "下午",
+   "level": null
+  },
+  {
+   "id": "ringo",
+   "kana": "りんご",
+   "written": "りんご",
+   "zh": "蘋果",
+   "level": null
+  },
+  {
+   "id": "hiza",
+   "kana": "ひざ",
+   "written": "膝",
+   "zh": "膝蓋",
+   "level": null
+  },
+  {
+   "id": "haizara",
+   "kana": "はいざら",
+   "written": "灰皿",
+   "zh": "菸灰缸",
+   "level": null
+  },
+  {
+   "id": "zaru",
+   "kana": "ざる",
+   "written": "ざる",
+   "zh": "竹簍",
+   "level": null
+  },
+  {
+   "id": "jikan",
+   "kana": "じかん",
+   "written": "時間",
+   "zh": "時間",
+   "level": null
+  },
+  {
+   "id": "hitsuji",
+   "kana": "ひつじ",
+   "written": "羊",
+   "zh": "羊",
+   "level": null
+  },
+  {
+   "id": "kaji",
+   "kana": "かじ",
+   "written": "火事",
+   "zh": "火災",
+   "level": null
+  },
+  {
+   "id": "mizu",
+   "kana": "みず",
+   "written": "水",
+   "zh": "水",
+   "level": null
+  },
+  {
+   "id": "chizu",
+   "kana": "ちず",
+   "written": "地図",
+   "zh": "地圖",
+   "level": null
+  },
+  {
+   "id": "suzushii",
+   "kana": "すずしい",
+   "written": "涼しい",
+   "zh": "涼爽",
+   "level": null
+  },
+  {
+   "id": "kaze",
+   "kana": "かぜ",
+   "written": "風",
+   "zh": "風",
+   "level": null
+  },
+  {
+   "id": "zehi",
+   "kana": "ぜひ",
+   "written": "ぜひ",
+   "zh": "一定、務必",
+   "level": null
+  },
+  {
+   "id": "kazoku",
+   "kana": "かぞく",
+   "written": "家族",
+   "zh": "家人",
+   "level": null
+  },
+  {
+   "id": "nazo",
+   "kana": "なぞ",
+   "written": "謎",
+   "zh": "謎",
+   "level": null
+  },
+  {
+   "id": "karada",
+   "kana": "からだ",
+   "written": "体",
+   "zh": "身體",
+   "level": null
+  },
+  {
+   "id": "dare",
+   "kana": "だれ",
+   "written": "誰",
+   "zh": "誰",
+   "level": null
+  },
+  {
+   "id": "tomodachi",
+   "kana": "ともだち",
+   "written": "友達",
+   "zh": "朋友",
+   "level": null
+  },
+  {
+   "id": "hanaji",
+   "kana": "はなぢ",
+   "written": "鼻血",
+   "zh": "鼻血",
+   "level": null
+  },
+  {
+   "id": "chijimu",
+   "kana": "ちぢむ",
+   "written": "縮む",
+   "zh": "縮小",
+   "level": null
+  },
+  {
+   "id": "tsuzuku",
+   "kana": "つづく",
+   "written": "続く",
+   "zh": "繼續",
+   "level": null
+  },
+  {
+   "id": "tetsuzuki",
+   "kana": "てつづき",
+   "written": "手続き",
+   "zh": "手續",
+   "level": null
+  },
+  {
+   "id": "kizuku",
+   "kana": "きづく",
+   "written": "気づく",
+   "zh": "發覺",
+   "level": null
+  },
+  {
+   "id": "denwa",
+   "kana": "でんわ",
+   "written": "電話",
+   "zh": "電話",
+   "level": null
+  },
+  {
+   "id": "denki",
+   "kana": "でんき",
+   "written": "電気",
+   "zh": "電、電燈",
+   "level": null
+  },
+  {
+   "id": "ude",
+   "kana": "うで",
+   "written": "腕",
+   "zh": "手臂",
+   "level": null
+  },
+  {
+   "id": "kodomo",
+   "kana": "こども",
+   "written": "子供",
+   "zh": "小孩",
+   "level": null
+  },
+  {
+   "id": "mado",
+   "kana": "まど",
+   "written": "窓",
+   "zh": "窗戶",
+   "level": null
+  },
+  {
+   "id": "doko",
+   "kana": "どこ",
+   "written": "どこ",
+   "zh": "哪裡",
+   "level": null
+  },
+  {
+   "id": "kaban",
+   "kana": "かばん",
+   "written": "かばん",
+   "zh": "包包",
+   "level": null
+  },
+  {
+   "id": "kotoba",
+   "kana": "ことば",
+   "written": "言葉",
+   "zh": "話、詞語",
+   "level": null
+  },
+  {
+   "id": "soba",
+   "kana": "そば",
+   "written": "そば",
+   "zh": "蕎麥麵",
+   "level": null
+  },
+  {
+   "id": "ebi",
+   "kana": "えび",
+   "written": "えび",
+   "zh": "蝦",
+   "level": null
+  },
+  {
+   "id": "yubi",
+   "kana": "ゆび",
+   "written": "指",
+   "zh": "手指",
+   "level": null
+  },
+  {
+   "id": "kubi",
+   "kana": "くび",
+   "written": "首",
+   "zh": "脖子",
+   "level": null
+  },
+  {
+   "id": "buta",
+   "kana": "ぶた",
+   "written": "豚",
+   "zh": "豬",
+   "level": null
+  },
+  {
+   "id": "shinbun",
+   "kana": "しんぶん",
+   "written": "新聞",
+   "zh": "報紙",
+   "level": null
+  },
+  {
+   "id": "zenbu",
+   "kana": "ぜんぶ",
+   "written": "全部",
+   "zh": "全部",
+   "level": null
+  },
+  {
+   "id": "taberu",
+   "kana": "たべる",
+   "written": "食べる",
+   "zh": "吃",
+   "level": null
+  },
+  {
+   "id": "kabe",
+   "kana": "かべ",
+   "written": "壁",
+   "zh": "牆壁",
+   "level": null
+  },
+  {
+   "id": "benri",
+   "kana": "べんり",
+   "written": "便利",
+   "zh": "方便",
+   "level": null
+  },
+  {
+   "id": "boku",
+   "kana": "ぼく",
+   "written": "僕",
+   "zh": "我（男性自稱）",
+   "level": null
+  },
+  {
+   "id": "noboru",
+   "kana": "のぼる",
+   "written": "登る",
+   "zh": "爬、登",
+   "level": null
+  },
+  {
+   "id": "tsubo",
+   "kana": "つぼ",
+   "written": "壺",
+   "zh": "壺、罐子",
+   "level": null
+  },
+  {
+   "id": "kanpai",
+   "kana": "かんぱい",
+   "written": "乾杯",
+   "zh": "乾杯",
+   "level": null
+  },
+  {
+   "id": "shinpai",
+   "kana": "しんぱい",
+   "written": "心配",
+   "zh": "擔心",
+   "level": null
+  },
+  {
+   "id": "senpai",
+   "kana": "せんぱい",
+   "written": "先輩",
+   "zh": "學長、前輩",
+   "level": null
+  },
+  {
+   "id": "enpitsu",
+   "kana": "えんぴつ",
+   "written": "鉛筆",
+   "zh": "鉛筆",
+   "level": null
+  },
+  {
+   "id": "pikapika",
+   "kana": "ぴかぴか",
+   "written": "ぴかぴか",
+   "zh": "亮晶晶",
+   "level": null
+  },
+  {
+   "id": "tenpura",
+   "kana": "てんぷら",
+   "written": "天ぷら",
+   "zh": "天婦羅",
+   "level": null
+  },
+  {
+   "id": "onpu",
+   "kana": "おんぷ",
+   "written": "音符",
+   "zh": "音符",
+   "level": null
+  },
+  {
+   "id": "perapera",
+   "kana": "ぺらぺら",
+   "written": "ぺらぺら",
+   "zh": "（外語）流利",
+   "level": null
+  },
+  {
+   "id": "pekopeko",
+   "kana": "ぺこぺこ",
+   "written": "ぺこぺこ",
+   "zh": "肚子很餓",
+   "level": null
+  },
+  {
+   "id": "sanpo",
+   "kana": "さんぽ",
+   "written": "散歩",
+   "zh": "散步",
+   "level": null
+  },
+  {
+   "id": "tanpopo",
+   "kana": "たんぽぽ",
+   "written": "たんぽぽ",
+   "zh": "蒲公英",
+   "level": null
+  },
+  {
+   "id": "zasshi",
+   "kana": "ざっし",
+   "written": "雑誌",
+   "zh": "雜誌",
+   "level": null
+  },
+  {
+   "id": "kippu",
+   "kana": "きっぷ",
+   "written": "切符",
+   "zh": "車票",
+   "level": null
+  },
+  {
+   "id": "kekkon",
+   "kana": "けっこん",
+   "written": "結婚",
+   "zh": "結婚",
+   "level": null
+  },
+  {
+   "id": "ippai",
+   "kana": "いっぱい",
+   "written": "いっぱい",
+   "zh": "很多、滿滿的",
+   "level": null
+  },
+  {
+   "id": "motto",
+   "kana": "もっと",
+   "written": "もっと",
+   "zh": "更、再多一點",
+   "level": null
+  },
+  {
+   "id": "okaasan",
+   "kana": "おかあさん",
+   "written": "お母さん",
+   "zh": "媽媽",
+   "level": null
+  },
+  {
+   "id": "oniisan",
+   "kana": "おにいさん",
+   "written": "お兄さん",
+   "zh": "哥哥",
+   "level": null
+  },
+  {
+   "id": "suuji",
+   "kana": "すうじ",
+   "written": "数字",
+   "zh": "數字",
+   "level": null
+  },
+  {
+   "id": "yuuki",
+   "kana": "ゆうき",
+   "written": "勇気",
+   "zh": "勇氣",
+   "level": null
+  },
+  {
+   "id": "sensei",
+   "kana": "せんせい",
+   "written": "先生",
+   "zh": "老師",
+   "level": null
+  },
+  {
+   "id": "tokei",
+   "kana": "とけい",
+   "written": "時計",
+   "zh": "鐘、手錶",
+   "level": null
+  },
+  {
+   "id": "keisatsu",
+   "kana": "けいさつ",
+   "written": "警察",
+   "zh": "警察",
+   "level": null
+  },
+  {
+   "id": "tooi",
+   "kana": "とおい",
+   "written": "遠い",
+   "zh": "遠",
+   "level": null
+  },
+  {
+   "id": "koori",
+   "kana": "こおり",
+   "written": "氷",
+   "zh": "冰",
+   "level": null
+  },
+  {
+   "id": "otousan",
+   "kana": "おとうさん",
+   "written": "お父さん",
+   "zh": "爸爸",
+   "level": null
+  },
+  {
+   "id": "gakkou",
+   "kana": "がっこう",
+   "written": "学校",
+   "zh": "學校",
+   "level": null
+  },
+  {
+   "id": "hikouki",
+   "kana": "ひこうき",
+   "written": "飛行機",
+   "zh": "飛機",
+   "level": null
+  },
+  {
+   "id": "arigatou",
+   "kana": "ありがとう",
+   "written": "ありがとう",
+   "zh": "謝謝",
+   "level": null
+  },
+  {
+   "id": "oishii",
+   "kana": "おいしい",
+   "written": "おいしい",
+   "zh": "好吃",
+   "level": null
+  },
+  {
+   "id": "kyaku",
+   "kana": "きゃく",
+   "written": "客",
+   "zh": "客人",
+   "level": null
+  },
+  {
+   "id": "okyakusan",
+   "kana": "おきゃくさん",
+   "written": "お客さん",
+   "zh": "客人（客氣）",
+   "level": null
+  },
+  {
+   "id": "kyuuri",
+   "kana": "きゅうり",
+   "written": "きゅうり",
+   "zh": "黃瓜",
+   "level": null
+  },
+  {
+   "id": "yakyuu",
+   "kana": "やきゅう",
+   "written": "野球",
+   "zh": "棒球",
+   "level": null
+  },
+  {
+   "id": "kyou",
+   "kana": "きょう",
+   "written": "今日",
+   "zh": "今天",
+   "level": null
+  },
+  {
+   "id": "toukyou",
+   "kana": "とうきょう",
+   "written": "東京",
+   "zh": "東京",
+   "level": null
+  },
+  {
+   "id": "kyonen",
+   "kana": "きょねん",
+   "written": "去年",
+   "zh": "去年",
+   "level": null
+  },
+  {
+   "id": "shashin",
+   "kana": "しゃしん",
+   "written": "写真",
+   "zh": "照片",
+   "level": null
+  },
+  {
+   "id": "densha",
+   "kana": "でんしゃ",
+   "written": "電車",
+   "zh": "電車",
+   "level": null
+  },
+  {
+   "id": "isha",
+   "kana": "いしゃ",
+   "written": "医者",
+   "zh": "醫生",
+   "level": null
+  },
+  {
+   "id": "shukudai",
+   "kana": "しゅくだい",
+   "written": "宿題",
+   "zh": "作業",
+   "level": null
+  },
+  {
+   "id": "shumi",
+   "kana": "しゅみ",
+   "written": "趣味",
+   "zh": "興趣、愛好",
+   "level": null
+  },
+  {
+   "id": "kashu",
+   "kana": "かしゅ",
+   "written": "歌手",
+   "zh": "歌手",
+   "level": null
+  },
+  {
+   "id": "shokudou",
+   "kana": "しょくどう",
+   "written": "食堂",
+   "zh": "食堂",
+   "level": null
+  },
+  {
+   "id": "basho",
+   "kana": "ばしょ",
+   "written": "場所",
+   "zh": "地方",
+   "level": null
+  },
+  {
+   "id": "jisho",
+   "kana": "じしょ",
+   "written": "辞書",
+   "zh": "字典",
+   "level": null
+  },
+  {
+   "id": "ocha",
+   "kana": "おちゃ",
+   "written": "お茶",
+   "zh": "茶",
+   "level": null
+  },
+  {
+   "id": "chawan",
+   "kana": "ちゃわん",
+   "written": "茶碗",
+   "zh": "飯碗",
+   "level": null
+  },
+  {
+   "id": "akachan",
+   "kana": "あかちゃん",
+   "written": "赤ちゃん",
+   "zh": "嬰兒",
+   "level": null
+  },
+  {
+   "id": "chuui",
+   "kana": "ちゅうい",
+   "written": "注意",
+   "zh": "注意",
+   "level": null
+  },
+  {
+   "id": "chuugoku",
+   "kana": "ちゅうごく",
+   "written": "中国",
+   "zh": "中國",
+   "level": null
+  },
+  {
+   "id": "chuumon",
+   "kana": "ちゅうもん",
+   "written": "注文",
+   "zh": "點餐、訂購",
+   "level": null
+  },
+  {
+   "id": "chotto",
+   "kana": "ちょっと",
+   "written": "ちょっと",
+   "zh": "一下、有點",
+   "level": null
+  },
+  {
+   "id": "chokin",
+   "kana": "ちょきん",
+   "written": "貯金",
+   "zh": "存錢",
+   "level": null
+  },
+  {
+   "id": "konnyaku",
+   "kana": "こんにゃく",
+   "written": "こんにゃく",
+   "zh": "蒟蒻",
+   "level": null
+  },
+  {
+   "id": "nyanko",
+   "kana": "にゃんこ",
+   "written": "にゃんこ",
+   "zh": "貓咪",
+   "level": null
+  },
+  {
+   "id": "nyuugaku",
+   "kana": "にゅうがく",
+   "written": "入学",
+   "zh": "入學",
+   "level": null
+  },
+  {
+   "id": "nyuuin",
+   "kana": "にゅういん",
+   "written": "入院",
+   "zh": "住院",
+   "level": null
+  },
+  {
+   "id": "nyoubou",
+   "kana": "にょうぼう",
+   "written": "女房",
+   "zh": "老婆",
+   "level": null
+  },
+  {
+   "id": "tennyo",
+   "kana": "てんにょ",
+   "written": "天女",
+   "zh": "仙女",
+   "level": null
+  },
+  {
+   "id": "hyaku",
+   "kana": "ひゃく",
+   "written": "百",
+   "zh": "一百",
+   "level": null
+  },
+  {
+   "id": "hyakkaten",
+   "kana": "ひゃっかてん",
+   "written": "百貨店",
+   "zh": "百貨公司",
+   "level": null
+  },
+  {
+   "id": "hyuuhyuu",
+   "kana": "ひゅうひゅう",
+   "written": "ひゅうひゅう",
+   "zh": "風呼呼地吹",
+   "level": null
+  },
+  {
+   "id": "mokuhyou",
+   "kana": "もくひょう",
+   "written": "目標",
+   "zh": "目標",
+   "level": null
+  },
+  {
+   "id": "hyoushi",
+   "kana": "ひょうし",
+   "written": "表紙",
+   "zh": "封面",
+   "level": null
+  },
+  {
+   "id": "myaku",
+   "kana": "みゃく",
+   "written": "脈",
+   "zh": "脈搏",
+   "level": null
+  },
+  {
+   "id": "sanmyaku",
+   "kana": "さんみゃく",
+   "written": "山脈",
+   "zh": "山脈",
+   "level": null
+  },
+  {
+   "id": "myouji",
+   "kana": "みょうじ",
+   "written": "名字",
+   "zh": "姓",
+   "level": null
+  },
+  {
+   "id": "myou",
+   "kana": "みょう",
+   "written": "妙",
+   "zh": "奇怪、微妙",
+   "level": null
+  },
+  {
+   "id": "ryakugo",
+   "kana": "りゃくご",
+   "written": "略語",
+   "zh": "縮寫",
+   "level": null
+  },
+  {
+   "id": "ryakuzu",
+   "kana": "りゃくず",
+   "written": "略図",
+   "zh": "簡圖",
+   "level": null
+  },
+  {
+   "id": "ryuugaku",
+   "kana": "りゅうがく",
+   "written": "留学",
+   "zh": "留學",
+   "level": null
+  },
+  {
+   "id": "ryuu",
+   "kana": "りゅう",
+   "written": "竜",
+   "zh": "龍",
+   "level": null
+  },
+  {
+   "id": "ryokou",
+   "kana": "りょこう",
+   "written": "旅行",
+   "zh": "旅行",
+   "level": null
+  },
+  {
+   "id": "ryouri",
+   "kana": "りょうり",
+   "written": "料理",
+   "zh": "菜、做菜",
+   "level": null
+  },
+  {
+   "id": "gyaku",
+   "kana": "ぎゃく",
+   "written": "逆",
+   "zh": "相反",
+   "level": null
+  },
+  {
+   "id": "gyakuten",
+   "kana": "ぎゃくてん",
+   "written": "逆転",
+   "zh": "逆轉",
+   "level": null
+  },
+  {
+   "id": "gyuuniku",
+   "kana": "ぎゅうにく",
+   "written": "牛肉",
+   "zh": "牛肉",
+   "level": null
+  },
+  {
+   "id": "gyuunyuu",
+   "kana": "ぎゅうにゅう",
+   "written": "牛乳",
+   "zh": "牛奶",
+   "level": null
+  },
+  {
+   "id": "gyouza",
+   "kana": "ぎょうざ",
+   "written": "ぎょうざ",
+   "zh": "煎餃",
+   "level": null
+  },
+  {
+   "id": "kingyo",
+   "kana": "きんぎょ",
+   "written": "金魚",
+   "zh": "金魚",
+   "level": null
+  },
+  {
+   "id": "jinja",
+   "kana": "じんじゃ",
+   "written": "神社",
+   "zh": "神社",
+   "level": null
+  },
+  {
+   "id": "jama",
+   "kana": "じゃま",
+   "written": "邪魔",
+   "zh": "妨礙、打擾",
+   "level": null
+  },
+  {
+   "id": "juu",
+   "kana": "じゅう",
+   "written": "十",
+   "zh": "十",
+   "level": null
+  },
+  {
+   "id": "jugyou",
+   "kana": "じゅぎょう",
+   "written": "授業",
+   "zh": "上課",
+   "level": null
+  },
+  {
+   "id": "jouzu",
+   "kana": "じょうず",
+   "written": "上手",
+   "zh": "做得好",
+   "level": null
+  },
+  {
+   "id": "kanojo",
+   "kana": "かのじょ",
+   "written": "彼女",
+   "zh": "她、女朋友",
+   "level": null
+  },
+  {
+   "id": "byakuya",
+   "kana": "びゃくや",
+   "written": "白夜",
+   "zh": "永晝",
+   "level": null
+  },
+  {
+   "id": "byuubyuu",
+   "kana": "びゅうびゅう",
+   "written": "びゅうびゅう",
+   "zh": "風猛烈地吹",
+   "level": null
+  },
+  {
+   "id": "byouin",
+   "kana": "びょういん",
+   "written": "病院",
+   "zh": "醫院",
+   "level": null
+  },
+  {
+   "id": "byouki",
+   "kana": "びょうき",
+   "written": "病気",
+   "zh": "生病",
+   "level": null
+  },
+  {
+   "id": "happyaku",
+   "kana": "はっぴゃく",
+   "written": "八百",
+   "zh": "八百",
+   "level": null
+  },
+  {
+   "id": "roppyaku",
+   "kana": "ろっぴゃく",
+   "written": "六百",
+   "zh": "六百",
+   "level": null
+  },
+  {
+   "id": "pyuupyuu",
+   "kana": "ぴゅうぴゅう",
+   "written": "ぴゅうぴゅう",
+   "zh": "風咻咻地吹",
+   "level": null
+  },
+  {
+   "id": "pyonpyon",
+   "kana": "ぴょんぴょん",
+   "written": "ぴょんぴょん",
+   "zh": "蹦蹦跳跳",
+   "level": null
+  },
+  {
+   "id": "happyou",
+   "kana": "はっぴょう",
+   "written": "発表",
+   "zh": "發表",
+   "level": null
   }
  ]
 }

@@ -38,6 +38,8 @@ export function SettingsPage() {
         <Pick name="每天新字" value={settings.newPerDay} list={[[3, '3 個'], [5, '5 個'], [8, '8 個']]} on={(v) => set({ newPerDay: v })} />
         <h2>看字認音怎麼答</h2>
         <Pick name="答題方式" value={settings.answer} list={[['choice', '翻卡和選擇'], ['type', '輸入羅馬音']]} on={(v) => set({ answer: v })} />
+        <h2>今日任務裡練寫字</h2>
+        <Pick name="練寫字" value={settings.write} list={[[true, '要，每天最多 3 個'], [false, '不要']]} on={(v) => set({ write: v })} />
       </section>
       <section>
         <h2>備份進度</h2>

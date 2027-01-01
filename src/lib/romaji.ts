@@ -5,13 +5,31 @@ const T: Record<string, string> = {
   な: 'na', に: 'ni', ぬ: 'nu', ね: 'ne', の: 'no', は: 'ha', ひ: 'hi', ふ: 'fu hu', へ: 'he', ほ: 'ho',
   ま: 'ma', み: 'mi', む: 'mu', め: 'me', も: 'mo', や: 'ya', ゆ: 'yu', よ: 'yo',
   ら: 'ra', り: 'ri', る: 'ru', れ: 're', ろ: 'ro', わ: 'wa', を: 'wo o', ん: 'n nn',
+  が: 'ga', ぎ: 'gi', ぐ: 'gu', げ: 'ge', ご: 'go', ざ: 'za', じ: 'ji zi', ず: 'zu', ぜ: 'ze', ぞ: 'zo',
+  だ: 'da', ぢ: 'ji di zi', づ: 'zu du', で: 'de', ど: 'do', ば: 'ba', び: 'bi', ぶ: 'bu', べ: 'be', ぼ: 'bo',
+  ぱ: 'pa', ぴ: 'pi', ぷ: 'pu', ぺ: 'pe', ぽ: 'po',
 }
-export const readings = (kana: string): string[] =>
-  [...kana].reduce<string[]>((acc, c) => {
+// 拗音：前面的子音加上 a、u、o
+const Y: Record<string, string> = { き: 'ky', ぎ: 'gy', し: 'sh sy', じ: 'j zy jy', ち: 'ch ty cy', に: 'ny', ひ: 'hy', び: 'by', ぴ: 'py', み: 'my', り: 'ry' }
+for (const [k, heads] of Object.entries(Y))
+  for (const [small, v] of [['ゃ', 'a'], ['ゅ', 'u'], ['ょ', 'o']]) T[k + small] = heads.split(' ').map((h) => h + v).join(' ')
+
+/** 切成一個個音：「きゃ」算一個，「っ」算一個。 */
+export const tokens = (kana: string): string[] => kana.match(/.[ゃゅょ]?/gu) ?? []
+
+export const readings = (kana: string): string[] => {
+  let out = [''], double = false
+  for (const c of tokens(kana)) {
+    if (c === 'っ') { double = true; continue }
     const r = T[c]?.split(' ')
     if (!r) throw new Error(`沒有「${c}」的羅馬音`)
-    return acc.flatMap((a) => r.map((x) => a + x))
-  }, [''])
+    // 促音把後面的子音寫兩次；ち 也有人寫成 tch
+    const all = double ? r.flatMap((x) => (x.startsWith('ch') ? ['t' + x, 'c' + x] : [x[0] + x])) : r
+    double = false
+    out = out.flatMap((a) => all.map((x) => a + x))
+  }
+  return out
+}
 export const romaji = (kana: string) => readings(kana)[0]
 /** 全形、大寫、空格都接受。 */
 export const normalize = (s: string) => s.normalize('NFKC').toLowerCase().replace(/[\s'’-]/g, '')

@@ -1,7 +1,7 @@
 import type { ComponentChildren } from 'preact'
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
 import { BrushRenderer, type Palette } from '../lib/brush'
-import { glyphs } from '../lib/content'
+import { brushesOf, glyphs, type Kana } from '../lib/content'
 import { buildStrokeOrder, buildTimeline, type Entry, type Frame, type Timeline } from '../lib/evolution'
 
 const SPEEDS = [{ v: 1, t: '正常' }, { v: 0.5, t: '慢' }, { v: 0.25, t: '更慢' }]
@@ -74,9 +74,9 @@ function Controls({ p, line, text, id }: { p: ReturnType<typeof usePlayback>; li
   )
 }
 
-export function StrokeOrder({ entry }: { entry: Entry }) {
-  const kana = entry.kana
-  const { line, starts } = useMemo(() => buildStrokeOrder(glyphs[kana], glyphs[kana].map((_, i) => entry.tracks.find((t) => t.to.stroke === i)?.to.brush ?? 'stop')), [kana])
+export function StrokeOrder({ k }: { k: Kana }) {
+  const kana = k.kana
+  const { line, starts } = useMemo(() => buildStrokeOrder(glyphs[kana], brushesOf(k)), [kana])
   const p = usePlayback(line, calm() ? line.duration : 0, true)
   const frame = useMemo(() => line.at(p.time), [line, p.time])
   return (

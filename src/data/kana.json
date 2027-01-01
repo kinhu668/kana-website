@@ -160,6 +160,10 @@
     {
      "kana": "さ",
      "tip": "さ 只有一橫，き 有兩橫。"
+    },
+    {
+     "kana": "ち",
+     "tip": "ち 的肚子鼓向右，而且只有一橫。"
     }
    ]
   },
@@ -345,6 +349,2271 @@
      "tip": "て 只有一橫一彎，開頭沒有那個折。"
     }
    ]
+  },
+  {
+   "id": "ta",
+   "kana": "た",
+   "romaji": "ta",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 0,
+   "lesson": 4,
+   "origin": "太",
+   "jyutping": "taai3",
+   "pinyin": "tài",
+   "kaiping": null,
+   "on": "タイ、タ",
+   "readingNote": "粵語 taai3、國語 tài，去掉後面的 i 就接近 ta。",
+   "mnemonic": "「太」的一橫一撇還在，右下兩小筆像「こ」。",
+   "similar": [
+    {
+     "kana": "に",
+     "tip": "に 左邊是一長豎；た 左邊是「十」歪著寫。"
+    }
+   ]
+  },
+  {
+   "id": "chi",
+   "kana": "ち",
+   "romaji": "chi",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 1,
+   "lesson": 4,
+   "origin": "知",
+   "jyutping": "zi1",
+   "pinyin": "zhī",
+   "kaiping": null,
+   "on": "チ",
+   "readingNote": "",
+   "mnemonic": "「知」只剩一橫，下面一筆繞出大肚子。",
+   "similar": [
+    {
+     "kana": "さ",
+     "tip": "さ 的肚子開口朝右，ち 的肚子鼓向右。"
+    },
+    {
+     "kana": "ら",
+     "tip": "ら 上面是一點，ち 上面是一橫穿過去。"
+    }
+   ]
+  },
+  {
+   "id": "tsu",
+   "kana": "つ",
+   "romaji": "tsu",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 2,
+   "lesson": 4,
+   "origin": "川",
+   "jyutping": "cyun1",
+   "pinyin": "chuān",
+   "kaiping": null,
+   "on": "セン",
+   "readingNote": "",
+   "mnemonic": "三條河水連成一道大浪，往右捲下來。",
+   "similar": [
+    {
+     "kana": "し",
+     "tip": "し 是往下再往右上勾；つ 是往右再彎下來。"
+    }
+   ],
+   "originNote": "有不同說法，常見的是「川」。"
+  },
+  {
+   "id": "te",
+   "kana": "て",
+   "romaji": "te",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 3,
+   "lesson": 4,
+   "origin": "天",
+   "jyutping": "tin1",
+   "pinyin": "tiān",
+   "kaiping": null,
+   "on": "テン",
+   "readingNote": "粵語 tin1、國語 tiān 的聲母都是 t，和 te 一樣。",
+   "mnemonic": "「天」留下最上面一橫，然後往左彎一個大弧。",
+   "similar": [
+    {
+     "kana": "そ",
+     "tip": "そ 上面多折一次。"
+    }
+   ]
+  },
+  {
+   "id": "to",
+   "kana": "と",
+   "romaji": "to",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 4,
+   "lesson": 4,
+   "origin": "止",
+   "jyutping": "zi2",
+   "pinyin": "zhǐ",
+   "kaiping": null,
+   "on": "シ",
+   "readingNote": "現在的中文讀音對不上，要單獨記。",
+   "mnemonic": "「止」的短豎斜插下來，下面一筆兜住它。",
+   "similar": [
+    {
+     "kana": "を",
+     "tip": "を 上面還有一橫。"
+    }
+   ]
+  },
+  {
+   "id": "na",
+   "kana": "な",
+   "romaji": "na",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "na",
+   "col": 0,
+   "lesson": 5,
+   "origin": "奈",
+   "jyutping": "noi6",
+   "pinyin": "nài",
+   "kaiping": null,
+   "on": "ナ",
+   "readingNote": "國語 nài 去掉後面的 i，就是 na。",
+   "mnemonic": "「奈」上面的「大」留在左上，下面的「示」變成一個小圈。",
+   "similar": [
+    {
+     "kana": "た",
+     "tip": "た 右下是兩小筆，な 右下是一個圈。"
+    }
+   ]
+  },
+  {
+   "id": "ni",
+   "kana": "に",
+   "romaji": "ni",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "na",
+   "col": 1,
+   "lesson": 5,
+   "origin": "仁",
+   "jyutping": "jan4",
+   "pinyin": "rén",
+   "kaiping": null,
+   "on": "ニ（也讀 ニン、ジン）",
+   "readingNote": "日語音讀 ニン 去掉 n，就是 ni；中文讀音對不上。",
+   "mnemonic": "左邊是「亻」，右邊是「二」，合起來就是「仁」。",
+   "similar": [
+    {
+     "kana": "こ",
+     "tip": "こ 左邊沒有豎。"
+    },
+    {
+     "kana": "た",
+     "tip": "た 左邊是「十」歪著寫。"
+    }
+   ]
+  },
+  {
+   "id": "nu",
+   "kana": "ぬ",
+   "romaji": "nu",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "na",
+   "col": 2,
+   "lesson": 5,
+   "origin": "奴",
+   "jyutping": "nou4",
+   "pinyin": "nú",
+   "kaiping": null,
+   "on": "ヌ（也讀 ド）",
+   "readingNote": "國語 nú 就是 nu；粵語 nou4 的聲母也一樣。",
+   "mnemonic": "「女」和「又」連在一起，最後打一個圈。",
+   "similar": [
+    {
+     "kana": "め",
+     "tip": "め 最後沒有小圈，ぬ 有。"
+    },
+    {
+     "kana": "ね",
+     "tip": "ね 左邊是一長豎。"
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "kana": "ね",
+   "romaji": "ne",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "na",
+   "col": 3,
+   "lesson": 5,
+   "origin": "祢",
+   "jyutping": "nei5",
+   "pinyin": "mí",
+   "kaiping": null,
+   "on": "ネ（也讀 デイ）",
+   "readingNote": "粵語 nei5 和 ne 很接近，國語 mí 對不上。",
+   "mnemonic": "左邊還像「礻」，右邊收尾打一個圈。",
+   "similar": [
+    {
+     "kana": "れ",
+     "tip": "れ 最後往外翹，ね 最後打一個圈。"
+    },
+    {
+     "kana": "わ",
+     "tip": "わ 最後往裡收，不打圈。"
+    }
+   ],
+   "originNote": "原字是「禰」，「祢」是它的簡寫。"
+  },
+  {
+   "id": "no",
+   "kana": "の",
+   "romaji": "no",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "na",
+   "col": 4,
+   "lesson": 5,
+   "origin": "乃",
+   "jyutping": "naai5",
+   "pinyin": "nǎi",
+   "kaiping": null,
+   "on": "ノ（也讀 ダイ、ナイ）",
+   "readingNote": "聲母都是 n，韻母要另外記。",
+   "mnemonic": "「乃」一筆畫成一個圈，像在寫「的」的圓圈；日語的 の 正好常當「的」用。",
+   "similar": [
+    {
+     "kana": "め",
+     "tip": "め 左上多一筆。"
+    }
+   ]
+  },
+  {
+   "id": "ha",
+   "kana": "は",
+   "romaji": "ha",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 0,
+   "lesson": 6,
+   "origin": "波",
+   "jyutping": "bo1",
+   "pinyin": "bō",
+   "kaiping": null,
+   "on": "ハ",
+   "readingNote": "中文的 b，在日語音讀裡常變成 h：波 ハ、比 ヒ、不 フ、保 ホ。",
+   "mnemonic": "左邊的水變成一豎，右邊的「皮」變成一橫一豎帶圈。",
+   "similar": [
+    {
+     "kana": "ほ",
+     "tip": "ほ 右邊有兩橫，は 只有一橫。"
+    },
+    {
+     "kana": "け",
+     "tip": "け 右下沒有圈。"
+    }
+   ],
+   "usage": "當助詞時讀 wa，例如「わたしは」。"
+  },
+  {
+   "id": "hi",
+   "kana": "ひ",
+   "romaji": "hi",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 1,
+   "lesson": 6,
+   "origin": "比",
+   "jyutping": "bei2",
+   "pinyin": "bǐ",
+   "kaiping": null,
+   "on": "ヒ",
+   "readingNote": "國語 bǐ 的韻母就是 i；b 變 h，和「波 → は」一樣。",
+   "mnemonic": "「比」兩個人手拉手，中間兜成一個大碗。",
+   "similar": []
+  },
+  {
+   "id": "fu",
+   "kana": "ふ",
+   "romaji": "fu",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 2,
+   "lesson": 6,
+   "origin": "不",
+   "jyutping": "bat1",
+   "pinyin": "bù",
+   "kaiping": null,
+   "on": "フ",
+   "readingNote": "國語 bù 的韻母就是 u；b 變 h，日語的 hu 實際讀成 fu。",
+   "mnemonic": "「不」的筆畫散開，像富士山和兩邊的雲。",
+   "similar": []
+  },
+  {
+   "id": "he",
+   "kana": "へ",
+   "romaji": "he",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 3,
+   "lesson": 6,
+   "origin": "部",
+   "jyutping": "bou6",
+   "pinyin": "bù",
+   "kaiping": null,
+   "on": "ブ（也讀 ホ）",
+   "readingNote": "",
+   "mnemonic": "「部」只取右邊的「阝」，最後只剩一個小山坡。",
+   "similar": [
+    {
+     "kana": "く",
+     "tip": "く 開口朝右，へ 開口朝下。"
+    }
+   ],
+   "usage": "當助詞時讀 e，例如「うちへ」（往家裡）。",
+   "originNote": "只取右邊的「阝」。"
+  },
+  {
+   "id": "ho",
+   "kana": "ほ",
+   "romaji": "ho",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 4,
+   "lesson": 6,
+   "origin": "保",
+   "jyutping": "bou2",
+   "pinyin": "bǎo",
+   "kaiping": null,
+   "on": "ホ",
+   "readingNote": "粵語 bou2 的韻母接近 o；b 變 h，和「波 → は」一樣。",
+   "mnemonic": "左邊是「亻」，右邊的「口」變兩橫，「木」變成一豎帶圈。",
+   "similar": [
+    {
+     "kana": "は",
+     "tip": "は 右邊只有一橫，ほ 有兩橫。"
+    },
+    {
+     "kana": "ま",
+     "tip": "ま 左邊沒有豎。"
+    }
+   ]
+  },
+  {
+   "id": "ma",
+   "kana": "ま",
+   "romaji": "ma",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 0,
+   "lesson": 7,
+   "origin": "末",
+   "jyutping": "mut6",
+   "pinyin": "mò",
+   "kaiping": null,
+   "on": "マツ（也讀 バツ）",
+   "readingNote": "聲母都是 m；日語音讀 マツ 的開頭就是 ma。",
+   "mnemonic": "「末」的兩橫還在，一豎到底打一個圈。",
+   "similar": [
+    {
+     "kana": "ほ",
+     "tip": "ほ 左邊多一豎，而且豎不會穿過最上面一橫。"
+    },
+    {
+     "kana": "も",
+     "tip": "も 的豎往右上勾，不打圈。"
+    }
+   ]
+  },
+  {
+   "id": "mi",
+   "kana": "み",
+   "romaji": "mi",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 1,
+   "lesson": 7,
+   "origin": "美",
+   "jyutping": "mei5",
+   "pinyin": "měi",
+   "kaiping": null,
+   "on": "ミ（也讀 ビ）",
+   "readingNote": "粵語 mei5、國語 měi 的聲母和收尾都像 mi。",
+   "mnemonic": "「美」一路連下來打個圈，右邊再補一撇。",
+   "similar": []
+  },
+  {
+   "id": "mu",
+   "kana": "む",
+   "romaji": "mu",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 2,
+   "lesson": 7,
+   "origin": "武",
+   "jyutping": "mou5",
+   "pinyin": "wǔ",
+   "kaiping": null,
+   "on": "ム（也讀 ブ）",
+   "readingNote": "粵語 mou5 還保留 m，國語 wǔ 已經沒有了。這個字用粵語記最順。",
+   "mnemonic": "「武」右上的一點還在，下面像一條尾巴翹起來。",
+   "similar": [
+    {
+     "kana": "す",
+     "tip": "す 只有一橫一豎，沒有往右翹的尾巴。"
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "kana": "め",
+   "romaji": "me",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 3,
+   "lesson": 7,
+   "origin": "女",
+   "jyutping": "neoi5",
+   "pinyin": "nǚ",
+   "kaiping": null,
+   "on": "ジョ、ニョ",
+   "readingNote": "讀 me 來自訓讀：日語的「女」也讀 め。和中文發音無關。",
+   "mnemonic": "「女」把橫彎成一個大圈，左邊的短筆還在。",
+   "similar": [
+    {
+     "kana": "ぬ",
+     "tip": "ぬ 最後多一個小圈。"
+    },
+    {
+     "kana": "の",
+     "tip": "の 左上沒有那一筆。"
+    }
+   ]
+  },
+  {
+   "id": "mo",
+   "kana": "も",
+   "romaji": "mo",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 4,
+   "lesson": 7,
+   "origin": "毛",
+   "jyutping": "mou4",
+   "pinyin": "máo",
+   "kaiping": null,
+   "on": "モウ",
+   "readingNote": "粵語 mou4 和 mo 幾乎一樣。",
+   "mnemonic": "「毛」的兩橫和一個大彎鉤都還在。",
+   "similar": [
+    {
+     "kana": "し",
+     "tip": "し 沒有那兩橫。"
+    },
+    {
+     "kana": "ま",
+     "tip": "ま 最後打一個圈。"
+    }
+   ]
+  },
+  {
+   "id": "ya",
+   "kana": "や",
+   "romaji": "ya",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ya",
+   "col": 0,
+   "lesson": 8,
+   "origin": "也",
+   "jyutping": "jaa5",
+   "pinyin": "yě",
+   "kaiping": null,
+   "on": "ヤ",
+   "readingNote": "粵語 jaa5 就是 ya，國語 yě 韻母不同。",
+   "mnemonic": "「也」的橫鉤拉寬，中間一豎變短，左邊一筆斜下來。",
+   "similar": [
+    {
+     "kana": "か",
+     "tip": "か 的點在右上角外面，や 的短筆在中間上面。"
+    }
+   ]
+  },
+  {
+   "id": "yu",
+   "kana": "ゆ",
+   "romaji": "yu",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ya",
+   "col": 2,
+   "lesson": 8,
+   "origin": "由",
+   "jyutping": "jau4",
+   "pinyin": "yóu",
+   "kaiping": null,
+   "on": "ユ（也讀 ユウ）",
+   "readingNote": "粵語 jau4、國語 yóu 的聲母都是 y，日語音讀也有 ユウ。",
+   "mnemonic": "「由」的方框變成圓框，中間一豎穿過去。",
+   "similar": []
+  },
+  {
+   "id": "yo",
+   "kana": "よ",
+   "romaji": "yo",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ya",
+   "col": 4,
+   "lesson": 8,
+   "origin": "与",
+   "jyutping": "jyu5",
+   "pinyin": "yǔ",
+   "kaiping": null,
+   "on": "ヨ",
+   "readingNote": "聲母都是 y，韻母要另外記。",
+   "mnemonic": "「与」只剩一小橫和一豎，最後打一個圈。",
+   "similar": [
+    {
+     "kana": "ま",
+     "tip": "ま 有兩橫，而且橫會穿過豎。"
+    }
+   ],
+   "originNote": "「与」是「與」的簡寫。"
+  },
+  {
+   "id": "ra",
+   "kana": "ら",
+   "romaji": "ra",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 0,
+   "lesson": 9,
+   "origin": "良",
+   "jyutping": "loeng4",
+   "pinyin": "liáng",
+   "kaiping": null,
+   "on": "リョウ（也讀 ロウ）",
+   "readingNote": "中文的 l，在日語裡都變成 r：良、利、留、礼、呂。",
+   "mnemonic": "「良」頭上的一點還在，下面一筆鼓出肚子。",
+   "similar": [
+    {
+     "kana": "う",
+     "tip": "う 的第二筆從左邊直接彎下來，ら 先往下再彎。"
+    },
+    {
+     "kana": "ち",
+     "tip": "ち 上面是一橫穿過去，ら 是一點。"
+    }
+   ]
+  },
+  {
+   "id": "ri",
+   "kana": "り",
+   "romaji": "ri",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 1,
+   "lesson": 9,
+   "origin": "利",
+   "jyutping": "lei6",
+   "pinyin": "lì",
+   "kaiping": null,
+   "on": "リ",
+   "readingNote": "國語 lì 就是 ri，只是 l 變成 r。",
+   "mnemonic": "右邊的「刂」最明顯：左短右長。",
+   "similar": [
+    {
+     "kana": "い",
+     "tip": "い 左邊長、右邊短，り 正好相反。"
+    }
+   ]
+  },
+  {
+   "id": "ru",
+   "kana": "る",
+   "romaji": "ru",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 2,
+   "lesson": 9,
+   "origin": "留",
+   "jyutping": "lau4",
+   "pinyin": "liú",
+   "kaiping": null,
+   "on": "ル（也讀 リュウ）",
+   "readingNote": "聲母 l 變成 r，韻母要另外記。",
+   "mnemonic": "「留」一筆連到底，最後捲一個小圈把它留住。",
+   "similar": [
+    {
+     "kana": "ろ",
+     "tip": "ろ 最後沒有小圈。る 有圈。"
+    }
+   ]
+  },
+  {
+   "id": "re",
+   "kana": "れ",
+   "romaji": "re",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 3,
+   "lesson": 9,
+   "origin": "礼",
+   "jyutping": "lai5",
+   "pinyin": "lǐ",
+   "kaiping": null,
+   "on": "レイ（也讀 ライ）",
+   "readingNote": "粵語 lai5 對 レイ，和「計 gai3 → ケイ」「世 sai3 → セイ」是同一個規律。",
+   "mnemonic": "左邊還像「礻」，右邊的「乚」往外翹。",
+   "similar": [
+    {
+     "kana": "ね",
+     "tip": "ね 最後打一個圈。"
+    },
+    {
+     "kana": "わ",
+     "tip": "わ 最後往裡收，れ 往外翹。"
+    }
+   ],
+   "originNote": "原字是「禮」，「礼」是它的另一種寫法。"
+  },
+  {
+   "id": "ro",
+   "kana": "ろ",
+   "romaji": "ro",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 4,
+   "lesson": 9,
+   "origin": "呂",
+   "jyutping": "leoi5",
+   "pinyin": "lǚ",
+   "kaiping": null,
+   "on": "ロ（也讀 リョ）",
+   "readingNote": "聲母 l 變成 r，韻母要另外記。",
+   "mnemonic": "兩個「口」連成一筆，上小下大。",
+   "similar": [
+    {
+     "kana": "る",
+     "tip": "る 最後多一個小圈。"
+    },
+    {
+     "kana": "ち",
+     "tip": "ち 上面是一橫穿過去。"
+    }
+   ]
+  },
+  {
+   "id": "wa",
+   "kana": "わ",
+   "romaji": "wa",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "wa",
+   "col": 0,
+   "lesson": 10,
+   "origin": "和",
+   "jyutping": "wo4",
+   "pinyin": "hé",
+   "kaiping": null,
+   "on": "ワ",
+   "readingNote": "粵語 wo4 的聲母就是 w，國語 hé 對不上。",
+   "mnemonic": "左邊還像「禾」，右邊的「口」變成一個大彎往裡收。",
+   "similar": [
+    {
+     "kana": "れ",
+     "tip": "れ 最後往外翹。"
+    },
+    {
+     "kana": "ね",
+     "tip": "ね 最後打一個圈。"
+    }
+   ]
+  },
+  {
+   "id": "wo",
+   "kana": "を",
+   "romaji": "wo",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "wa",
+   "col": 4,
+   "lesson": 10,
+   "origin": "遠",
+   "jyutping": "jyun5",
+   "pinyin": "yuǎn",
+   "kaiping": null,
+   "on": "オン（也讀 エン）",
+   "readingNote": "日語音讀 オン 去掉 n，就是 o。",
+   "mnemonic": "上面一橫是「土」，下面的長彎是「辶」，載著它走遠。",
+   "similar": [
+    {
+     "kana": "と",
+     "tip": "と 上面沒有橫。"
+    }
+   ],
+   "usage": "現在和「お」同音，都讀 o。只當助詞用，接在動作的對象後面。"
+  },
+  {
+   "id": "n",
+   "kana": "ん",
+   "romaji": "n",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "n",
+   "col": 0,
+   "lesson": 10,
+   "origin": "无",
+   "jyutping": "mou4",
+   "pinyin": "wú",
+   "kaiping": null,
+   "on": "ム（也讀 ブ）",
+   "readingNote": "",
+   "mnemonic": "「无」一筆連到底，最後像尾巴往右上翹。",
+   "similar": [
+    {
+     "kana": "え",
+     "tip": "え 上面多一點。"
+    }
+   ],
+   "usage": "只放在別的假名後面，不會出現在開頭。",
+   "originNote": "有不同說法：「无」或「毛」。"
+  },
+  {
+   "id": "ga",
+   "kana": "が",
+   "romaji": "ga",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 0,
+   "lesson": 11,
+   "base": "ka",
+   "mnemonic": "k 加兩點，變成 g。像粵語 kaa 變 gaa，但喉嚨要先震動。",
+   "similar": [
+    {
+     "kana": "か",
+     "tip": "が 多了兩點，か 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "gi",
+   "kana": "ぎ",
+   "romaji": "gi",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 1,
+   "lesson": 11,
+   "base": "ki",
+   "mnemonic": "k 加兩點，變成 g。像粵語 kaa 變 gaa，但喉嚨要先震動。",
+   "similar": [
+    {
+     "kana": "き",
+     "tip": "ぎ 多了兩點，き 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "gu",
+   "kana": "ぐ",
+   "romaji": "gu",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 2,
+   "lesson": 11,
+   "base": "ku",
+   "mnemonic": "k 加兩點，變成 g。像粵語 kaa 變 gaa，但喉嚨要先震動。",
+   "similar": [
+    {
+     "kana": "く",
+     "tip": "ぐ 多了兩點，く 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "ge",
+   "kana": "げ",
+   "romaji": "ge",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 3,
+   "lesson": 11,
+   "base": "ke",
+   "mnemonic": "k 加兩點，變成 g。像粵語 kaa 變 gaa，但喉嚨要先震動。",
+   "similar": [
+    {
+     "kana": "け",
+     "tip": "げ 多了兩點，け 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "go",
+   "kana": "ご",
+   "romaji": "go",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 4,
+   "lesson": 11,
+   "base": "ko",
+   "mnemonic": "k 加兩點，變成 g。像粵語 kaa 變 gaa，但喉嚨要先震動。",
+   "similar": [
+    {
+     "kana": "こ",
+     "tip": "ご 多了兩點，こ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "za",
+   "kana": "ざ",
+   "romaji": "za",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 0,
+   "lesson": 12,
+   "base": "sa",
+   "mnemonic": "s 加兩點，變成 z。じ 特別，讀 ji。",
+   "similar": [
+    {
+     "kana": "さ",
+     "tip": "ざ 多了兩點，さ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "ji",
+   "kana": "じ",
+   "romaji": "ji",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 1,
+   "lesson": 12,
+   "base": "shi",
+   "mnemonic": "s 加兩點，變成 z。じ 特別，讀 ji。",
+   "similar": [
+    {
+     "kana": "し",
+     "tip": "じ 多了兩點，し 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "zu",
+   "kana": "ず",
+   "romaji": "zu",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 2,
+   "lesson": 12,
+   "base": "su",
+   "mnemonic": "s 加兩點，變成 z。じ 特別，讀 ji。",
+   "similar": [
+    {
+     "kana": "す",
+     "tip": "ず 多了兩點，す 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "ze",
+   "kana": "ぜ",
+   "romaji": "ze",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 3,
+   "lesson": 12,
+   "base": "se",
+   "mnemonic": "s 加兩點，變成 z。じ 特別，讀 ji。",
+   "similar": [
+    {
+     "kana": "せ",
+     "tip": "ぜ 多了兩點，せ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "zo",
+   "kana": "ぞ",
+   "romaji": "zo",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 4,
+   "lesson": 12,
+   "base": "so",
+   "mnemonic": "s 加兩點，變成 z。じ 特別，讀 ji。",
+   "similar": [
+    {
+     "kana": "そ",
+     "tip": "ぞ 多了兩點，そ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "da",
+   "kana": "だ",
+   "romaji": "da",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 0,
+   "lesson": 13,
+   "base": "ta",
+   "mnemonic": "t 加兩點，變成 d。ぢ、づ 特別，讀音和 じ、ず 一樣。",
+   "similar": [
+    {
+     "kana": "た",
+     "tip": "だ 多了兩點，た 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "di",
+   "kana": "ぢ",
+   "romaji": "ji",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 1,
+   "lesson": 13,
+   "base": "chi",
+   "mnemonic": "t 加兩點，變成 d。ぢ、づ 特別，讀音和 じ、ず 一樣。",
+   "similar": [
+    {
+     "kana": "ち",
+     "tip": "ぢ 多了兩點，ち 沒有。"
+    }
+   ],
+   "usage": "和「じ」同音，比較少用，多半出現在「はなぢ」這類詞裡。"
+  },
+  {
+   "id": "du",
+   "kana": "づ",
+   "romaji": "zu",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 2,
+   "lesson": 13,
+   "base": "tsu",
+   "mnemonic": "t 加兩點，變成 d。ぢ、づ 特別，讀音和 じ、ず 一樣。",
+   "similar": [
+    {
+     "kana": "つ",
+     "tip": "づ 多了兩點，つ 沒有。"
+    }
+   ],
+   "usage": "和「ず」同音，比較少用，多半出現在「つづく、てつづき」這類詞裡。"
+  },
+  {
+   "id": "de",
+   "kana": "で",
+   "romaji": "de",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 3,
+   "lesson": 13,
+   "base": "te",
+   "mnemonic": "t 加兩點，變成 d。ぢ、づ 特別，讀音和 じ、ず 一樣。",
+   "similar": [
+    {
+     "kana": "て",
+     "tip": "で 多了兩點，て 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "do",
+   "kana": "ど",
+   "romaji": "do",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 4,
+   "lesson": 13,
+   "base": "to",
+   "mnemonic": "t 加兩點，變成 d。ぢ、づ 特別，讀音和 じ、ず 一樣。",
+   "similar": [
+    {
+     "kana": "と",
+     "tip": "ど 多了兩點，と 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "ba",
+   "kana": "ば",
+   "romaji": "ba",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 0,
+   "lesson": 14,
+   "base": "ha",
+   "mnemonic": "h 加兩點，變成 b。像粵語 haa 換成 baa。",
+   "similar": [
+    {
+     "kana": "は",
+     "tip": "ば 多了兩點，は 沒有。"
+    },
+    {
+     "kana": "ぱ",
+     "tip": "兩點是 ba，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "bi",
+   "kana": "び",
+   "romaji": "bi",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 1,
+   "lesson": 14,
+   "base": "hi",
+   "mnemonic": "h 加兩點，變成 b。像粵語 haa 換成 baa。",
+   "similar": [
+    {
+     "kana": "ひ",
+     "tip": "び 多了兩點，ひ 沒有。"
+    },
+    {
+     "kana": "ぴ",
+     "tip": "兩點是 bi，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "bu",
+   "kana": "ぶ",
+   "romaji": "bu",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 2,
+   "lesson": 14,
+   "base": "fu",
+   "mnemonic": "h 加兩點，變成 b。像粵語 haa 換成 baa。",
+   "similar": [
+    {
+     "kana": "ふ",
+     "tip": "ぶ 多了兩點，ふ 沒有。"
+    },
+    {
+     "kana": "ぷ",
+     "tip": "兩點是 bu，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "be",
+   "kana": "べ",
+   "romaji": "be",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 3,
+   "lesson": 14,
+   "base": "he",
+   "mnemonic": "h 加兩點，變成 b。像粵語 haa 換成 baa。",
+   "similar": [
+    {
+     "kana": "へ",
+     "tip": "べ 多了兩點，へ 沒有。"
+    },
+    {
+     "kana": "ぺ",
+     "tip": "兩點是 be，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "bo",
+   "kana": "ぼ",
+   "romaji": "bo",
+   "script": "hiragana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 4,
+   "lesson": 14,
+   "base": "ho",
+   "mnemonic": "h 加兩點，變成 b。像粵語 haa 換成 baa。",
+   "similar": [
+    {
+     "kana": "ほ",
+     "tip": "ぼ 多了兩點，ほ 沒有。"
+    },
+    {
+     "kana": "ぽ",
+     "tip": "兩點是 bo，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "pa",
+   "kana": "ぱ",
+   "romaji": "pa",
+   "script": "hiragana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 0,
+   "lesson": 15,
+   "base": "ha",
+   "mnemonic": "h 加小圈，變成 p。只有 は行可以加圈。",
+   "similar": [
+    {
+     "kana": "は",
+     "tip": "ぱ 多了小圈，は 沒有。"
+    },
+    {
+     "kana": "ば",
+     "tip": "小圈是 pa，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "pi",
+   "kana": "ぴ",
+   "romaji": "pi",
+   "script": "hiragana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 1,
+   "lesson": 15,
+   "base": "hi",
+   "mnemonic": "h 加小圈，變成 p。只有 は行可以加圈。",
+   "similar": [
+    {
+     "kana": "ひ",
+     "tip": "ぴ 多了小圈，ひ 沒有。"
+    },
+    {
+     "kana": "び",
+     "tip": "小圈是 pi，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "pu",
+   "kana": "ぷ",
+   "romaji": "pu",
+   "script": "hiragana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 2,
+   "lesson": 15,
+   "base": "fu",
+   "mnemonic": "h 加小圈，變成 p。只有 は行可以加圈。",
+   "similar": [
+    {
+     "kana": "ふ",
+     "tip": "ぷ 多了小圈，ふ 沒有。"
+    },
+    {
+     "kana": "ぶ",
+     "tip": "小圈是 pu，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "pe",
+   "kana": "ぺ",
+   "romaji": "pe",
+   "script": "hiragana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 3,
+   "lesson": 15,
+   "base": "he",
+   "mnemonic": "h 加小圈，變成 p。只有 は行可以加圈。",
+   "similar": [
+    {
+     "kana": "へ",
+     "tip": "ぺ 多了小圈，へ 沒有。"
+    },
+    {
+     "kana": "べ",
+     "tip": "小圈是 pe，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "po",
+   "kana": "ぽ",
+   "romaji": "po",
+   "script": "hiragana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 4,
+   "lesson": 15,
+   "base": "ho",
+   "mnemonic": "h 加小圈，變成 p。只有 は行可以加圈。",
+   "similar": [
+    {
+     "kana": "ほ",
+     "tip": "ぽ 多了小圈，ほ 沒有。"
+    },
+    {
+     "kana": "ぼ",
+     "tip": "小圈是 po，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "q-kitte",
+   "kana": "きって",
+   "romaji": "kitte",
+   "script": "hiragana",
+   "kind": "sokuon",
+   "row": "sokuon",
+   "col": 0,
+   "lesson": 16,
+   "written": "切手",
+   "zh": "郵票",
+   "mnemonic": "小「っ」不發音，停一拍再讀下一個音；羅馬音把後面的子音寫兩次。像粵語入聲那樣突然收住。",
+   "similar": [],
+   "pair": {
+    "kana": "きて",
+    "romaji": "kite",
+    "written": "来て",
+    "zh": "來（請過來）"
+   }
+  },
+  {
+   "id": "q-nekko",
+   "kana": "ねっこ",
+   "romaji": "nekko",
+   "script": "hiragana",
+   "kind": "sokuon",
+   "row": "sokuon",
+   "col": 1,
+   "lesson": 16,
+   "written": "根っこ",
+   "zh": "樹根",
+   "mnemonic": "小「っ」不發音，停一拍再讀下一個音；羅馬音把後面的子音寫兩次。像粵語入聲那樣突然收住。",
+   "similar": [],
+   "pair": {
+    "kana": "ねこ",
+    "romaji": "neko",
+    "written": "猫",
+    "zh": "貓"
+   }
+  },
+  {
+   "id": "q-sakka",
+   "kana": "さっか",
+   "romaji": "sakka",
+   "script": "hiragana",
+   "kind": "sokuon",
+   "row": "sokuon",
+   "col": 2,
+   "lesson": 16,
+   "written": "作家",
+   "zh": "作家",
+   "mnemonic": "小「っ」不發音，停一拍再讀下一個音；羅馬音把後面的子音寫兩次。像粵語入聲那樣突然收住。",
+   "similar": [],
+   "pair": {
+    "kana": "さか",
+    "romaji": "saka",
+    "written": "坂",
+    "zh": "斜坡"
+   }
+  },
+  {
+   "id": "q-hassan",
+   "kana": "はっさん",
+   "romaji": "hassan",
+   "script": "hiragana",
+   "kind": "sokuon",
+   "row": "sokuon",
+   "col": 3,
+   "lesson": 16,
+   "written": "発散",
+   "zh": "發散",
+   "mnemonic": "小「っ」不發音，停一拍再讀下一個音；羅馬音把後面的子音寫兩次。像粵語入聲那樣突然收住。",
+   "similar": [],
+   "pair": {
+    "kana": "はさん",
+    "romaji": "hasan",
+    "written": "破産",
+    "zh": "破產"
+   }
+  },
+  {
+   "id": "l-obaasan",
+   "kana": "おばあさん",
+   "romaji": "obaasan",
+   "script": "hiragana",
+   "kind": "long",
+   "row": "long",
+   "col": 0,
+   "lesson": 17,
+   "written": "おばあさん",
+   "zh": "奶奶、老婆婆",
+   "mnemonic": "あ段後面加「あ」，把 a 拉長成兩拍。",
+   "similar": [],
+   "pair": {
+    "kana": "おばさん",
+    "romaji": "obasan",
+    "written": "おばさん",
+    "zh": "阿姨"
+   },
+   "vowel": "a"
+  },
+  {
+   "id": "l-ojiisan",
+   "kana": "おじいさん",
+   "romaji": "ojiisan",
+   "script": "hiragana",
+   "kind": "long",
+   "row": "long",
+   "col": 1,
+   "lesson": 17,
+   "written": "おじいさん",
+   "zh": "爺爺、老伯伯",
+   "mnemonic": "い段後面加「い」，把 i 拉長成兩拍。",
+   "similar": [],
+   "pair": {
+    "kana": "おじさん",
+    "romaji": "ojisan",
+    "written": "おじさん",
+    "zh": "叔叔"
+   },
+   "vowel": "i"
+  },
+  {
+   "id": "l-kuuki",
+   "kana": "くうき",
+   "romaji": "kuuki",
+   "script": "hiragana",
+   "kind": "long",
+   "row": "long",
+   "col": 2,
+   "lesson": 17,
+   "written": "空気",
+   "zh": "空氣",
+   "mnemonic": "う段後面加「う」，把 u 拉長成兩拍。",
+   "similar": [],
+   "pair": {
+    "kana": "くき",
+    "romaji": "kuki",
+    "written": "茎",
+    "zh": "莖"
+   },
+   "vowel": "u"
+  },
+  {
+   "id": "l-seiki",
+   "kana": "せいき",
+   "romaji": "seiki",
+   "script": "hiragana",
+   "kind": "long",
+   "row": "long",
+   "col": 3,
+   "lesson": 17,
+   "written": "世紀",
+   "zh": "世紀",
+   "mnemonic": "え段後面多半加「い」，寫 ei，讀成拉長的 e。少數詞加「え」，例如「おねえさん」。",
+   "similar": [],
+   "pair": {
+    "kana": "せき",
+    "romaji": "seki",
+    "written": "席",
+    "zh": "座位"
+   },
+   "vowel": "e"
+  },
+  {
+   "id": "l-toori",
+   "kana": "とおり",
+   "romaji": "toori",
+   "script": "hiragana",
+   "kind": "long",
+   "row": "long",
+   "col": 4,
+   "lesson": 17,
+   "written": "通り",
+   "zh": "街道",
+   "mnemonic": "お段後面少數詞加「お」，讀成拉長的 o。",
+   "similar": [],
+   "pair": {
+    "kana": "とり",
+    "romaji": "tori",
+    "written": "鳥",
+    "zh": "鳥"
+   },
+   "vowel": "oo"
+  },
+  {
+   "id": "l-souko",
+   "kana": "そうこ",
+   "romaji": "souko",
+   "script": "hiragana",
+   "kind": "long",
+   "row": "long",
+   "col": 5,
+   "lesson": 17,
+   "written": "倉庫",
+   "zh": "倉庫",
+   "mnemonic": "お段後面多半加「う」，寫 ou，讀成拉長的 o，不是 o-u。",
+   "similar": [],
+   "pair": {
+    "kana": "そこ",
+    "romaji": "soko",
+    "written": "そこ",
+    "zh": "那裡"
+   },
+   "vowel": "ou"
+  },
+  {
+   "id": "kya",
+   "kana": "きゃ",
+   "romaji": "kya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yky",
+   "col": 0,
+   "lesson": 18,
+   "base": "ki",
+   "small": "ya",
+   "mnemonic": "「き」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "きゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "きょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kyu",
+   "kana": "きゅ",
+   "romaji": "kyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yky",
+   "col": 1,
+   "lesson": 18,
+   "base": "ki",
+   "small": "yu",
+   "mnemonic": "「き」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "きゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "きょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kyo",
+   "kana": "きょ",
+   "romaji": "kyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yky",
+   "col": 2,
+   "lesson": 18,
+   "base": "ki",
+   "small": "yo",
+   "mnemonic": "「き」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "きゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "きゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "sha",
+   "kana": "しゃ",
+   "romaji": "sha",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ysh",
+   "col": 0,
+   "lesson": 19,
+   "base": "shi",
+   "small": "ya",
+   "mnemonic": "「し」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "しゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "しょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "shu",
+   "kana": "しゅ",
+   "romaji": "shu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ysh",
+   "col": 1,
+   "lesson": 19,
+   "base": "shi",
+   "small": "yu",
+   "mnemonic": "「し」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "しゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "しょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "sho",
+   "kana": "しょ",
+   "romaji": "sho",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ysh",
+   "col": 2,
+   "lesson": 19,
+   "base": "shi",
+   "small": "yo",
+   "mnemonic": "「し」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "しゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "しゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "cha",
+   "kana": "ちゃ",
+   "romaji": "cha",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ych",
+   "col": 0,
+   "lesson": 20,
+   "base": "chi",
+   "small": "ya",
+   "mnemonic": "「ち」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ちゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ちょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "chu",
+   "kana": "ちゅ",
+   "romaji": "chu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ych",
+   "col": 1,
+   "lesson": 20,
+   "base": "chi",
+   "small": "yu",
+   "mnemonic": "「ち」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ちゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ちょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "cho",
+   "kana": "ちょ",
+   "romaji": "cho",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ych",
+   "col": 2,
+   "lesson": 20,
+   "base": "chi",
+   "small": "yo",
+   "mnemonic": "「ち」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ちゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ちゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "nya",
+   "kana": "にゃ",
+   "romaji": "nya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yny",
+   "col": 0,
+   "lesson": 21,
+   "base": "ni",
+   "small": "ya",
+   "mnemonic": "「に」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "にゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "にょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "nyu",
+   "kana": "にゅ",
+   "romaji": "nyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yny",
+   "col": 1,
+   "lesson": 21,
+   "base": "ni",
+   "small": "yu",
+   "mnemonic": "「に」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "にゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "にょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "nyo",
+   "kana": "にょ",
+   "romaji": "nyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yny",
+   "col": 2,
+   "lesson": 21,
+   "base": "ni",
+   "small": "yo",
+   "mnemonic": "「に」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "にゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "にゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "hya",
+   "kana": "ひゃ",
+   "romaji": "hya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yhy",
+   "col": 0,
+   "lesson": 22,
+   "base": "hi",
+   "small": "ya",
+   "mnemonic": "「ひ」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ひゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ひょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "hyu",
+   "kana": "ひゅ",
+   "romaji": "hyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yhy",
+   "col": 1,
+   "lesson": 22,
+   "base": "hi",
+   "small": "yu",
+   "mnemonic": "「ひ」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ひゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ひょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "hyo",
+   "kana": "ひょ",
+   "romaji": "hyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yhy",
+   "col": 2,
+   "lesson": 22,
+   "base": "hi",
+   "small": "yo",
+   "mnemonic": "「ひ」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ひゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ひゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "mya",
+   "kana": "みゃ",
+   "romaji": "mya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ymy",
+   "col": 0,
+   "lesson": 23,
+   "base": "mi",
+   "small": "ya",
+   "mnemonic": "「み」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "みゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "みょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "myu",
+   "kana": "みゅ",
+   "romaji": "myu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ymy",
+   "col": 1,
+   "lesson": 23,
+   "base": "mi",
+   "small": "yu",
+   "mnemonic": "「み」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "みゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "みょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ],
+   "usage": "平假名裡幾乎用不到，主要出現在片假名的外來語。"
+  },
+  {
+   "id": "myo",
+   "kana": "みょ",
+   "romaji": "myo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ymy",
+   "col": 2,
+   "lesson": 23,
+   "base": "mi",
+   "small": "yo",
+   "mnemonic": "「み」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "みゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "みゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "rya",
+   "kana": "りゃ",
+   "romaji": "rya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yry",
+   "col": 0,
+   "lesson": 24,
+   "base": "ri",
+   "small": "ya",
+   "mnemonic": "「り」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "りゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "りょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "ryu",
+   "kana": "りゅ",
+   "romaji": "ryu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yry",
+   "col": 1,
+   "lesson": 24,
+   "base": "ri",
+   "small": "yu",
+   "mnemonic": "「り」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "りゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "りょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "ryo",
+   "kana": "りょ",
+   "romaji": "ryo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yry",
+   "col": 2,
+   "lesson": 24,
+   "base": "ri",
+   "small": "yo",
+   "mnemonic": "「り」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "りゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "りゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "gya",
+   "kana": "ぎゃ",
+   "romaji": "gya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ygy",
+   "col": 0,
+   "lesson": 25,
+   "base": "gi",
+   "small": "ya",
+   "mnemonic": "「ぎ」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ぎゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ぎょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "gyu",
+   "kana": "ぎゅ",
+   "romaji": "gyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ygy",
+   "col": 1,
+   "lesson": 25,
+   "base": "gi",
+   "small": "yu",
+   "mnemonic": "「ぎ」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ぎゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ぎょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "gyo",
+   "kana": "ぎょ",
+   "romaji": "gyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ygy",
+   "col": 2,
+   "lesson": 25,
+   "base": "gi",
+   "small": "yo",
+   "mnemonic": "「ぎ」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ぎゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ぎゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "ja",
+   "kana": "じゃ",
+   "romaji": "ja",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yj",
+   "col": 0,
+   "lesson": 26,
+   "base": "ji",
+   "small": "ya",
+   "mnemonic": "「じ」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "じゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "じょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "ju",
+   "kana": "じゅ",
+   "romaji": "ju",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yj",
+   "col": 1,
+   "lesson": 26,
+   "base": "ji",
+   "small": "yu",
+   "mnemonic": "「じ」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "じゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "じょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "jo",
+   "kana": "じょ",
+   "romaji": "jo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yj",
+   "col": 2,
+   "lesson": 26,
+   "base": "ji",
+   "small": "yo",
+   "mnemonic": "「じ」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "じゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "じゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "bya",
+   "kana": "びゃ",
+   "romaji": "bya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yby",
+   "col": 0,
+   "lesson": 27,
+   "base": "bi",
+   "small": "ya",
+   "mnemonic": "「び」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "びゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "びょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "byu",
+   "kana": "びゅ",
+   "romaji": "byu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yby",
+   "col": 1,
+   "lesson": 27,
+   "base": "bi",
+   "small": "yu",
+   "mnemonic": "「び」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "びゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "びょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "byo",
+   "kana": "びょ",
+   "romaji": "byo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "yby",
+   "col": 2,
+   "lesson": 27,
+   "base": "bi",
+   "small": "yo",
+   "mnemonic": "「び」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "びゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "びゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "pya",
+   "kana": "ぴゃ",
+   "romaji": "pya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ypy",
+   "col": 0,
+   "lesson": 28,
+   "base": "pi",
+   "small": "ya",
+   "mnemonic": "「ぴ」加上小寫的「ゃ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ぴゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ぴょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "pyu",
+   "kana": "ぴゅ",
+   "romaji": "pyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ypy",
+   "col": 1,
+   "lesson": 28,
+   "base": "pi",
+   "small": "yu",
+   "mnemonic": "「ぴ」加上小寫的「ゅ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ぴゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ぴょ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "pyo",
+   "kana": "ぴょ",
+   "romaji": "pyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "row": "ypy",
+   "col": 2,
+   "lesson": 28,
+   "base": "pi",
+   "small": "yo",
+   "mnemonic": "「ぴ」加上小寫的「ょ」，合成一個音，只佔一拍。",
+   "similar": [
+    {
+     "kana": "ぴゃ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    },
+    {
+     "kana": "ぴゅ",
+     "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
+    }
+   ]
+  }
+ ],
+ "historic": [
+  {
+   "id": "wi",
+   "kana": "ゐ",
+   "romaji": "wi",
+   "script": "hiragana",
+   "kind": "historic",
+   "row": "wa",
+   "col": 1,
+   "lesson": 99,
+   "origin": "為",
+   "jyutping": "wai4",
+   "pinyin": "wèi",
+   "kaiping": null,
+   "on": "イ（古音 ヰ）",
+   "readingNote": "粵語 wai4、國語 wèi 都有 w，和古代的讀音 wi 一樣。",
+   "mnemonic": "「為」一筆連到底，最後打一個圈。",
+   "similar": [
+    {
+     "kana": "る",
+     "tip": "る 左邊沒有那個大彎。"
+    }
+   ],
+   "usage": "現在不用了，改寫成「い」。古書和少數人名、店名還看得到，不列入練習。",
+   "originNote": "字典寫的是舊字形「爲」，這裡用現在的寫法「為」。"
+  },
+  {
+   "id": "we",
+   "kana": "ゑ",
+   "romaji": "we",
+   "script": "hiragana",
+   "kind": "historic",
+   "row": "wa",
+   "col": 3,
+   "lesson": 99,
+   "origin": "恵",
+   "jyutping": "wai6",
+   "pinyin": "huì",
+   "kaiping": null,
+   "on": "エ（古音 ヱ）",
+   "readingNote": "粵語 wai6 的 w，和古代的讀音 we 一樣。",
+   "mnemonic": "「恵」上面像「る」，下面的「心」變成波浪。",
+   "similar": [
+    {
+     "kana": "る",
+     "tip": "る 下面沒有波浪。"
+    }
+   ],
+   "usage": "現在不用了，改寫成「え」。古書和少數人名、店名還看得到，不列入練習。",
+   "originNote": "字典寫的是舊字形「惠」，這裡用日本現在的寫法「恵」。"
   }
  ]
 }

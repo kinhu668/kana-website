@@ -1,44 +1,87 @@
-import { evolutionOf, KANA, kanaByChar, wordsFor } from '../lib/content'
-import { play } from '../lib/sound'
-import { Icon } from './icons'
+import { evolutionOf, glyphs, HISTORIC, KANA, kanaByChar, kanaById, wordsFor, type Kana } from '../lib/content'
+import { play, unlock } from '../lib/sound'
+import { LEVELS, levelOf } from '../lib/srs'
+import { useStore } from './app'
+import { Icon, LevelMark } from './icons'
 import { Evolution, StrokeOrder } from './InkPlayer'
 
 const href = (k: string) => `#/kana/${encodeURIComponent(k)}`
+/** 歷史假名現在的讀音和 い、え 一樣，共用音檔。 */
+const audio = (k: Kana) => (k.kind === 'historic' ? (k.id === 'wi' ? 'k-i' : 'k-e') : `k-${k.id}`)
+const J = ({ c }: { c: string }) => <a href={href(c)} lang="ja">{c}</a>
+
+/** 濁音和拗音：由哪幾個學過的字組成。 */
+function Parts({ k }: { k: Kana }) {
+  const base = kanaById.get(k.base!)!, small = k.small && kanaById.get(k.small)!
+  return (
+    <section>
+      <h2>怎麼組成</h2>
+      <p class="parts"><J c={base.kana} /><i>＋</i>{small ? <span lang="ja">{k.kana[1]}</span> : <span>{k.kind === 'handakuon' ? '小圈' : '兩點'}</span>}<i>＝</i><b lang="ja">{k.kana}</b></p>
+      <p>{small ? <>小的「<span lang="ja">{k.kana[1]}</span>」就是 <J c={small.kana} /> 縮小，寫在右下角。</> : <>漢字原型也是「<span lang="ja">{base.origin}</span>」，演變過程看 <J c={base.kana} /> 的頁面。</>}</p>
+    </section>
+  )
+}
+function Compare({ k }: { k: Kana }) {
+  return (
+    <section>
+      <h2>聽聽看差別</h2>
+      <div class="compare">
+        {[{ ...k, a: `k-${k.id}` }, { ...k.pair!, a: `k-${k.id}-x` }].map((x) => (
+          <button key={x.kana} class="sound" onClick={() => play(x.a, x.kana)}><Icon name="sound" /><span><b lang="ja">{x.kana}</b> {x.romaji}<br /><small>{x.written !== x.kana && <span lang="ja">{x.written}</span>} {x.zh}</small></span></button>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 export function Detail({ char }: { char: string }) {
-  const k = kanaByChar.get(char)
+  const { cards } = useStore(), k = kanaByChar.get(char)
   if (!k) return <p>找不到這個字。<a href="#/table">回總表</a></p>
-  const i = KANA.indexOf(k), prev = KANA[i - 1], next = KANA[i + 1], evo = evolutionOf(k.kana)!
+  const list = k.kind === 'historic' ? HISTORIC : KANA, i = list.indexOf(k), prev = list[i - 1], next = list[i + 1], evo = evolutionOf(k.kana), words = wordsFor(k)
+  const skills = [['read', '認讀'], ['listen', '聽辨'], ...(k.kind === 'seion' ? [['write', '寫字']] : [])]
   return (
     <article class="detail">
       <header>
         <a class="button icon-only" href="#/table" aria-label="回總表"><Icon name="back" /></a>
-        <h1><span lang="ja">{k.kana}</span> <small>{k.romaji}</small></h1>
-        <button class="sound" onClick={() => play(`k-${k.id}`, k.kana)}><Icon name="sound" />發音</button>
+        <h1 class={k.pair ? 'word' : ''}><span lang="ja">{k.kana}</span> <small>{k.romaji}</small></h1>
+        <button class="sound" onClick={() => play(audio(k), k.kana)}><Icon name="sound" />發音</button>
       </header>
-      <StrokeOrder entry={evo} />
-      <section class="memo"><h2>記憶法</h2><p>{k.mnemonic}</p></section>
-      <section>
-        <h2>例詞</h2>
-        <ul class="wordlist">
-          {wordsFor(k).map((w) => (
-            <li key={w.id}><button onClick={() => play(`w-${w.id}`, w.written)} aria-label={`播放 ${w.kana}`}>
-              <Icon name="sound" /><span class="k" lang="ja">{w.kana}</span><span class="w">{w.written !== w.kana && <span lang="ja">{w.written}</span>} {w.zh}</span>
-            </button></li>
-          ))}
-        </ul>
-      </section>
-      <div class="evo-title"><h2>字源：<span lang="ja">{evo.kanji}</span> → <span lang="ja">{evo.kana}</span></h2><p>{evo.summary}</p></div>
-      <Evolution entry={evo} />
-      <section>
-        <h2>讀音對照</h2>
-        <dl class="reading">
-          <div><dt>粵語</dt><dd>{k.jyutping}</dd></div>
-          <div><dt>國語</dt><dd>{k.pinyin}</dd></div>
-          <div><dt>日語音讀</dt><dd lang="ja">{k.on}</dd></div>
-          {k.kaiping && <div><dt>開平話</dt><dd>{k.kaiping}</dd></div>}
-        </dl>
-        <p>{k.readingNote || '這個字的中文讀音對記憶幫助不大，不用硬湊。'}</p>
-      </section>
+      {k.kind !== 'historic' && <ul class="skills">{skills.map(([s, t]) => { const l = levelOf(cards.get(`${k.id}:${s}`)); return <li key={s}><LevelMark level={l} />{t}：{LEVELS[l]}</li> })}</ul>}
+      {k.usage && <p class="usage">{k.usage}</p>}
+      {k.pair ? <Compare k={k} /> : k.kind === 'yoon' ? <p class="still" lang="ja">{k.kana}</p> : <StrokeOrder k={k} />}
+      {glyphs[k.kana] && k.kind !== 'historic' && <a class="button practise" href={`#/practice/write/${encodeURIComponent(k.kana)}`} onClick={unlock}><Icon name="drill" />自己寫寫看</a>}
+      <section class="memo"><h2>{k.kind === 'seion' || k.kind === 'historic' ? '記憶法' : '規則'}</h2><p>{k.mnemonic}</p></section>
+      {k.base && <Parts k={k} />}
+      {words.length > 0 && (
+        <section>
+          <h2>例詞</h2>
+          <ul class="wordlist">
+            {words.map((w) => (
+              <li key={w.id}><button onClick={() => play(`w-${w.id}`, w.written)} aria-label={`播放 ${w.kana}`}>
+                <Icon name="sound" /><span class="k" lang="ja">{w.kana}</span><span class="w">{w.written !== w.kana && <span lang="ja">{w.written}</span>} {w.zh}</span>
+              </button></li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {evo && (
+        <>
+          <div class="evo-title"><h2>字源：<span lang="ja">{evo.kanji}</span> → <span lang="ja">{evo.kana}</span>{evo.disputed && <span class="dispute">有不同說法</span>}</h2><p>{evo.summary}</p>{k.originNote && !evo.disputed && <p class="soft">{k.originNote}</p>}</div>
+          <Evolution entry={evo} />
+        </>
+      )}
+      {k.origin && (
+        <section>
+          <h2>讀音對照</h2>
+          <dl class="reading">
+            <div><dt>粵語</dt><dd>{k.jyutping}</dd></div>
+            <div><dt>國語</dt><dd>{k.pinyin}</dd></div>
+            <div><dt>日語音讀</dt><dd lang="ja">{k.on}</dd></div>
+            {k.kaiping && <div><dt>開平話</dt><dd>{k.kaiping}</dd></div>}
+          </dl>
+          <p>{k.readingNote || '這個字的中文讀音對記憶幫助不大，不用硬湊。'}</p>
+        </section>
+      )}
       {k.similar.length > 0 && (
         <section>
           <h2>容易混淆</h2>
@@ -47,16 +90,16 @@ export function Detail({ char }: { char: string }) {
           ))}</ul>
         </section>
       )}
-      {evo.references && (
+      {evo?.references && (
         <section>
           <h2>真跡參考</h2>
           <div class="refs">
-            {evo.references.items.map((r) => <a key={r.src} href={r.url} target="_blank" rel="noreferrer"><img src={r.src} alt={`古籍中的「${evo.kanji}」字`} /></a>)}
+            {evo.references.items.map((r) => <a key={r.src} href={r.url} target="_blank" rel="noreferrer"><img src={r.src} alt={`古籍中的「${evo.kanji}」字`} loading="lazy" /></a>)}
             <p>古籍《<span lang="ja">{evo.references.items[0].book}</span>》裡的「{evo.kanji}」。這本書比平假名形成的時代晚了幾百年，只用來看連筆的樣子，不是演變過程的證據。</p>
           </div>
         </section>
       )}
-      <p class="soft src">字源依據：{evo.sources.map((s) => <a key={s.url} href={s.url} target="_blank" rel="noreferrer" lang="ja">{s.name}</a>)}。其他出處見<a href="#/settings">設定裡的「關於」</a>。</p>
+      {evo && <p class="soft src">字源依據：{evo.sources.map((s) => <a key={s.url} href={s.url} target="_blank" rel="noreferrer" lang="ja">{s.name}</a>)}。其他出處見<a href="#/settings">設定裡的「關於」</a>。</p>}
       <nav class="pager" aria-label="上一個和下一個">
         {prev ? <a class="button" href={href(prev.kana)}><Icon name="back" /><span lang="ja">{prev.kana}</span></a> : <span />}
         {next ? <a class="button" href={href(next.kana)}><span lang="ja">{next.kana}</span><Icon name="next" /></a> : <span />}

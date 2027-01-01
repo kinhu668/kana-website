@@ -2,6 +2,7 @@ const P: Record<string, string> = {
   sound: 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.6 7.6 0 0 1 0 11',
   today: 'M5 6.5h14v13H5zM5 10.5h14M9 4v4M15 4v4M9.5 15l2 2 3.5-4',
   table: 'M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z',
+  drill: 'M4 19.5l1-4L16.5 4l3 3L8 18.5zM14 6.5l3 3M12.5 19.5h7',
   gear: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4M15 7h0M9 17h0',
   back: 'M14.5 5.5 8 12l6.5 6.5',
   next: 'M9.5 5.5 16 12l-6.5 6.5',

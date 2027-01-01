@@ -5,9 +5,17 @@ env = dict(l.strip().split('=', 1) for l in open(sys.argv[1], encoding='utf8') i
 key, region = env['AZURE_SPEECH_KEY'].strip('"'), env['AZURE_SPEECH_REGION'].strip('"')
 root = os.path.join(os.path.dirname(__file__), '..'); out = os.path.join(root, 'public', 'audio'); os.makedirs(out, exist_ok=True)
 load = lambda n: json.load(open(os.path.join(root, 'src', 'data', n), encoding='utf8'))
-jobs = [(f"k-{k['id']}", k['kana'], '-12%') for k in load('kana.json')['kana']] + [(f"w-{w['id']}", w['written'], '-10%') for w in load('words.json')['words']]
-# 直接念會含糊的，換一種寫法再生成
+K = load('kana.json')['kana']
+kata = lambda t: ''.join(chr(ord(c) + 96) if 'ぁ' <= c <= 'ん' else c for c in t)
+SAME = {'を': 'オ', 'ぢ': 'ジ', 'づ': 'ズ'}
+# 單個假名寫成片假名，避免「は」被念成 wa、「へ」被念成 e
+single = lambda k: k.get('written') or (k['kana'] if k['lesson'] <= 3 else SAME.get(k['kana'], kata(k['kana'])))
+jobs = [(f"k-{k['id']}", single(k), '-12%') for k in K] + [(f"k-{k['id']}-x", k['pair']['written'], '-12%') for k in K if 'pair' in k]
+jobs += [(f"w-{w['id']}", w['written'], '-10%') for w in load('words.json')['words']]
+# 漢字有別的讀法，或直接念會含糊的，換一種寫法再生成
 FIX = {'w-au': '会う。', 'k-i': 'イ。'}
+for w in 'uchi watashi myou myouji kyou byakuya ryuu nihon jouzu heta tsuno hanaji soto shita toshi guai ie kuchi tsuki oto sakana nuno ha hi fune hone machi mise michi kumo sora kuruma karada ude koori kyaku sanmyaku kawa'.split():
+    FIX['w-' + w] = next(x['kana'] for x in load('words.json')['words'] if x['id'] == w)
 def go(j):
     name, text, rate = j; text = FIX.get(name, text); path = os.path.join(out, name + '.mp3')
     if os.path.exists(path): return 0
