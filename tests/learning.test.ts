@@ -8,6 +8,7 @@ import { score } from '../src/lib/score'
 import { isCorrect, romaji } from '../src/lib/romaji'
 import { buildSession, DEFAULTS, minutes, options, planToday, quickTest, requeue, REVIEW_CAP, skipTest, type Step } from '../src/lib/session'
 import { dayOf, grade, isDue, level, schedule, usualTime, type Log, type Progress, type Skill } from '../src/lib/srs'
+import { familiar, familiarity, percent } from '../src/lib/familiar'
 import { flipped, isDark } from '../src/lib/theme'
 import { cleanMeta, fromFile, indexedDb, merge, Store, toFile } from '../src/lib/store'
 
@@ -288,5 +289,43 @@ describe('小遊戲', () => {
     expect(cleanMeta({}).best).toEqual({ fast: 0, fall: 0, match: 0 })
     const m = (best: object) => ({ cards: [], logs: [], meta: { best } as any })
     expect(merge(m({ fast: 20, fall: 9, match: 12 }), m({ fast: 15, fall: 30, match: 0 })).meta.best).toEqual({ fast: 20, fall: 30, match: 12 })
+  })
+})
+
+describe('熟悉度', () => {
+  const run = (days: number, right: number, seed = 7) => {
+    const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647)
+    const cards = new Map<string, Progress>(), logs: Log[] = [], curve: number[] = []
+    const go = (id: string, s: Skill, t: number, again = false) => { const ok = rand() < right; logs.push(log({ item: id, skill: s, ok, at: t })); if (!again) { const p = schedule(cards.get(`${id}:${s}`), id, s, ok ? 3 : 1, t); cards.set(p.id, p) } }
+    for (let d = 0; d < days; d++) {
+      const t = NOW + d * DAY, p = planToday(cards, DEFAULTS, t)
+      p.reviews.forEach((r) => go(r.item, r.skill, t)); p.fresh.forEach((k) => { for (const s of ['read', 'listen'] as const) { go(k.id, s, t); go(k.id, s, t, true) } })
+      curve.push(familiar(cards, logs, t).total)
+    }
+    return { cards, logs, curve, end: NOW + (days - 1) * DAY }
+  }
+  it('一步步升到九成以上，不會太早滿', () => {
+    const { curve } = run(150, 0.95)
+    console.log('熟悉度', [1, 7, 14, 30, 46, 60, 90, 120, 150].map((d) => `${d}天 ${percent(curve[d - 1])}`).join('，'))
+    expect(curve[0]).toBeGreaterThan(0); expect(curve[0]).toBeLessThan(5); expect(curve[149]).toBeGreaterThan(90); expect(Math.max(...curve)).toBeLessThanOrEqual(100)
+    for (let i = 7; i < 60; i++) expect(curve[i], `第 ${i + 1} 天比一週前高`).toBeGreaterThan(curve[i - 7])
+  })
+  it('答對率高的人比較高', () => expect(run(40, 0.95).curve[39]).toBeGreaterThan(run(40, 0.7).curve[39]))
+  it('沒學是 0；到複習日之前不降，久沒練才降，但不會歸零', () => {
+    expect(familiar(new Map(), [], NOW)).toEqual({ total: 0, hiragana: 0, katakana: 0 })
+    const { cards, logs, end } = run(20, 0.95), p = schedule(undefined, 'a', 'read', 3, NOW), one = [log({})]
+    expect(familiarity(p, p, one, NOW + DAY)).toBe(familiarity(p, p, one, NOW))
+    const a = familiar(cards, logs, end).total, b = familiar(cards, logs, end + 60 * DAY).total
+    expect(b).toBeLessThan(a); expect(b).toBeGreaterThan(a * 0.4)
+  })
+  it('遊戲答對會升，答錯會降；單詞和成對的詞不影響', () => {
+    const { cards, logs, end } = run(5, 0.9), base = familiar(cards, logs, end).total, more = (o: Partial<Log>) => familiar(cards, [...logs, log({ item: 'a', at: end, ...o })], end).total
+    expect(more({ mode: 'fast' })).toBeGreaterThan(base); expect(more({ mode: 'fast', ok: false })).toBeLessThan(base)
+    expect(more({ item: 'w:sushi', mode: 'word' })).toBe(base); expect(more({ item: 'q-kitte', mode: 'choice' })).toBe(base)
+  })
+  it('沒真的滿就不寫 100', () => expect([99.99, 100, 0, 12.34, 5].map(percent)).toEqual(['99.9%', '100%', '0%', '12.3%', '5%']))
+  it('一萬筆紀錄也算得很快', () => {
+    const { cards } = run(30, 0.9), many = Array.from({ length: 10000 }, (_, i) => log({ item: KANA[i % 200].id })), t = performance.now()
+    familiar(cards, many, NOW); expect(performance.now() - t).toBeLessThan(50)
   })
 })

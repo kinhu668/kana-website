@@ -7,6 +7,8 @@ import { options } from '../lib/session'
 import type { Mode } from '../lib/srs'
 import { play, unlock } from '../lib/sound'
 import { useStore } from './app'
+import { familiar } from '../lib/familiar'
+import { Growth } from './Familiar'
 import { Icon } from './icons'
 
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -219,7 +221,8 @@ export function Game({ kind: want, fresh = [], end }: { kind?: GameKind; fresh?:
     if (record) store.setMeta({ best: { ...store.meta.best, [kind]: r.n } })
     setRes({ ...r, record }); setPhase('over')
   }
-  const start = () => { unlock(); setRound(round + 1); setPhase('play') }
+  const before = useRef(0)
+  const start = () => { before.current = familiar(store.cards, store.logs, Date.now()).total; unlock(); setRound(round + 1); setPhase('play') }
   const bestText = best ? `個人最佳：${kind === 'match' ? `翻 ${best} 次` : `${best} 個`}` : ''
   if (phase === 'play') {
     const p = { key: round, fresh, finish, short: !!end }
@@ -243,6 +246,7 @@ export function Game({ kind: want, fresh = [], end }: { kind?: GameKind; fresh?:
             <h1>{kind === 'match' ? '全部配對了' : res.won ? '全部接住了' : kind === 'fast' ? '時間到' : '這一輪結束了'}</h1>
             <p class="result-n">{res.text ?? <>讀對 <b>{res.n}</b> 個</>}</p>
             <p class={res.record ? 'good' : 'soft'}>{res.record ? '新的個人最佳' : bestText}</p>
+            {!end && <Growth from={before.current} />}
             {res.miss.length > 0 && <div><p>再聽一次這幾個：</p><p>{res.miss.slice(0, 8).map((k) => <button key={k.id} class="chip sound" onClick={() => say(k)} aria-label={`${k.kana} ${k.romaji}，播放`}><span lang="ja">{k.kana}</span><small>{k.romaji}</small></button>)}</p></div>}
           </>
         )}

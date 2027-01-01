@@ -1,3 +1,4 @@
+import { familiarOf, percent } from '../lib/familiar'
 import { audioOf, evolutionOf, glyphs, HISTORIC, KANA, kanaByChar, kanaById, partner, wordsFor, wordsLater, type Kana } from '../lib/content'
 import { play, unlock } from '../lib/sound'
 import { LEVELS, levelOf } from '../lib/srs'
@@ -33,7 +34,7 @@ function Compare({ k }: { k: Kana }) {
 }
 
 export function Detail({ char }: { char: string }) {
-  const { cards } = useStore(), k = kanaByChar.get(char)
+  const { cards, logs } = useStore(), k = kanaByChar.get(char)
   if (!k) return <p>找不到這個字。<a href="#/table">回總表</a></p>
   const list = (k.kind === 'historic' ? HISTORIC : KANA).filter((x) => x.script === k.script), twin = partner(k), i = list.indexOf(k), prev = list[i - 1], next = list[i + 1], evo = evolutionOf(k.kana), now = wordsFor(k), words = now.length ? now : wordsLater(k)
   const skills = [['read', '認讀'], ['listen', '聽辨'], ...(k.kind === 'seion' ? [['write', '寫字']] : [])]
@@ -44,7 +45,7 @@ export function Detail({ char }: { char: string }) {
         <h1 class={k.pair ? 'word' : ''}><span lang="ja">{k.kana}</span> <small>{k.romaji}</small></h1>
         <button class="sound" onClick={() => play(audioOf(k), k.kana)}><Icon name="sound" />發音</button>
       </header>
-      {k.kind !== 'historic' && <ul class="skills">{skills.map(([s, t]) => { const l = levelOf(cards.get(`${k.id}:${s}`)); return <li key={s}><LevelMark level={l} />{t}：{LEVELS[l]}</li> })}</ul>}
+      {k.kind !== 'historic' && <ul class="skills">{skills.map(([s, t]) => { const l = levelOf(cards.get(`${k.id}:${s}`)); return <li key={s}><LevelMark level={l} />{t}：{LEVELS[l]}</li> })}{!k.pair && <li>熟悉度 <b>{percent(familiarOf(k, cards, logs, Date.now()))}</b></li>}</ul>}
       {twin && <p class="usage">{k.script === 'katakana' ? '平' : '片'}假名是 <a href={href(twin.kana)} lang="ja" class="twin">{twin.kana}</a>，讀音一樣。</p>}
       {k.usage && <p class="usage">{k.usage}</p>}
       {k.pair ? <Compare k={k} /> : k.kind === 'yoon' ? <p class="still" lang="ja">{k.kana}</p> : <StrokeOrder k={k} />}

@@ -8,6 +8,8 @@ import { schedule, showRomaji, type Mode, type Skill } from '../lib/srs'
 import { play, preload } from '../lib/sound'
 import type { Store } from '../lib/store'
 import { useStore } from './app'
+import { familiar } from '../lib/familiar'
+import { Growth } from './Familiar'
 import { Game } from './Game'
 import { Icon } from './icons'
 import { Write } from './Write'
@@ -47,7 +49,7 @@ function steps(kind: string, arg: string | undefined, { cards, logs, meta: { set
 
 export function Practice({ kind, arg }: { kind: string; arg?: string }) {
   const store = useStore()
-  const [first] = useState(() => steps(kind, arg, store))
+  const [first] = useState(() => steps(kind, arg, store)), [before] = useState(() => familiar(store.cards, store.logs, Date.now()).total)
   // 跳級測試：每個字還剩幾題沒考，答錯就移除
   const exam = useRef(new Map<string, number>()), passed = useRef<Kana[]>([])
   useState(() => { if (kind === 'skip') for (const x of first) if (x.type === 'ask') exam.current.set(itemOf(x.kana), (exam.current.get(itemOf(x.kana)) ?? 0) + 1) })
@@ -82,7 +84,7 @@ export function Practice({ kind, arg }: { kind: string; arg?: string }) {
     score(store, scored.current, { item, skill, mode, ok, rt, picked, clean, logOnly: step.type === 'word' || step.retry || (step.type === 'write' && step.kana.kind !== 'seion') }, now)
   }
 
-  if (!step) return <Done empty={!first.length} st={stats.current} kind={kind} passed={passed.current} />
+  if (!step) return <Done empty={!first.length} st={stats.current} kind={kind} passed={passed.current} before={before} />
   const label = step.type === 'intro' ? '新字' : PHASE[step.phase]
   return (
     <main class="practice">
@@ -265,7 +267,7 @@ function Typing({ k, exam, answer, next }: AskProps & { k: Kana; exam: boolean }
   )
 }
 
-function Done({ empty, st, kind, passed }: { empty: boolean; kind: string; passed: Kana[]; st: { n: number; ok: number; miss: Map<string, string> } }) {
+function Done({ empty, st, kind, passed, before }: { before: number; empty: boolean; kind: string; passed: Kana[]; st: { n: number; ok: number; miss: Map<string, string> } }) {
   const store = useStore(), miss = [...st.miss].slice(0, 6)
   const tomorrow = useMemo(() => planToday(store.cards, store.meta.settings, Date.now() + 86400000), [])
   return (
@@ -286,8 +288,9 @@ function Done({ empty, st, kind, passed }: { empty: boolean; kind: string; passe
             {kind === 'today' && <p class="soft">明天：複習 {tomorrow.reviews.length} 題{tomorrow.fresh.length > 0 && `，新字 ${tomorrow.fresh.length} 個`}{tomorrow.writes.length > 0 && `，學寫 ${tomorrow.writes.length} 個`}。</p>}
           </>
         )}
+        {!empty && <Growth from={before} />}
       </div>
-      <div class="actions"><a class="button big" href={kind === 'today' || kind === 'more' ? '#/' : '#/drill'}>{kind === 'today' || kind === 'more' ? '回首頁' : '回專練'}</a></div>
+      <div class="actions"><a class="button big" href={kind === 'today' || kind === 'more' ? '#/' : '#/drill'}>{kind === 'today' || kind === 'more' ? '回首頁' : '回練習'}</a></div>
     </main>
   )
 }

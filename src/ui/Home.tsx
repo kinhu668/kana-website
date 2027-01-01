@@ -5,6 +5,7 @@ import { darkNow, flipped, THEME_EVENT } from '../lib/theme'
 import { unlock } from '../lib/sound'
 import { KANA, kanaById, type Script } from '../lib/content'
 import { useStore } from './app'
+import { FamiliarPanel } from './Familiar'
 import { Icon } from './icons'
 import { Grid, Legend, ScriptTabs, sections } from './Table'
 
@@ -60,8 +61,9 @@ export function Home() {
         </section>
       )}
       {backupDue && <p class="notice">有兩週沒備份了。<a href="#/settings">到設定匯出一份</a>，換手機也不怕。</p>}
+      <FamiliarPanel />
       <section>
-        <h2>掌握度</h2>
+        <h2>每個字的掌握度</h2>
         <ScriptTabs now={script} pick={setScript} />
         <Grid kinds={['seion']} script={script} />
         <Legend />
