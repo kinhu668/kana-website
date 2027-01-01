@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.env.*
+# 含個人背景，只留在本機
+CLAUDE.md
+docs/spec.md

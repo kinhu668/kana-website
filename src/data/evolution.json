@@ -1,0 +1,2622 @@
+[
+ {
+  "id": "a",
+  "kana": "あ",
+  "kanji": "安",
+  "script": "hiragana",
+  "summary": "「あ」由整個「安」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%82-420491"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「安」",
+    "text": "上面是「宀」，下面是「女」，一共六筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "「宀」縮成一橫，「女」的撇和橫連成一個圈。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「あ」",
+    "text": "只剩三筆：一橫、一豎、一個圈。"
+   }
+  ],
+  "kanjiWidth": 7,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "宀",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "dot"
+     },
+     {
+      "stroke": 2,
+      "brush": "hook"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       25,
+       29
+      ],
+      [
+       22,
+       35
+      ],
+      [
+       21,
+       42
+      ],
+      [
+       22,
+       37
+      ],
+      [
+       30,
+       34
+      ],
+      [
+       48,
+       30.5
+      ],
+      [
+       66,
+       27.5
+      ],
+      [
+       76,
+       27
+      ],
+      [
+       75,
+       31
+      ],
+      [
+       69,
+       37
+      ]
+     ],
+     "split": [
+      0.16,
+      0.28
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop",
+     "split": [
+      0.05,
+      0.1
+     ]
+    }
+   },
+   {
+    "label": "點和「く」",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       51,
+       12
+      ],
+      [
+       53,
+       17
+      ],
+      [
+       53,
+       23
+      ],
+      [
+       53,
+       30
+      ],
+      [
+       52,
+       37
+      ],
+      [
+       48,
+       50
+      ],
+      [
+       43,
+       63
+      ],
+      [
+       42,
+       71
+      ],
+      [
+       48,
+       80
+      ],
+      [
+       58,
+       91
+      ]
+     ],
+     "split": [
+      0.13,
+      0.3
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "stop",
+     "split": [
+      0.12,
+      0.28
+     ]
+    }
+   },
+   {
+    "label": "「女」的撇和橫",
+    "from": [
+     {
+      "stroke": 4,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 5,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       67,
+       46
+      ],
+      [
+       64,
+       58
+      ],
+      [
+       54,
+       73
+      ],
+      [
+       38,
+       87
+      ],
+      [
+       26,
+       91
+      ],
+      [
+       18,
+       83
+      ],
+      [
+       21,
+       72
+      ],
+      [
+       33,
+       62
+      ],
+      [
+       52,
+       54
+      ],
+      [
+       72,
+       53
+      ],
+      [
+       87,
+       62
+      ],
+      [
+       86,
+       78
+      ],
+      [
+       72,
+       93
+      ]
+     ],
+     "split": [
+      0.26,
+      0.46
+     ]
+    },
+    "to": {
+     "stroke": 2,
+     "brush": "sweep",
+     "split": [
+      0.3,
+      0.44
+     ]
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/5b89-200005798.jpg",
+     "book": "世間胸算用",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+5B89/#200005798"
+    }
+   ]
+  }
+ },
+ {
+  "id": "i",
+  "kana": "い",
+  "kanji": "以",
+  "script": "hiragana",
+  "summary": "「い」由整個「以」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%84-429839"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「以」",
+    "text": "左邊一豎一提，中間一點，右邊像「人」，一共五筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "左邊連成一個小鉤，中間的點和「人」連成右邊一筆。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「い」",
+    "text": "只剩左右兩筆，右邊較短。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "左邊的豎和提",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     },
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       21,
+       30
+      ],
+      [
+       23,
+       48
+      ],
+      [
+       26,
+       70
+      ],
+      [
+       31,
+       76
+      ],
+      [
+       41,
+       64
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "點和「人」",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "dot"
+     },
+     {
+      "stroke": 3,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 4,
+      "brush": "dot"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       46,
+       28
+      ],
+      [
+       54,
+       40
+      ],
+      [
+       66,
+       34
+      ],
+      [
+       80,
+       26
+      ],
+      [
+       77,
+       42
+      ],
+      [
+       66,
+       62
+      ],
+      [
+       58,
+       74
+      ],
+      [
+       68,
+       68
+      ],
+      [
+       80,
+       70
+      ],
+      [
+       90,
+       82
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/4ee5-200004107.jpg",
+     "book": "二人比丘尼",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+4EE5/#200004107"
+    }
+   ]
+  }
+ },
+ {
+  "id": "u",
+  "kana": "う",
+  "kanji": "宇",
+  "script": "hiragana",
+  "summary": "「う」由整個「宇」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%86-438129"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「宇」",
+    "text": "上面是「宀」，下面是「于」，一共六筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "最上面的點留著，「宀」和「于」連成一筆彎下來。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「う」",
+    "text": "只剩兩筆：一點，一個彎。"
+   }
+  ],
+  "kanjiWidth": 7,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "最上面的點",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       49,
+       12
+      ],
+      [
+       52,
+       17
+      ],
+      [
+       54,
+       23
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "「宀」的其餘部分和「于」",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "dot"
+     },
+     {
+      "stroke": 2,
+      "brush": "hook"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop"
+     },
+     {
+      "stroke": 4,
+      "brush": "stop"
+     },
+     {
+      "stroke": 5,
+      "brush": "hook"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       27,
+       33
+      ],
+      [
+       24,
+       43
+      ],
+      [
+       34,
+       38
+      ],
+      [
+       56,
+       33
+      ],
+      [
+       78,
+       31
+      ],
+      [
+       70,
+       42
+      ],
+      [
+       50,
+       51
+      ],
+      [
+       66,
+       53
+      ],
+      [
+       73,
+       64
+      ],
+      [
+       67,
+       80
+      ],
+      [
+       50,
+       97
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/5b87-200008316.jpg",
+     "book": "武家義理物語",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+5B87/#200008316"
+    }
+   ]
+  }
+ },
+ {
+  "id": "e",
+  "kana": "え",
+  "kanji": "衣",
+  "script": "hiragana",
+  "summary": "「え」由整個「衣」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%88-442787"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「衣」",
+    "text": "上面一點一橫，下面是撇、豎提、撇、捺，一共六筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "一點留在上面，其餘的筆畫一路連到底。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「え」",
+    "text": "只剩兩筆：一點，和一筆彎到底。"
+   }
+  ],
+  "kanjiWidth": 7,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "最上面的點",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       50,
+       12
+      ],
+      [
+       53,
+       17
+      ],
+      [
+       55,
+       24
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "其餘五筆連成一筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     },
+     {
+      "stroke": 2,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 3,
+      "brush": "hook"
+     },
+     {
+      "stroke": 4,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 5,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       22,
+       37
+      ],
+      [
+       48,
+       33
+      ],
+      [
+       74,
+       30
+      ],
+      [
+       58,
+       48
+      ],
+      [
+       24,
+       76
+      ],
+      [
+       40,
+       64
+      ],
+      [
+       43,
+       78
+      ],
+      [
+       44,
+       92
+      ],
+      [
+       56,
+       80
+      ],
+      [
+       70,
+       56
+      ],
+      [
+       58,
+       60
+      ],
+      [
+       70,
+       78
+      ],
+      [
+       92,
+       89
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/8863-100249371.jpg",
+     "book": "鼎左秘録",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+8863/#100249371"
+    }
+   ]
+  }
+ },
+ {
+  "id": "o",
+  "kana": "お",
+  "kanji": "於",
+  "script": "hiragana",
+  "summary": "「お」由整個「於」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%8A-448339"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「於」",
+    "text": "左邊是「方」，右邊是「人」加兩點，一共八筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "「方」的上半變成一橫，下半和「人」連成一筆，兩點併成一點。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「お」",
+    "text": "只剩三筆：一橫，一豎帶一個大圈，右上一點。"
+   }
+  ],
+  "kanjiWidth": 6.2,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "「方」的點和橫",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     },
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       35,
+       17
+      ],
+      [
+       35,
+       27
+      ],
+      [
+       26,
+       37
+      ],
+      [
+       17,
+       39
+      ],
+      [
+       36,
+       35
+      ],
+      [
+       54,
+       31
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop",
+     "split": [
+      0.12,
+      0.22
+     ]
+    }
+   },
+   {
+    "label": "「方」的下半和「人」",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 2,
+      "brush": "hook"
+     },
+     {
+      "stroke": 4,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 5,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       37,
+       38
+      ],
+      [
+       33,
+       56
+      ],
+      [
+       20,
+       78
+      ],
+      [
+       32,
+       54
+      ],
+      [
+       45,
+       50
+      ],
+      [
+       42,
+       74
+      ],
+      [
+       30,
+       88
+      ],
+      [
+       44,
+       68
+      ],
+      [
+       60,
+       46
+      ],
+      [
+       72,
+       30
+      ],
+      [
+       84,
+       38
+      ],
+      [
+       95,
+       54
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "右下的兩點",
+    "from": [
+     {
+      "stroke": 6,
+      "brush": "dot"
+     },
+     {
+      "stroke": 7,
+      "brush": "dot"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       64,
+       52
+      ],
+      [
+       74,
+       62
+      ],
+      [
+       68,
+       72
+      ],
+      [
+       66,
+       78
+      ],
+      [
+       76,
+       86
+      ],
+      [
+       84,
+       93
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 2,
+     "brush": "dot"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/65bc-100249476.jpg",
+     "book": "飯百珍伝",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+65BC/#100249476"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ka",
+  "kana": "か",
+  "kanji": "加",
+  "script": "hiragana",
+  "summary": "「か」由整個「加」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%8B-456254"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「加」",
+    "text": "左邊是「力」，右邊是「口」，一共五筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "「力」幾乎不變，右邊的「口」縮小，快連成一點。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「か」",
+    "text": "「力」還看得出來，「口」只剩右上一點。"
+   }
+  ],
+  "kanjiWidth": 7.2,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "「力」的第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "hook"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       13,
+       45
+      ],
+      [
+       32,
+       42
+      ],
+      [
+       48,
+       40
+      ],
+      [
+       51,
+       50
+      ],
+      [
+       45,
+       74
+      ],
+      [
+       37,
+       87
+      ],
+      [
+       30,
+       82
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "「力」的第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       37,
+       18
+      ],
+      [
+       35,
+       38
+      ],
+      [
+       27,
+       62
+      ],
+      [
+       12,
+       86
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "「口」",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop"
+     },
+     {
+      "stroke": 4,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       66,
+       42
+      ],
+      [
+       68,
+       58
+      ],
+      [
+       70,
+       70
+      ],
+      [
+       70,
+       52
+      ],
+      [
+       80,
+       44
+      ],
+      [
+       91,
+       46
+      ],
+      [
+       88,
+       62
+      ],
+      [
+       76,
+       74
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/52a0-200003076.jpg",
+     "book": "好色一代男",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+52A0/#200003076"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ki",
+  "kana": "き",
+  "kanji": "幾",
+  "script": "hiragana",
+  "summary": "「き」由整個「幾」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%8D-471819"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「幾」",
+    "text": "上面兩個「幺」，中間一長橫，右邊一條長長的斜鉤，一共十二筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "兩個「幺」併成一橫，下面的小筆畫連成一道彎。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「き」",
+    "text": "剩四筆：兩橫、一斜、底下一彎。"
+   }
+  ],
+  "kanjiWidth": 4.9,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "兩個「幺」",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     },
+     {
+      "stroke": 1,
+      "brush": "stop"
+     },
+     {
+      "stroke": 2,
+      "brush": "dot"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop"
+     },
+     {
+      "stroke": 4,
+      "brush": "stop"
+     },
+     {
+      "stroke": 5,
+      "brush": "dot"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       24,
+       18
+      ],
+      [
+       17,
+       30
+      ],
+      [
+       30,
+       28
+      ],
+      [
+       22,
+       42
+      ],
+      [
+       40,
+       36
+      ],
+      [
+       56,
+       20
+      ],
+      [
+       54,
+       32
+      ],
+      [
+       70,
+       26
+      ],
+      [
+       64,
+       38
+      ],
+      [
+       84,
+       34
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "長橫",
+    "from": [
+     {
+      "stroke": 6,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       14,
+       62
+      ],
+      [
+       50,
+       58
+      ],
+      [
+       91,
+       55
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "斜鉤",
+    "from": [
+     {
+      "stroke": 9,
+      "brush": "hook"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       47,
+       13
+      ],
+      [
+       51,
+       42
+      ],
+      [
+       63,
+       72
+      ],
+      [
+       82,
+       95
+      ],
+      [
+       88,
+       84
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 2,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "下面的小筆畫",
+    "from": [
+     {
+      "stroke": 7,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 8,
+      "brush": "dot"
+     },
+     {
+      "stroke": 10,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 11,
+      "brush": "dot"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       28,
+       66
+      ],
+      [
+       18,
+       90
+      ],
+      [
+       30,
+       80
+      ],
+      [
+       42,
+       88
+      ],
+      [
+       58,
+       88
+      ],
+      [
+       76,
+       74
+      ],
+      [
+       86,
+       62
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 3,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/5e7e-200004148.jpg",
+     "book": "椿説弓張月",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+5E7E/#200004148"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ku",
+  "kana": "く",
+  "kanji": "久",
+  "script": "hiragana",
+  "summary": "「く」由整個「久」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%8F-482023"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「久」",
+    "text": "撇、橫撇、捺，一共三筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "三筆連成一筆，左邊的轉折越來越明顯。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「く」",
+    "text": "只剩一筆：往左下，再轉往右下。"
+   }
+  ],
+  "kanjiWidth": 8,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "三筆連成一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       43,
+       17
+      ],
+      [
+       36,
+       32
+      ],
+      [
+       20,
+       50
+      ],
+      [
+       38,
+       34
+      ],
+      [
+       62,
+       29
+      ],
+      [
+       52,
+       50
+      ],
+      [
+       22,
+       82
+      ],
+      [
+       44,
+       62
+      ],
+      [
+       64,
+       74
+      ],
+      [
+       90,
+       92
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop",
+     "split": [
+      0.16,
+      0.2,
+      0.47,
+      0.53
+     ]
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/4e45-200004107.jpg",
+     "book": "二人比丘尼",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+4E45/#200004107"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ke",
+  "kana": "け",
+  "kanji": "計",
+  "script": "hiragana",
+  "summary": "「け」由整個「計」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%91-487968"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「計」",
+    "text": "左邊是「言」，右邊是「十」，一共九筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "「言」的七筆連成彎彎的一筆，「十」不變。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「け」",
+    "text": "「言」變成左邊一豎，「十」還在右邊。"
+   }
+  ],
+  "kanjiWidth": 5.8,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "「言」",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     },
+     {
+      "stroke": 1,
+      "brush": "stop"
+     },
+     {
+      "stroke": 2,
+      "brush": "stop"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop"
+     },
+     {
+      "stroke": 4,
+      "brush": "stop"
+     },
+     {
+      "stroke": 5,
+      "brush": "stop"
+     },
+     {
+      "stroke": 6,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       26,
+       16
+      ],
+      [
+       30,
+       24
+      ],
+      [
+       16,
+       36
+      ],
+      [
+       44,
+       32
+      ],
+      [
+       22,
+       46
+      ],
+      [
+       40,
+       46
+      ],
+      [
+       24,
+       58
+      ],
+      [
+       36,
+       60
+      ],
+      [
+       24,
+       74
+      ],
+      [
+       26,
+       90
+      ],
+      [
+       42,
+       78
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "「十」的橫",
+    "from": [
+     {
+      "stroke": 7,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       54,
+       48
+      ],
+      [
+       74,
+       45
+      ],
+      [
+       95,
+       43
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "「十」的豎",
+    "from": [
+     {
+      "stroke": 8,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       75,
+       14
+      ],
+      [
+       76,
+       50
+      ],
+      [
+       74,
+       96
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/8a08-100249537.jpg",
+     "book": "料理珍味集",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+8A08/#100249537"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ko",
+  "kana": "こ",
+  "kanji": "己",
+  "script": "hiragana",
+  "summary": "「こ」由整個「己」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%93-493368"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「己」",
+    "text": "橫折、橫、豎彎鉤，一共三筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "上面兩筆併成一筆，下面只剩一個彎。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「こ」",
+    "text": "只剩上下兩筆，中間空開。"
+   }
+  ],
+  "kanjiWidth": 7.6,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "上面兩筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     },
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       27,
+       23
+      ],
+      [
+       54,
+       20
+      ],
+      [
+       78,
+       19
+      ],
+      [
+       77,
+       32
+      ],
+      [
+       66,
+       42
+      ],
+      [
+       48,
+       45
+      ],
+      [
+       32,
+       47
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "hook",
+     "split": [
+      0.7,
+      0.78
+     ]
+    }
+   },
+   {
+    "label": "豎彎鉤",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "hook"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       26,
+       50
+      ],
+      [
+       25,
+       74
+      ],
+      [
+       36,
+       90
+      ],
+      [
+       62,
+       92
+      ],
+      [
+       88,
+       84
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/5df1-200008003.jpg",
+     "book": "歌学提要",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+5DF1/#200008003"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sa",
+  "kana": "さ",
+  "kanji": "左",
+  "script": "hiragana",
+  "summary": "「さ」由整個「左」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%95-506834"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「左」",
+    "text": "上面是橫和撇，下面是「工」，一共五筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "橫和撇留著，下面的「工」連成一筆。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「さ」",
+    "text": "只剩三筆：一橫、一斜、底下一彎。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "橫",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       22,
+       41
+      ],
+      [
+       52,
+       37
+      ],
+      [
+       84,
+       32
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "撇",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       52,
+       14
+      ],
+      [
+       47,
+       40
+      ],
+      [
+       30,
+       76
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "「工」",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop"
+     },
+     {
+      "stroke": 4,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       46,
+       62
+      ],
+      [
+       62,
+       59
+      ],
+      [
+       76,
+       59
+      ],
+      [
+       62,
+       70
+      ],
+      [
+       54,
+       82
+      ],
+      [
+       40,
+       90
+      ],
+      [
+       62,
+       92
+      ],
+      [
+       90,
+       88
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/5de6-100249371.jpg",
+     "book": "鼎左秘録",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+5DE6/#100249371"
+    }
+   ]
+  }
+ },
+ {
+  "id": "shi",
+  "kana": "し",
+  "kanji": "之",
+  "script": "hiragana",
+  "summary": "「し」由整個「之」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%97-515145"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「之」",
+    "text": "一點、橫撇、捺，一共三筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "三筆連成一條彎彎曲曲的線。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「し」",
+    "text": "彎都拉直了，只剩一筆：往下，再往右上提。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "三筆連成一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     },
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       46,
+       14
+      ],
+      [
+       51,
+       26
+      ],
+      [
+       40,
+       36
+      ],
+      [
+       58,
+       34
+      ],
+      [
+       64,
+       42
+      ],
+      [
+       48,
+       58
+      ],
+      [
+       34,
+       74
+      ],
+      [
+       48,
+       84
+      ],
+      [
+       88,
+       90
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/4e4b-200003076.jpg",
+     "book": "好色一代男",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+4E4B/#200003076"
+    }
+   ]
+  }
+ },
+ {
+  "id": "su",
+  "kana": "す",
+  "kanji": "寸",
+  "script": "hiragana",
+  "summary": "「す」由整個「寸」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%99-539377"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「寸」",
+    "text": "橫、豎鉤、點，一共三筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "豎鉤往左繞上去接那一點，就繞出一個圈。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「す」",
+    "text": "只剩兩筆：一橫，和中間打了圈的一豎。"
+   }
+  ],
+  "kanjiWidth": 8,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "橫",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       14,
+       40
+      ],
+      [
+       52,
+       36
+      ],
+      [
+       95,
+       34
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "豎鉤和點",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "hook"
+     },
+     {
+      "stroke": 2,
+      "brush": "dot"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       65,
+       13
+      ],
+      [
+       66,
+       44
+      ],
+      [
+       65,
+       72
+      ],
+      [
+       54,
+       80
+      ],
+      [
+       41,
+       70
+      ],
+      [
+       42,
+       56
+      ],
+      [
+       54,
+       54
+      ],
+      [
+       62,
+       68
+      ],
+      [
+       52,
+       90
+      ]
+     ],
+     "split": [
+      0.5,
+      0.62
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "sweep",
+     "split": [
+      0.48,
+      0.56
+     ]
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/5bf8-100249371.jpg",
+     "book": "鼎左秘録",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+5BF8/#100249371"
+    }
+   ]
+  }
+ },
+ {
+  "id": "se",
+  "kana": "せ",
+  "kanji": "世",
+  "script": "hiragana",
+  "summary": "「せ」由整個「世」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%9B-544340"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「世」",
+    "text": "一長橫、三豎、底下一個折，一共五筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "中間和右邊的豎連成一個小鉤，左邊的長折不變。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「せ」",
+    "text": "只剩三筆：一橫、右邊短鉤、左邊長彎。"
+   }
+  ],
+  "kanjiWidth": 7.2,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "長橫",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       11,
+       48
+      ],
+      [
+       52,
+       44
+      ],
+      [
+       97,
+       40
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "中間和右邊的豎",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop",
+      "reverse": true
+     },
+     {
+      "stroke": 1,
+      "brush": "stop",
+      "reverse": true
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       77,
+       18
+      ],
+      [
+       78,
+       42
+      ],
+      [
+       74,
+       62
+      ],
+      [
+       62,
+       66
+      ],
+      [
+       53,
+       62
+      ],
+      [
+       51,
+       48
+      ],
+      [
+       51,
+       34
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 1,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "左邊的長折",
+    "from": [
+     {
+      "stroke": 4,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       31,
+       24
+      ],
+      [
+       32,
+       58
+      ],
+      [
+       34,
+       84
+      ],
+      [
+       56,
+       90
+      ],
+      [
+       88,
+       87
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/4e16-200003967.jpg",
+     "book": "おらが春",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+4E16/#200003967"
+    }
+   ]
+  }
+ },
+ {
+  "id": "so",
+  "kana": "そ",
+  "kanji": "曽",
+  "script": "hiragana",
+  "summary": "「そ」由整個「曽」字的草書變來。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%9D-551569"
+   }
+  ],
+  "stages": [
+   {
+    "label": "楷書",
+    "title": "漢字「曽」",
+    "text": "上面兩點，中間像「田」，下面是「日」，一共十一筆。"
+   },
+   {
+    "label": "草書",
+    "title": "寫快了，筆畫連起來",
+    "text": "上面的兩點還看得見，下面變成一路往下的彎。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "平假名「そ」",
+    "text": "只剩一筆：上面折兩次，下面一個彎。"
+   }
+  ],
+  "kanjiWidth": 5.2,
+  "kanaWidth": 8.4,
+  "tracks": [
+   {
+    "label": "十一筆連成一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     },
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     },
+     {
+      "stroke": 2,
+      "brush": "stop"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop"
+     },
+     {
+      "stroke": 4,
+      "brush": "stop"
+     },
+     {
+      "stroke": 5,
+      "brush": "stop"
+     },
+     {
+      "stroke": 6,
+      "brush": "stop"
+     },
+     {
+      "stroke": 7,
+      "brush": "stop"
+     },
+     {
+      "stroke": 8,
+      "brush": "stop"
+     },
+     {
+      "stroke": 9,
+      "brush": "stop"
+     },
+     {
+      "stroke": 10,
+      "brush": "stop"
+     }
+    ],
+    "cursive": {
+     "path": [
+      [
+       34,
+       14
+      ],
+      [
+       42,
+       24
+      ],
+      [
+       68,
+       14
+      ],
+      [
+       58,
+       28
+      ],
+      [
+       32,
+       38
+      ],
+      [
+       74,
+       36
+      ],
+      [
+       56,
+       48
+      ],
+      [
+       36,
+       58
+      ],
+      [
+       72,
+       58
+      ],
+      [
+       52,
+       68
+      ],
+      [
+       44,
+       80
+      ],
+      [
+       54,
+       92
+      ],
+      [
+       72,
+       92
+      ]
+     ]
+    },
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [],
+  "references": {
+   "items": [
+    {
+     "src": "ref/66fd-200005798.jpg",
+     "book": "世間胸算用",
+     "url": "https://codh.rois.ac.jp/char-shape/unicode/U+66FD/#200005798"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ka-kata",
+  "kana": "カ",
+  "kanji": "加",
+  "script": "katakana",
+  "summary": "「カ」取自「加」的左半邊「力」。",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%8B-456254"
+   }
+  ],
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「加」",
+    "text": "左邊是「力」，右邊是「口」，一共五筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下「力」",
+    "text": "右邊的「口」淡出，紅色的「力」就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「カ」",
+    "text": "「力」放大、擺正，就是「カ」，還是兩筆。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "力 第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "力 第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   }
+  ]
+ }
+]

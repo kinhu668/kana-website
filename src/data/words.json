@@ -1,0 +1,230 @@
+{
+ "source": "JMdict（EDRDG，CC BY-SA 4.0）核對寫法、讀音與詞義；中文為本站翻譯",
+ "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+ "words": [
+  {
+   "id": "ai",
+   "kana": "あい",
+   "written": "愛",
+   "zh": "愛",
+   "level": null
+  },
+  {
+   "id": "ie",
+   "kana": "いえ",
+   "written": "家",
+   "zh": "房子、家",
+   "level": null
+  },
+  {
+   "id": "ao",
+   "kana": "あお",
+   "written": "青",
+   "zh": "藍色",
+   "level": null
+  },
+  {
+   "id": "ue",
+   "kana": "うえ",
+   "written": "上",
+   "zh": "上面",
+   "level": null
+  },
+  {
+   "id": "au",
+   "kana": "あう",
+   "written": "会う",
+   "zh": "見面",
+   "level": null
+  },
+  {
+   "id": "e",
+   "kana": "え",
+   "written": "絵",
+   "zh": "圖畫",
+   "level": null
+  },
+  {
+   "id": "iu",
+   "kana": "いう",
+   "written": "言う",
+   "zh": "說",
+   "level": null
+  },
+  {
+   "id": "oi",
+   "kana": "おい",
+   "written": "甥",
+   "zh": "外甥、姪子",
+   "level": null
+  },
+  {
+   "id": "kao",
+   "kana": "かお",
+   "written": "顔",
+   "zh": "臉",
+   "level": null
+  },
+  {
+   "id": "eki",
+   "kana": "えき",
+   "written": "駅",
+   "zh": "車站",
+   "level": null
+  },
+  {
+   "id": "aka",
+   "kana": "あか",
+   "written": "赤",
+   "zh": "紅色",
+   "level": null
+  },
+  {
+   "id": "ike",
+   "kana": "いけ",
+   "written": "池",
+   "zh": "池塘",
+   "level": null
+  },
+  {
+   "id": "koe",
+   "kana": "こえ",
+   "written": "声",
+   "zh": "聲音",
+   "level": null
+  },
+  {
+   "id": "kiku",
+   "kana": "きく",
+   "written": "聞く",
+   "zh": "聽",
+   "level": null
+  },
+  {
+   "id": "kaku",
+   "kana": "かく",
+   "written": "書く",
+   "zh": "寫",
+   "level": null
+  },
+  {
+   "id": "iku",
+   "kana": "いく",
+   "written": "行く",
+   "zh": "去",
+   "level": null
+  },
+  {
+   "id": "aki",
+   "kana": "あき",
+   "written": "秋",
+   "zh": "秋天",
+   "level": null
+  },
+  {
+   "id": "koko",
+   "kana": "ここ",
+   "written": "ここ",
+   "zh": "這裡",
+   "level": null
+  },
+  {
+   "id": "keiko",
+   "kana": "けいこ",
+   "written": "稽古",
+   "zh": "練習（學藝、學武）",
+   "level": null
+  },
+  {
+   "id": "oka",
+   "kana": "おか",
+   "written": "丘",
+   "zh": "小山丘",
+   "level": null
+  },
+  {
+   "id": "asa",
+   "kana": "あさ",
+   "written": "朝",
+   "zh": "早上",
+   "level": null
+  },
+  {
+   "id": "sake",
+   "kana": "さけ",
+   "written": "酒",
+   "zh": "酒",
+   "level": null
+  },
+  {
+   "id": "sushi",
+   "kana": "すし",
+   "written": "寿司",
+   "zh": "壽司",
+   "level": null
+  },
+  {
+   "id": "isu",
+   "kana": "いす",
+   "written": "椅子",
+   "zh": "椅子",
+   "level": null
+  },
+  {
+   "id": "shio",
+   "kana": "しお",
+   "written": "塩",
+   "zh": "鹽",
+   "level": null
+  },
+  {
+   "id": "sekai",
+   "kana": "せかい",
+   "written": "世界",
+   "zh": "世界",
+   "level": null
+  },
+  {
+   "id": "ase",
+   "kana": "あせ",
+   "written": "汗",
+   "zh": "汗",
+   "level": null
+  },
+  {
+   "id": "soko",
+   "kana": "そこ",
+   "written": "そこ",
+   "zh": "那裡",
+   "level": null
+  },
+  {
+   "id": "uso",
+   "kana": "うそ",
+   "written": "嘘",
+   "zh": "謊話",
+   "level": null
+  },
+  {
+   "id": "kasa",
+   "kana": "かさ",
+   "written": "傘",
+   "zh": "雨傘",
+   "level": null
+  },
+  {
+   "id": "suika",
+   "kana": "すいか",
+   "written": "西瓜",
+   "zh": "西瓜",
+   "level": null
+  },
+  {
+   "id": "kusa",
+   "kana": "くさ",
+   "written": "草",
+   "zh": "草",
+   "level": null
+  }
+ ]
+}

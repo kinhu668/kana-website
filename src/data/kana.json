@@ -1,0 +1,350 @@
+{
+ "readingSource": "粵拼、國語拼音：Unicode Unihan；日語音讀：Unihan kJapanese",
+ "readingUrl": "https://www.unicode.org/charts/unihan.html",
+ "kana": [
+  {
+   "id": "a",
+   "kana": "あ",
+   "romaji": "a",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "a",
+   "col": 0,
+   "lesson": 1,
+   "origin": "安",
+   "jyutping": "on1",
+   "pinyin": "ān",
+   "kaiping": null,
+   "on": "ア(ン)",
+   "readingNote": "國語的 ān 去掉後面的 n，就是 a。",
+   "mnemonic": "「安」寫快了，一橫、一豎，再繞一個大圈。",
+   "similar": [
+    {
+     "kana": "お",
+     "tip": "お 右上多一點，圈也比較扁。"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "kana": "い",
+   "romaji": "i",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "a",
+   "col": 1,
+   "lesson": 1,
+   "origin": "以",
+   "jyutping": "ji5",
+   "pinyin": "yǐ",
+   "kaiping": null,
+   "on": "イ",
+   "readingNote": "粵語 ji5 和國語 yǐ 的韻母都是 i，直接對上。",
+   "mnemonic": "「以」只剩左右兩筆，像兩個人並排站著。",
+   "similar": [
+    {
+     "kana": "り",
+     "tip": "り 右邊那筆長；い 左邊那筆長。"
+    }
+   ]
+  },
+  {
+   "id": "u",
+   "kana": "う",
+   "romaji": "u",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "a",
+   "col": 2,
+   "lesson": 1,
+   "origin": "宇",
+   "jyutping": "jyu5",
+   "pinyin": "yǔ",
+   "kaiping": null,
+   "on": "ウ",
+   "readingNote": "",
+   "mnemonic": "「宇」的屋頂只剩一點，下面留一個大彎。",
+   "similar": [
+    {
+     "kana": "ら",
+     "tip": "ら 的第二筆先往下，再彎出去；う 的第二筆從左邊直接彎下來。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "kana": "え",
+   "romaji": "e",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "a",
+   "col": 3,
+   "lesson": 1,
+   "origin": "衣",
+   "jyutping": "ji1",
+   "pinyin": "yī",
+   "kaiping": null,
+   "on": "エ（「衣」也讀 イ）",
+   "readingNote": "讀 e 是日語的古老讀音，和粵語、國語都對不上，要單獨記。",
+   "mnemonic": "像一個人穿著長衣，衣襬拖在地上往前走。",
+   "similar": [
+    {
+     "kana": "ん",
+     "tip": "ん 上面沒有那一點。"
+    }
+   ]
+  },
+  {
+   "id": "o",
+   "kana": "お",
+   "romaji": "o",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "a",
+   "col": 4,
+   "lesson": 1,
+   "origin": "於",
+   "jyutping": "jyu1",
+   "pinyin": "yú",
+   "kaiping": null,
+   "on": "オ",
+   "readingNote": "",
+   "mnemonic": "「於」右邊的兩點，變成右上角的一點。",
+   "similar": [
+    {
+     "kana": "あ",
+     "tip": "あ 右上沒有點。有點的是 お。"
+    }
+   ]
+  },
+  {
+   "id": "ka",
+   "kana": "か",
+   "romaji": "ka",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 0,
+   "lesson": 2,
+   "origin": "加",
+   "jyutping": "gaa1",
+   "pinyin": "jiā",
+   "kaiping": null,
+   "on": "カ",
+   "readingNote": "粵語 gaa1 的聲母和 ka 很接近，國語 jiā 差得比較遠。",
+   "mnemonic": "左邊還是「力」，右上那一點是「口」變的。",
+   "similar": [
+    {
+     "kana": "が",
+     "tip": "が 右上多兩小點，是濁音 ga。"
+    }
+   ]
+  },
+  {
+   "id": "ki",
+   "kana": "き",
+   "romaji": "ki",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 1,
+   "lesson": 2,
+   "origin": "幾",
+   "jyutping": "gei2",
+   "pinyin": "jǐ",
+   "kaiping": null,
+   "on": "キ",
+   "readingNote": "粵語 gei2 的聲母和 ki 接近，國語 jǐ 的韻母和 ki 接近，合起來就是 ki。",
+   "mnemonic": "兩橫加一斜，底下一個彎，像一把鑰匙。",
+   "similar": [
+    {
+     "kana": "さ",
+     "tip": "さ 只有一橫，き 有兩橫。"
+    }
+   ]
+  },
+  {
+   "id": "ku",
+   "kana": "く",
+   "romaji": "ku",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 2,
+   "lesson": 2,
+   "origin": "久",
+   "jyutping": "gau2",
+   "pinyin": "jiǔ",
+   "kaiping": null,
+   "on": "ク（也讀 キュウ）",
+   "readingNote": "粵語 gau2 的聲母和 ku 接近。",
+   "mnemonic": "「久」只剩一個轉折，像一張向右張開的嘴。",
+   "similar": [
+    {
+     "kana": "へ",
+     "tip": "へ 像屋頂，開口朝下；く 開口朝右。"
+    }
+   ]
+  },
+  {
+   "id": "ke",
+   "kana": "け",
+   "romaji": "ke",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 3,
+   "lesson": 2,
+   "origin": "計",
+   "jyutping": "gai3",
+   "pinyin": "jì",
+   "kaiping": null,
+   "on": "ケイ",
+   "readingNote": "粵語 gai3 和 ケイ 對得上；後面「世」sai3 → セ 也是同樣的規律。",
+   "mnemonic": "左邊一豎是「言」，右邊是「十」，合起來還是「計」。",
+   "similar": [
+    {
+     "kana": "は",
+     "tip": "は 右下有一個圈，け 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "ko",
+   "kana": "こ",
+   "romaji": "ko",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 4,
+   "lesson": 2,
+   "origin": "己",
+   "jyutping": "gei2",
+   "pinyin": "jǐ",
+   "kaiping": null,
+   "on": "コ（也讀 キ）",
+   "readingNote": "粵語 gei2 的聲母接近 k，但韻母不同，只能幫忙記一半。",
+   "mnemonic": "「己」只剩一頭一腳，中間空了。",
+   "similar": [
+    {
+     "kana": "に",
+     "tip": "に 左邊多一豎。"
+    }
+   ]
+  },
+  {
+   "id": "sa",
+   "kana": "さ",
+   "romaji": "sa",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 0,
+   "lesson": 3,
+   "origin": "左",
+   "jyutping": "zo2",
+   "pinyin": "zuǒ",
+   "kaiping": null,
+   "on": "サ",
+   "readingNote": "",
+   "mnemonic": "「左」的一橫和一撇還在，底下的「工」變成一個彎。",
+   "similar": [
+    {
+     "kana": "き",
+     "tip": "き 有兩橫，さ 只有一橫。"
+    },
+    {
+     "kana": "ち",
+     "tip": "ち 的肚子朝右，像數字 5；さ 的彎朝左下收。"
+    }
+   ]
+  },
+  {
+   "id": "shi",
+   "kana": "し",
+   "romaji": "shi",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 1,
+   "lesson": 3,
+   "origin": "之",
+   "jyutping": "zi1",
+   "pinyin": "zhī",
+   "kaiping": null,
+   "on": "シ",
+   "readingNote": "粵語 zi1 的韻母也是 i，只要把聲母換成 sh。",
+   "mnemonic": "「之」的彎全拉直了，像一個魚鉤。",
+   "similar": [
+    {
+     "kana": "つ",
+     "tip": "つ 是橫躺的；し 是直的。"
+    }
+   ]
+  },
+  {
+   "id": "su",
+   "kana": "す",
+   "romaji": "su",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 2,
+   "lesson": 3,
+   "origin": "寸",
+   "jyutping": "cyun3",
+   "pinyin": "cùn",
+   "kaiping": null,
+   "on": "スン",
+   "readingNote": "國語 cùn 去掉 n，聲母換成 s，就接近 su。",
+   "mnemonic": "「寸」的豎畫在中間打了一個圈。",
+   "similar": [
+    {
+     "kana": "む",
+     "tip": "む 的圈在左邊，右上還有一點。"
+    }
+   ]
+  },
+  {
+   "id": "se",
+   "kana": "せ",
+   "romaji": "se",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 3,
+   "lesson": 3,
+   "origin": "世",
+   "jyutping": "sai3",
+   "pinyin": "shì",
+   "kaiping": null,
+   "on": "セ（也讀 セイ）",
+   "readingNote": "粵語 sai3 和 セイ 對得上，和「計」gai3 → ケイ 是同樣的規律。",
+   "mnemonic": "「世」少了中間那一豎。",
+   "similar": []
+  },
+  {
+   "id": "so",
+   "kana": "そ",
+   "romaji": "so",
+   "script": "hiragana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 4,
+   "lesson": 3,
+   "origin": "曽",
+   "jyutping": "zang1",
+   "pinyin": "zēng",
+   "kaiping": null,
+   "on": "ソ（也讀 ソウ）",
+   "readingNote": "",
+   "mnemonic": "「曽」上面兩點變成開頭的折，下面一路彎到底。",
+   "similar": [
+    {
+     "kana": "て",
+     "tip": "て 只有一橫一彎，開頭沒有那個折。"
+    }
+   ]
+  }
+ ]
+}
