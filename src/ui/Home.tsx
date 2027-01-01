@@ -1,9 +1,10 @@
+import { useState } from 'preact/hooks'
 import { minutes, planToday } from '../lib/session'
 import { dayOf } from '../lib/srs'
 import { unlock } from '../lib/sound'
-import { KANA, kanaById } from '../lib/content'
+import { KANA, kanaById, type Script } from '../lib/content'
 import { useStore } from './app'
-import { Grid, Legend, SECTIONS } from './Table'
+import { Grid, Legend, ScriptTabs, sections } from './Table'
 
 const isIos = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
 export const installed = () => matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone === true
@@ -18,6 +19,7 @@ export function Home() {
   const all = KANA.every((k) => cards.has(`${k.id}:read`))
   const backupDue = started && now - Math.max(meta.lastBackup, meta.started) > 14 * 86400000
   const show = plan.fresh.length ? plan.fresh : [...plan.reviews.map((r) => kanaById.get(r.item)!), ...plan.writes].filter((k, i, a) => a.indexOf(k) === i).slice(0, show5(plan.fresh))
+  const [script, setScript] = useState<Script>(() => (cards.size && KANA.every((k) => k.script === 'katakana' || cards.has(`${k.id}:read`)) ? 'katakana' : 'hiragana'))
   return (
     <>
       <section class="today">
@@ -37,7 +39,7 @@ export function Home() {
         ) : (
           <>
             <p class="chars done" lang="ja"><span>いい</span></p>
-            <p class="sum"><span><span lang="ja">いい</span> 就是「很好」。今天的份做完了。</span>{all && '平假名都學過了，每天回來複習就好。'}</p>
+            <p class="sum"><span><span lang="ja">いい</span> 就是「很好」。今天的份做完了。</span>{all && '平假名和片假名都學過了，每天回來複習就好。'}</p>
             <a class="button big quiet" href="#/practice/more" onClick={unlock}>再練一會兒</a>
           </>
         )}
@@ -53,11 +55,12 @@ export function Home() {
       {backupDue && <p class="notice">有兩週沒備份了。<a href="#/settings">到設定匯出一份</a>，換手機也不怕。</p>}
       <section>
         <h2>掌握度</h2>
-        <Grid kinds={['seion']} />
+        <ScriptTabs now={script} pick={setScript} />
+        <Grid kinds={['seion']} script={script} />
         <Legend />
-        <ul class="counts">{SECTIONS.slice(1).map((x) => {
-          const list = KANA.filter((k) => x.kinds.includes(k.kind)), n = list.filter((k) => cards.has(`${k.id}:read`)).length
-          return <li key={x.id}><a href="#/table">{x.name}<span>學過 {n} / {list.length}</span></a></li>
+        <ul class="counts">{sections(script).slice(1).map((x) => {
+          const list = KANA.filter((k) => k.script === script && x.kinds.includes(k.kind)), n = list.filter((k) => cards.has(`${k.id}:read`)).length
+          return <li key={x.id}><a href={`#/table/${script}`}>{x.name}<span>學過 {n} / {list.length}</span></a></li>
         })}</ul>
       </section>
     </>

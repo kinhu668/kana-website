@@ -3,7 +3,7 @@ import { KANA, kanaByChar, kanaById, sound, type Kana } from './content'
 import { itemOf, shuffle, type Step } from './session'
 import type { Log, Progress } from './srs'
 
-const LOOKS = ['ぬめ', 'るろ', 'れねわ', 'はほ', 'さきち', 'あお', 'いり']
+const LOOKS = ['ぬめ', 'るろ', 'れねわ', 'はほ', 'さきち', 'あお', 'いり', 'シツ', 'ソン', 'クケタ', 'スヌ', 'コユ', 'チテ', 'ナメ', 'マム', 'フワウ', 'ラヲ', 'ルレ', 'アマ']
 const SOUNDS = ['なら', 'にり', 'ぬる', 'ねれ', 'のろ', 'かが', 'きぎ', 'くぐ', 'けげ', 'こご', 'さざ', 'しじ', 'すず', 'せぜ', 'そぞ', 'ただ', 'てで', 'とど', 'はば', 'ひび', 'ふぶ', 'へべ', 'ほぼ', 'ばぱ', 'びぴ', 'ぶぷ', 'べぺ', 'ぼぽ']
 export type DrillKind = 'looks' | 'sounds'
 export interface Group { kana: Kana[]; missed: number }

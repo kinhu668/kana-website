@@ -14,12 +14,16 @@ const Y: Record<string, string> = { き: 'ky', ぎ: 'gy', し: 'sh sy', じ: 'j 
 for (const [k, heads] of Object.entries(Y))
   for (const [small, v] of [['ゃ', 'a'], ['ゅ', 'u'], ['ょ', 'o']]) T[k + small] = heads.split(' ').map((h) => h + v).join(' ')
 
-/** 切成一個個音：「きゃ」算一個，「っ」算一個。 */
-export const tokens = (kana: string): string[] => kana.match(/.[ゃゅょ]?/gu) ?? []
+/** 切成一個個音：「きゃ」算一個，「っ」和「ー」也各算一個。 */
+export const tokens = (kana: string): string[] => kana.match(/.[ゃゅょャュョ]?/gu) ?? []
+/** 片假名換成平假名，「ー」不變。 */
+export const toHira = (t: string) => t.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96))
 
 export const readings = (kana: string): string[] => {
   let out = [''], double = false
-  for (const c of tokens(kana)) {
+  for (const c of tokens(toHira(kana))) {
+    // 「ー」重複前面的母音：ケーキ → keeki
+    if (c === 'ー') { out = out.map((a) => a + a.at(-1)); continue }
     if (c === 'っ') { double = true; continue }
     const r = T[c]?.split(' ')
     if (!r) throw new Error(`沒有「${c}」的羅馬音`)
@@ -33,4 +37,6 @@ export const readings = (kana: string): string[] => {
 export const romaji = (kana: string) => readings(kana)[0]
 /** 全形、大寫、空格都接受。 */
 export const normalize = (s: string) => s.normalize('NFKC').toLowerCase().replace(/[\s'’-]/g, '')
-export const isCorrect = (kana: string, input: string) => readings(kana).includes(normalize(input))
+/** 長音也接受 ke-ki、kēki 這兩種寫法。 */
+const longer = (s: string) => s.normalize('NFKC').toLowerCase().replace(/([aiueo])[-ー]/g, '$1$1').normalize('NFD').replace(/([aiueo])\u0304/g, '$1$1').normalize('NFC')
+export const isCorrect = (kana: string, input: string) => readings(kana).includes(normalize(kana.includes('ー') ? longer(input) : input))

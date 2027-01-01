@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
-import { glyphs, KANA, type Kana } from '../lib/content'
+import { audioOf, glyphs, KANA, type Kana } from '../lib/content'
 import { resample, flatten, type Pt } from '../lib/geometry'
 import { play } from '../lib/sound'
 import { judge, traceOk, type Verdict } from '../lib/write'
@@ -44,7 +44,7 @@ function Pad({ strokes, onStroke, guide, current, label }: PadProps) {
 interface Props { k: Kana; trace: boolean; time: () => number; answer: (ok: boolean, rt: number, clean: boolean) => void; next: (again?: boolean) => void }
 /** 先描紅，再不看範本默寫。只有默寫計分。 */
 export function Write({ k, trace, time, answer, next }: Props) {
-  const ds = glyphs[k.kana], sound = useMemo(() => [`k-${k.id}`, k.kana] as const, [k])
+  const ds = glyphs[k.kana], sound = useMemo(() => [audioOf(k), k.kana] as const, [k])
   const [phase, setPhase] = useState<'trace' | 'recall' | 'done'>(trace ? 'trace' : 'recall')
   const [strokes, setStrokes] = useState<Pt[][]>([]), [tip, setTip] = useState(''), [miss, setMiss] = useState(0), [res, setRes] = useState<Verdict | null>(null)
   const from = useRef(0), rt = useRef(0), timer = useRef(0), sent = useRef(false)
@@ -62,13 +62,13 @@ export function Write({ k, trace, time, answer, next }: Props) {
       setTip(miss > 1 ? '慢慢來，也可以直接跳到默寫。' : `第 ${i + 1} 筆再描一次：從數字的地方開始，順著深色的線走。`)
     }
   }
-  const finish = () => { const v = judge(strokes, ds, KANA.filter((x) => x.kind === 'seion' && x !== k && x.id !== k.base).map((x) => ({ kana: x.kana, ds: glyphs[x.kana] }))); rt.current = time() - from.current; setRes(v); setPhase('done'); if (v.clean) timer.current = window.setTimeout(() => leave(v.ok, v.clean), 1300) }
+  const finish = () => { const v = judge(strokes, ds, KANA.filter((x) => x.kind === 'seion' && x.script === k.script && x !== k && x.id !== k.base).map((x) => ({ kana: x.kana, ds: glyphs[x.kana] }))); rt.current = time() - from.current; setRes(v); setPhase('done'); if (v.clean) timer.current = window.setTimeout(() => leave(v.ok, v.clean), 1300) }
   const leave = (ok: boolean, clean: boolean) => { if (sent.current) return; sent.current = true; clearTimeout(timer.current); answer(ok, rt.current, clean); next(!ok) }
 
   return (
     <>
       <div class="face writing">
-        <p class="ask">{phase === 'trace' ? <>描一次「<span lang="ja">{k.kana}</span>」<b>{k.romaji}</b></> : phase === 'recall' ? <>寫出 <b>{k.romaji}</b>，不看範本</> : <><span lang="ja" class="model">{k.kana}</span> <b>{k.romaji}</b></>}</p>
+        <p class="ask">{phase === 'trace' ? <>描一次「<span lang="ja">{k.kana}</span>」<b>{k.romaji}</b></> : phase === 'recall' ? <>寫出{k.script === 'katakana' ? '片假名' : '平假名'} <b>{k.romaji}</b>，不看範本</> : <><span lang="ja" class="model">{k.kana}</span> <b>{k.romaji}</b></>}</p>
         <Pad strokes={strokes} label={phase === 'recall' ? '寫字的格子' : `「${k.kana}」的範本和你寫的字`}
           onStroke={phase === 'trace' && strokes.length < ds.length ? onTrace : phase === 'recall' ? (s) => setStrokes([...strokes, s]) : undefined}
           guide={phase === 'recall' ? undefined : ds} current={phase === 'trace' ? strokes.length : undefined} />

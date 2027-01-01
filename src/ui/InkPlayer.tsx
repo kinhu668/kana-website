@@ -124,7 +124,7 @@ export function Evolution({ entry }: { entry: Entry }) {
         <div class="words">
           <h2>{stage.title}</h2>
           <p>{stage.text}</p>
-          {stage.schematic && <p class="soft">這個草書是為教學畫的示意圖，不是史料。</p>}
+          {stage.schematic && <p class="soft">{entry.script === 'katakana' ? '中間寫快、變形的過程' : '這個草書'}是為教學畫的示意圖，不是史料。</p>}
         </div>
         <Controls p={start} line={line} text={stage.label} id="evolution" />
         <label class="check"><input id="lines" type="checkbox" checked={lines} onChange={(ev) => setLines(ev.currentTarget.checked)} />標出哪些筆畫變成了哪一筆</label>

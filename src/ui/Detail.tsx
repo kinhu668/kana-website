@@ -1,4 +1,4 @@
-import { evolutionOf, glyphs, HISTORIC, KANA, kanaByChar, kanaById, wordsFor, type Kana } from '../lib/content'
+import { audioOf, evolutionOf, glyphs, HISTORIC, KANA, kanaByChar, kanaById, partner, wordsFor, wordsLater, type Kana } from '../lib/content'
 import { play, unlock } from '../lib/sound'
 import { LEVELS, levelOf } from '../lib/srs'
 import { useStore } from './app'
@@ -6,8 +6,6 @@ import { Icon, LevelMark } from './icons'
 import { Evolution, StrokeOrder } from './InkPlayer'
 
 const href = (k: string) => `#/kana/${encodeURIComponent(k)}`
-/** 歷史假名現在的讀音和 い、え 一樣，共用音檔。 */
-const audio = (k: Kana) => (k.kind === 'historic' ? (k.id === 'wi' ? 'k-i' : 'k-e') : `k-${k.id}`)
 const J = ({ c }: { c: string }) => <a href={href(c)} lang="ja">{c}</a>
 
 /** 濁音和拗音：由哪幾個學過的字組成。 */
@@ -37,16 +35,17 @@ function Compare({ k }: { k: Kana }) {
 export function Detail({ char }: { char: string }) {
   const { cards } = useStore(), k = kanaByChar.get(char)
   if (!k) return <p>找不到這個字。<a href="#/table">回總表</a></p>
-  const list = k.kind === 'historic' ? HISTORIC : KANA, i = list.indexOf(k), prev = list[i - 1], next = list[i + 1], evo = evolutionOf(k.kana), words = wordsFor(k)
+  const list = (k.kind === 'historic' ? HISTORIC : KANA).filter((x) => x.script === k.script), twin = partner(k), i = list.indexOf(k), prev = list[i - 1], next = list[i + 1], evo = evolutionOf(k.kana), now = wordsFor(k), words = now.length ? now : wordsLater(k)
   const skills = [['read', '認讀'], ['listen', '聽辨'], ...(k.kind === 'seion' ? [['write', '寫字']] : [])]
   return (
     <article class="detail">
       <header>
-        <a class="button icon-only" href="#/table" aria-label="回總表"><Icon name="back" /></a>
+        <a class="button icon-only" href={`#/table/${k.script}`} aria-label="回總表"><Icon name="back" /></a>
         <h1 class={k.pair ? 'word' : ''}><span lang="ja">{k.kana}</span> <small>{k.romaji}</small></h1>
-        <button class="sound" onClick={() => play(audio(k), k.kana)}><Icon name="sound" />發音</button>
+        <button class="sound" onClick={() => play(audioOf(k), k.kana)}><Icon name="sound" />發音</button>
       </header>
       {k.kind !== 'historic' && <ul class="skills">{skills.map(([s, t]) => { const l = levelOf(cards.get(`${k.id}:${s}`)); return <li key={s}><LevelMark level={l} />{t}：{LEVELS[l]}</li> })}</ul>}
+      {twin && <p class="usage">{k.script === 'katakana' ? '平' : '片'}假名是 <a href={href(twin.kana)} lang="ja" class="twin">{twin.kana}</a>，讀音一樣。</p>}
       {k.usage && <p class="usage">{k.usage}</p>}
       {k.pair ? <Compare k={k} /> : k.kind === 'yoon' ? <p class="still" lang="ja">{k.kana}</p> : <StrokeOrder k={k} />}
       {glyphs[k.kana] && k.kind !== 'historic' && <a class="button practise" href={`#/practice/write/${encodeURIComponent(k.kana)}`} onClick={unlock}><Icon name="drill" />自己寫寫看</a>}
@@ -55,6 +54,7 @@ export function Detail({ char }: { char: string }) {
       {words.length > 0 && (
         <section>
           <h2>例詞</h2>
+          {!now.length && <p class="soft">裡面有些字之後才會學到，先聽聽看。</p>}
           <ul class="wordlist">
             {words.map((w) => (
               <li key={w.id}><button onClick={() => play(`w-${w.id}`, w.written)} aria-label={`播放 ${w.kana}`}>
@@ -70,6 +70,7 @@ export function Detail({ char }: { char: string }) {
           <Evolution entry={evo} />
         </>
       )}
+      {!evo && k.originNote && <section><h2>字源<span class="dispute">有不同說法</span></h2><p>{k.originNote}</p><p class="soft src">依據：<a href="https://kotobank.jp/word/%E3%82%93-666120" target="_blank" rel="noreferrer" lang="ja">日本大百科全書（コトバンク）</a></p></section>}
       {k.origin && (
         <section>
           <h2>讀音對照</h2>

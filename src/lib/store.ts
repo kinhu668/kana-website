@@ -2,7 +2,9 @@
 import { DEFAULTS, type Settings } from './session'
 import type { Log, Progress } from './srs'
 
-export interface Meta { settings: Settings; lastBackup: number; started: number; lastDone: number; hideInstall: boolean }
+export interface Meta { settings: Settings; lastBackup: number; started: number; lastDone: number; hideInstall: boolean; best: Best }
+/** 遊戲的個人最佳：答對幾個。翻牌記最少翻幾次。 */
+export interface Best { fast: number; fall: number; match: number }
 export interface Snapshot { cards: Progress[]; logs: Log[]; meta: Partial<Meta> }
 export interface Backend {
   load(): Promise<Snapshot>
@@ -54,8 +56,9 @@ export function merge(a: Snapshot, b: Snapshot): Snapshot {
     if (!old) cards.set(c.id, c)
     else cards.set(c.id, { ...(c.updated > old.updated ? c : old), created: Math.min(c.created, old.created) })
   }
+  const x = cleanMeta(a.meta).best!, y = cleanMeta(b.meta).best!
   const logs = new Map([...a.logs, ...b.logs].map((l) => [l.id, l]))
-  return { cards: [...cards.values()], logs: [...logs.values()].sort((x, y) => x.at - y.at), meta: { ...b.meta, ...a.meta } }
+  return { cards: [...cards.values()], logs: [...logs.values()].sort((p, q) => p.at - q.at), meta: { ...b.meta, ...a.meta, best: { fast: Math.max(x.fast, y.fast), fall: Math.max(x.fall, y.fall), match: x.match && y.match ? Math.min(x.match, y.match) : x.match || y.match } } }
 }
 
 const APP = 'kana-website'
@@ -79,6 +82,7 @@ export function cleanMeta(m: any): Partial<Meta> {
   return {
     settings: { newPerDay: [3, 5, 8].includes(s?.newPerDay) ? s.newPerDay : DEFAULTS.newPerDay, answer: s?.answer === 'type' ? 'type' : 'choice', write: s?.write !== false },
     lastBackup: n(m?.lastBackup), started: n(m?.started), lastDone: n(m?.lastDone), hideInstall: m?.hideInstall === true,
+    best: { fast: n(m?.best?.fast), fall: n(m?.best?.fall), match: n(m?.best?.match) },
   }
 }
 

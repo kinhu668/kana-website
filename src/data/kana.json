@@ -2562,6 +2562,2524 @@
      "tip": "看後面的小字：ゃ 是 a，ゅ 是 u，ょ 是 o。"
     }
    ]
+  },
+  {
+   "id": "kt-a",
+   "kana": "ア",
+   "romaji": "a",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "a",
+   "col": 0,
+   "lesson": 29,
+   "origin": "阿",
+   "jyutping": "aa3",
+   "pinyin": "ā",
+   "kaiping": null,
+   "on": "ア",
+   "readingNote": "粵語 aa3、國語 ā 都是 a，直接對上。",
+   "mnemonic": "「阝」拉開，變成一個折加一撇。",
+   "similar": [
+    {
+     "kana": "マ",
+     "tip": "ア 第二筆是往左下的長撇，マ 是一小點。"
+    }
+   ]
+  },
+  {
+   "id": "kt-i",
+   "kana": "イ",
+   "romaji": "i",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "a",
+   "col": 1,
+   "lesson": 29,
+   "origin": "伊",
+   "jyutping": "ji1",
+   "pinyin": "yī",
+   "kaiping": null,
+   "on": "イ",
+   "readingNote": "粵語 ji1、國語 yī 的韻母都是 i，直接對上。",
+   "mnemonic": "就是單人旁「亻」。",
+   "similar": [
+    {
+     "kana": "ト",
+     "tip": "イ 先寫一撇，ト 先寫一豎。"
+    }
+   ]
+  },
+  {
+   "id": "kt-u",
+   "kana": "ウ",
+   "romaji": "u",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "a",
+   "col": 2,
+   "lesson": 29,
+   "origin": "宇",
+   "jyutping": "jyu5",
+   "pinyin": "yǔ",
+   "kaiping": null,
+   "on": "ウ",
+   "readingNote": "",
+   "mnemonic": "寶蓋頭「宀」，右邊的鉤拉長往下撇。",
+   "similar": [
+    {
+     "kana": "ワ",
+     "tip": "ウ 頭上多一小豎，ワ 沒有。"
+    },
+    {
+     "kana": "ラ",
+     "tip": "ラ 上面是一橫，左邊沒有豎。"
+    }
+   ]
+  },
+  {
+   "id": "kt-e",
+   "kana": "エ",
+   "romaji": "e",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "a",
+   "col": 3,
+   "lesson": 29,
+   "origin": "江",
+   "jyutping": "gong1",
+   "pinyin": "jiāng",
+   "kaiping": null,
+   "on": "コウ",
+   "readingNote": "讀 e 來自訓讀：日語古時把海灣叫 え，寫成「江」。和中文發音無關。",
+   "mnemonic": "就是「工」。",
+   "similar": [
+    {
+     "kana": "ユ",
+     "tip": "エ 中間有一豎，ユ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-o",
+   "kana": "オ",
+   "romaji": "o",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "a",
+   "col": 4,
+   "lesson": 29,
+   "origin": "於",
+   "jyutping": "jyu1",
+   "pinyin": "yú",
+   "kaiping": null,
+   "on": "オ",
+   "readingNote": "",
+   "mnemonic": "像「才」字。",
+   "similar": [
+    {
+     "kana": "ホ",
+     "tip": "ホ 左右各有一點，オ 只有左邊一撇。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ka",
+   "kana": "カ",
+   "romaji": "ka",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 0,
+   "lesson": 30,
+   "origin": "加",
+   "jyutping": "gaa1",
+   "pinyin": "jiā",
+   "kaiping": null,
+   "on": "カ",
+   "readingNote": "粵語 gaa1 的聲母和 ka 很接近，國語 jiā 差得比較遠。",
+   "mnemonic": "就是「力」，和平假名「か」也很像，只是少了右上一點。",
+   "similar": [
+    {
+     "kana": "ヤ",
+     "tip": "カ 的豎撇往左下彎，ヤ 是往右下斜。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ki",
+   "kana": "キ",
+   "romaji": "ki",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 1,
+   "lesson": 30,
+   "origin": "幾",
+   "jyutping": "gei2",
+   "pinyin": "jǐ",
+   "kaiping": null,
+   "on": "キ",
+   "readingNote": "粵語 gei2 的聲母和 ki 接近，國語 jǐ 的韻母和 ki 接近，合起來就是 ki。",
+   "mnemonic": "平假名「き」去掉下面的彎，只留兩橫一斜。",
+   "similar": []
+  },
+  {
+   "id": "kt-ku",
+   "kana": "ク",
+   "romaji": "ku",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 2,
+   "lesson": 30,
+   "origin": "久",
+   "jyutping": "gau2",
+   "pinyin": "jiǔ",
+   "kaiping": null,
+   "on": "ク（也讀 キュウ）",
+   "readingNote": "粵語 gau2 的聲母和 ku 接近。",
+   "mnemonic": "「久」的頭兩筆，像「夕」少了中間一點。",
+   "similar": [
+    {
+     "kana": "ケ",
+     "tip": "ク 的橫折下去變成撇，ケ 的橫一直往右伸。"
+    },
+    {
+     "kana": "タ",
+     "tip": "タ 裡面多一點。"
+    },
+    {
+     "kana": "ワ",
+     "tip": "ワ 左上是短豎，ク 是短撇。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ke",
+   "kana": "ケ",
+   "romaji": "ke",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 3,
+   "lesson": 30,
+   "origin": "介",
+   "jyutping": "gaai3",
+   "pinyin": "jiè",
+   "kaiping": null,
+   "on": "カイ",
+   "readingNote": "粵語 gaai3 的聲母和 ke 接近，國語 jiè 差得比較遠。",
+   "mnemonic": "一撇一橫，再一撇，像「竹」的左半邊。",
+   "similar": [
+    {
+     "kana": "ク",
+     "tip": "ケ 的橫往右伸出去，ク 在角上折下來。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ko",
+   "kana": "コ",
+   "romaji": "ko",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ka",
+   "col": 4,
+   "lesson": 30,
+   "origin": "己",
+   "jyutping": "gei2",
+   "pinyin": "jǐ",
+   "kaiping": null,
+   "on": "コ（也讀 キ）",
+   "readingNote": "粵語 gei2 的聲母接近 k，但韻母不同，只能幫忙記一半。",
+   "mnemonic": "「己」的上半，像一個開口朝左的框。",
+   "similar": [
+    {
+     "kana": "ユ",
+     "tip": "ユ 底下的橫往右伸出去，コ 沒有。"
+    },
+    {
+     "kana": "ロ",
+     "tip": "ロ 左邊封起來，コ 是開的。"
+    }
+   ]
+  },
+  {
+   "id": "kt-l-ekoo",
+   "kana": "エコー",
+   "romaji": "ekoo",
+   "script": "katakana",
+   "kind": "long",
+   "row": "long",
+   "col": 0,
+   "lesson": 31,
+   "written": "エコー",
+   "zh": "回音",
+   "mnemonic": "「ー」把前面的母音拉長一拍。片假名的長音都用這一筆，不再另外寫母音。",
+   "similar": [],
+   "pair": {
+    "kana": "エコ",
+    "romaji": "eko",
+    "written": "エコ",
+    "zh": "環保"
+   },
+   "vowel": "bar"
+  },
+  {
+   "id": "kt-sa",
+   "kana": "サ",
+   "romaji": "sa",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 0,
+   "lesson": 32,
+   "origin": "散",
+   "jyutping": "saan3",
+   "pinyin": "sàn",
+   "kaiping": null,
+   "on": "サン",
+   "readingNote": "粵語 saan3、國語 sàn，去掉後面的 n 就是 sa。",
+   "mnemonic": "像草字頭「艹」，右邊那豎比較長。",
+   "similar": [
+    {
+     "kana": "セ",
+     "tip": "サ 有兩豎，セ 只有一豎帶一個彎。"
+    }
+   ]
+  },
+  {
+   "id": "kt-shi",
+   "kana": "シ",
+   "romaji": "shi",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 1,
+   "lesson": 32,
+   "origin": "之",
+   "jyutping": "zi1",
+   "pinyin": "zhī",
+   "kaiping": null,
+   "on": "シ",
+   "readingNote": "粵語 zi1 的韻母也是 i，只要把聲母換成 sh。",
+   "mnemonic": "兩點上下排，最後一筆由左下往右上挑，像「氵」。",
+   "similar": [
+    {
+     "kana": "ツ",
+     "tip": "シ 的兩點上下排，最後一筆往上挑；ツ 的兩點左右排，最後一筆往下撇。"
+    },
+    {
+     "kana": "ン",
+     "tip": "ン 只有一點。"
+    }
+   ]
+  },
+  {
+   "id": "kt-su",
+   "kana": "ス",
+   "romaji": "su",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 2,
+   "lesson": 32,
+   "origin": "須",
+   "jyutping": "seoi1",
+   "pinyin": "xū",
+   "kaiping": null,
+   "on": "ス（也讀 シュ）",
+   "readingNote": "粵語 seoi1 的聲母就是 s，韻母要另外記。",
+   "mnemonic": "像「又」沒有出頭。",
+   "similar": [
+    {
+     "kana": "ヌ",
+     "tip": "ヌ 的點穿過長撇，ス 的捺從撇的中間接出去。"
+    }
+   ]
+  },
+  {
+   "id": "kt-se",
+   "kana": "セ",
+   "romaji": "se",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 3,
+   "lesson": 32,
+   "origin": "世",
+   "jyutping": "sai3",
+   "pinyin": "shì",
+   "kaiping": null,
+   "on": "セ（也讀 セイ）",
+   "readingNote": "粵語 sai3 和 セイ 對得上，和「計」gai3 → ケイ 是同樣的規律。",
+   "mnemonic": "「世」省掉中間兩豎，和平假名「せ」很像。",
+   "similar": [
+    {
+     "kana": "ヤ",
+     "tip": "セ 下面往右彎，ヤ 是直直斜下來。"
+    }
+   ]
+  },
+  {
+   "id": "kt-so",
+   "kana": "ソ",
+   "romaji": "so",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "sa",
+   "col": 4,
+   "lesson": 32,
+   "origin": "曽",
+   "jyutping": "zang1",
+   "pinyin": "zēng",
+   "kaiping": null,
+   "on": "ソ（也讀 ソウ）",
+   "readingNote": "",
+   "mnemonic": "「曽」頭上的兩點，第二點拉長往下撇。",
+   "similar": [
+    {
+     "kana": "ン",
+     "tip": "ソ 的長筆由上往下撇，ン 由下往上挑。"
+    },
+    {
+     "kana": "リ",
+     "tip": "リ 的兩筆都是直的。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ta",
+   "kana": "タ",
+   "romaji": "ta",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 0,
+   "lesson": 33,
+   "origin": "多",
+   "jyutping": "do1",
+   "pinyin": "duō",
+   "kaiping": null,
+   "on": "タ",
+   "readingNote": "國語、粵語的聲母都接近 t，韻母要另外記。",
+   "mnemonic": "就是半個「多」：一個「夕」。",
+   "similar": [
+    {
+     "kana": "ク",
+     "tip": "タ 裡面多一點。"
+    }
+   ]
+  },
+  {
+   "id": "kt-chi",
+   "kana": "チ",
+   "romaji": "chi",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 1,
+   "lesson": 33,
+   "origin": "千",
+   "jyutping": "cin1",
+   "pinyin": "qiān",
+   "kaiping": null,
+   "on": "セン",
+   "readingNote": "讀 chi 來自訓讀：日語的「千」也讀 ち。和中文發音無關。",
+   "mnemonic": "就是「千」，下面往左彎。",
+   "similar": [
+    {
+     "kana": "テ",
+     "tip": "チ 的豎穿過橫，テ 的豎從橫的下面開始。"
+    }
+   ]
+  },
+  {
+   "id": "kt-tsu",
+   "kana": "ツ",
+   "romaji": "tsu",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 2,
+   "lesson": 33,
+   "origin": "川",
+   "jyutping": "cyun1",
+   "pinyin": "chuān",
+   "kaiping": null,
+   "on": "セン",
+   "readingNote": "",
+   "mnemonic": "三筆都縮短，最後一筆往左下撇。",
+   "similar": [
+    {
+     "kana": "シ",
+     "tip": "ツ 的兩點左右排，最後一筆往下撇；シ 的兩點上下排，最後一筆往上挑。"
+    },
+    {
+     "kana": "ソ",
+     "tip": "ソ 只有一點。"
+    }
+   ],
+   "originNote": "有不同說法：「川」或「州」。"
+  },
+  {
+   "id": "kt-te",
+   "kana": "テ",
+   "romaji": "te",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 3,
+   "lesson": 33,
+   "origin": "天",
+   "jyutping": "tin1",
+   "pinyin": "tiān",
+   "kaiping": null,
+   "on": "テン",
+   "readingNote": "粵語 tin1、國語 tiān 的聲母都是 t，和 te 一樣。",
+   "mnemonic": "「天」去掉右邊的捺。",
+   "similar": [
+    {
+     "kana": "チ",
+     "tip": "テ 上面兩橫都是平的，豎不穿過橫；チ 的豎穿過去。"
+    }
+   ]
+  },
+  {
+   "id": "kt-to",
+   "kana": "ト",
+   "romaji": "to",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ta",
+   "col": 4,
+   "lesson": 33,
+   "origin": "止",
+   "jyutping": "zi2",
+   "pinyin": "zhǐ",
+   "kaiping": null,
+   "on": "シ",
+   "readingNote": "現在的中文讀音對不上，要單獨記。",
+   "mnemonic": "「止」的右上角：一豎加一小橫，小橫往下斜。",
+   "similar": [
+    {
+     "kana": "イ",
+     "tip": "ト 是一豎一點，イ 是一撇一豎。"
+    }
+   ]
+  },
+  {
+   "id": "kt-q-katto",
+   "kana": "カット",
+   "romaji": "katto",
+   "script": "katakana",
+   "kind": "sokuon",
+   "row": "sokuon",
+   "col": 0,
+   "lesson": 34,
+   "written": "カット",
+   "zh": "剪、切",
+   "mnemonic": "小「ッ」和平假名的「っ」一樣：不發音，停一拍再讀下一個音。「ッ」是停住，「ー」是拉長，都佔一拍。",
+   "similar": [],
+   "pair": {
+    "kana": "カート",
+    "romaji": "kaato",
+    "written": "カート",
+    "zh": "手推車"
+   }
+  },
+  {
+   "id": "kt-na",
+   "kana": "ナ",
+   "romaji": "na",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "na",
+   "col": 0,
+   "lesson": 35,
+   "origin": "奈",
+   "jyutping": "noi6",
+   "pinyin": "nài",
+   "kaiping": null,
+   "on": "ナ",
+   "readingNote": "國語 nài 去掉後面的 i，就是 na。",
+   "mnemonic": "「奈」的頭兩筆：一橫一撇。",
+   "similar": [
+    {
+     "kana": "メ",
+     "tip": "ナ 的橫是平的，メ 是斜斜交叉。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ni",
+   "kana": "ニ",
+   "romaji": "ni",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "na",
+   "col": 1,
+   "lesson": 35,
+   "origin": "二",
+   "jyutping": "ji6",
+   "pinyin": "èr",
+   "kaiping": null,
+   "on": "ニ（也讀 ジ）",
+   "readingNote": "現在的粵語、國語都對不上，但日語的數字「二」就讀 ニ。",
+   "mnemonic": "就是「二」。",
+   "similar": [
+    {
+     "kana": "ミ",
+     "tip": "ミ 有三筆，而且是斜的。"
+    }
+   ]
+  },
+  {
+   "id": "kt-nu",
+   "kana": "ヌ",
+   "romaji": "nu",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "na",
+   "col": 2,
+   "lesson": 35,
+   "origin": "奴",
+   "jyutping": "nou4",
+   "pinyin": "nú",
+   "kaiping": null,
+   "on": "ヌ（也讀 ド）",
+   "readingNote": "國語 nú 就是 nu；粵語 nou4 的聲母也一樣。",
+   "mnemonic": "就是「又」，那一點要穿過長撇。",
+   "similar": [
+    {
+     "kana": "ス",
+     "tip": "ヌ 的點穿過長撇，ス 的捺接在撇上。"
+    },
+    {
+     "kana": "メ",
+     "tip": "メ 上面沒有橫。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ne",
+   "kana": "ネ",
+   "romaji": "ne",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "na",
+   "col": 3,
+   "lesson": 35,
+   "origin": "祢",
+   "jyutping": "nei5",
+   "pinyin": "mí",
+   "kaiping": null,
+   "on": "ネ（也讀 デイ）",
+   "readingNote": "粵語 nei5 和 ne 很接近，國語 mí 對不上。",
+   "mnemonic": "就是「礻」。",
+   "similar": [
+    {
+     "kana": "ホ",
+     "tip": "ネ 上面多一點和一個折。"
+    }
+   ],
+   "originNote": "原字是「禰」，「祢」是它的簡寫。"
+  },
+  {
+   "id": "kt-no",
+   "kana": "ノ",
+   "romaji": "no",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "na",
+   "col": 4,
+   "lesson": 35,
+   "origin": "乃",
+   "jyutping": "naai5",
+   "pinyin": "nǎi",
+   "kaiping": null,
+   "on": "ノ（也讀 ダイ、ナイ）",
+   "readingNote": "聲母都是 n，韻母要另外記。",
+   "mnemonic": "只有一撇。",
+   "similar": [
+    {
+     "kana": "メ",
+     "tip": "メ 多一筆交叉。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ha",
+   "kana": "ハ",
+   "romaji": "ha",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 0,
+   "lesson": 36,
+   "origin": "八",
+   "jyutping": "baat3",
+   "pinyin": "bā",
+   "kaiping": null,
+   "on": "ハチ",
+   "readingNote": "日語的數字「八」讀 ハチ，開頭就是 ha。中文的 b 在日語裡常變成 h。",
+   "mnemonic": "就是「八」。",
+   "similar": []
+  },
+  {
+   "id": "kt-hi",
+   "kana": "ヒ",
+   "romaji": "hi",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 1,
+   "lesson": 36,
+   "origin": "比",
+   "jyutping": "bei2",
+   "pinyin": "bǐ",
+   "kaiping": null,
+   "on": "ヒ",
+   "readingNote": "國語 bǐ 的韻母就是 i；b 變 h，和「波 → は」一樣。",
+   "mnemonic": "「比」的右半邊，像「匕」。",
+   "similar": [
+    {
+     "kana": "セ",
+     "tip": "セ 的橫穿過豎，ヒ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-fu",
+   "kana": "フ",
+   "romaji": "fu",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 2,
+   "lesson": 36,
+   "origin": "不",
+   "jyutping": "bat1",
+   "pinyin": "bù",
+   "kaiping": null,
+   "on": "フ",
+   "readingNote": "國語 bù 的韻母就是 u；b 變 h，日語的 hu 實際讀成 fu。",
+   "mnemonic": "「不」的一橫一撇連成一筆。",
+   "similar": [
+    {
+     "kana": "ク",
+     "tip": "ク 左邊多一短撇。"
+    },
+    {
+     "kana": "ワ",
+     "tip": "ワ 左邊多一短豎。"
+    },
+    {
+     "kana": "ラ",
+     "tip": "ラ 上面多一橫。"
+    }
+   ]
+  },
+  {
+   "id": "kt-he",
+   "kana": "ヘ",
+   "romaji": "he",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 3,
+   "lesson": 36,
+   "origin": "部",
+   "jyutping": "bou6",
+   "pinyin": "bù",
+   "kaiping": null,
+   "on": "ブ（也讀 ホ）",
+   "readingNote": "",
+   "mnemonic": "和平假名「へ」幾乎一樣，認得一個就認得兩個。",
+   "similar": [],
+   "originNote": "只取右邊的「阝」。有不同說法。"
+  },
+  {
+   "id": "kt-ho",
+   "kana": "ホ",
+   "romaji": "ho",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ha",
+   "col": 4,
+   "lesson": 36,
+   "origin": "保",
+   "jyutping": "bou2",
+   "pinyin": "bǎo",
+   "kaiping": null,
+   "on": "ホ",
+   "readingNote": "粵語 bou2 的韻母接近 o；b 變 h，和「波 → は」一樣。",
+   "mnemonic": "像「木」，左右兩點和中間分開。",
+   "similar": [
+    {
+     "kana": "オ",
+     "tip": "ホ 左右各有一點，オ 只有左邊一撇。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ma",
+   "kana": "マ",
+   "romaji": "ma",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 0,
+   "lesson": 37,
+   "origin": "末",
+   "jyutping": "mut6",
+   "pinyin": "mò",
+   "kaiping": null,
+   "on": "マツ（也讀 バツ）",
+   "readingNote": "聲母都是 m；日語音讀 マツ 的開頭就是 ma。",
+   "mnemonic": "一個折加一點，像平假名「ま」只剩上面的轉彎。",
+   "similar": [
+    {
+     "kana": "ム",
+     "tip": "マ 的尖角在下面，ム 的尖角在左下、底是平的。"
+    },
+    {
+     "kana": "ア",
+     "tip": "ア 第二筆是長撇，マ 是一小點。"
+    }
+   ],
+   "originNote": "有不同說法：「末」，也可能和「万」的開頭混在一起。"
+  },
+  {
+   "id": "kt-mi",
+   "kana": "ミ",
+   "romaji": "mi",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 1,
+   "lesson": 37,
+   "origin": "三",
+   "jyutping": "saam1",
+   "pinyin": "sān",
+   "kaiping": null,
+   "on": "サン",
+   "readingNote": "讀 mi 來自訓讀：日語數「三個」說 みっつ。和中文發音無關。",
+   "mnemonic": "就是「三」，斜著寫。",
+   "similar": [
+    {
+     "kana": "ニ",
+     "tip": "ミ 有三筆，而且是斜的。"
+    },
+    {
+     "kana": "シ",
+     "tip": "シ 最後一筆往上挑。"
+    }
+   ]
+  },
+  {
+   "id": "kt-mu",
+   "kana": "ム",
+   "romaji": "mu",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 2,
+   "lesson": 37,
+   "origin": "牟",
+   "jyutping": "mau4",
+   "pinyin": "móu",
+   "kaiping": null,
+   "on": "ム（也讀 ボウ）",
+   "readingNote": "聲母都是 m，韻母要另外記。",
+   "mnemonic": "「牟」頭上的「厶」。",
+   "similar": [
+    {
+     "kana": "マ",
+     "tip": "ム 底是平的，マ 頂是平的。"
+    }
+   ]
+  },
+  {
+   "id": "kt-me",
+   "kana": "メ",
+   "romaji": "me",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 3,
+   "lesson": 37,
+   "origin": "女",
+   "jyutping": "neoi5",
+   "pinyin": "nǚ",
+   "kaiping": null,
+   "on": "ジョ、ニョ",
+   "readingNote": "讀 me 來自訓讀：日語的「女」也讀 め。和中文發音無關。",
+   "mnemonic": "「女」裡面交叉的那兩筆。",
+   "similar": [
+    {
+     "kana": "ナ",
+     "tip": "ナ 的橫是平的，メ 是斜斜交叉。"
+    },
+    {
+     "kana": "ヌ",
+     "tip": "ヌ 上面多一橫。"
+    }
+   ],
+   "originNote": "取自「女」的兩筆，但辭典對是哪兩筆說法不同。"
+  },
+  {
+   "id": "kt-mo",
+   "kana": "モ",
+   "romaji": "mo",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ma",
+   "col": 4,
+   "lesson": 37,
+   "origin": "毛",
+   "jyutping": "mou4",
+   "pinyin": "máo",
+   "kaiping": null,
+   "on": "モウ",
+   "readingNote": "粵語 mou4 和 mo 幾乎一樣。",
+   "mnemonic": "「毛」去掉頭上一撇，和平假名「も」很像。",
+   "similar": [
+    {
+     "kana": "ヒ",
+     "tip": "モ 有兩橫，ヒ 只有一橫。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ya",
+   "kana": "ヤ",
+   "romaji": "ya",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ya",
+   "col": 0,
+   "lesson": 38,
+   "origin": "也",
+   "jyutping": "jaa5",
+   "pinyin": "yě",
+   "kaiping": null,
+   "on": "ヤ",
+   "readingNote": "粵語 jaa5 就是 ya，國語 yě 韻母不同。",
+   "mnemonic": "和平假名「や」很像，只是少了上面一點。",
+   "similar": [
+    {
+     "kana": "セ",
+     "tip": "ヤ 的長筆直直斜下，セ 下面往右彎。"
+    },
+    {
+     "kana": "カ",
+     "tip": "カ 的豎撇往左下彎。"
+    }
+   ]
+  },
+  {
+   "id": "kt-yu",
+   "kana": "ユ",
+   "romaji": "yu",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ya",
+   "col": 2,
+   "lesson": 38,
+   "origin": "由",
+   "jyutping": "jau4",
+   "pinyin": "yóu",
+   "kaiping": null,
+   "on": "ユ（也讀 ユウ）",
+   "readingNote": "粵語 jau4、國語 yóu 的聲母都是 y，日語音讀也有 ユウ。",
+   "mnemonic": "一個折加一長橫，像「由」的右下角。",
+   "similar": [
+    {
+     "kana": "コ",
+     "tip": "ユ 底下的橫往右伸出去。"
+    },
+    {
+     "kana": "ヨ",
+     "tip": "ヨ 有三橫。"
+    }
+   ]
+  },
+  {
+   "id": "kt-yo",
+   "kana": "ヨ",
+   "romaji": "yo",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ya",
+   "col": 4,
+   "lesson": 38,
+   "origin": "与",
+   "jyutping": "jyu5",
+   "pinyin": "yǔ",
+   "kaiping": null,
+   "on": "ヨ",
+   "readingNote": "聲母都是 y，韻母要另外記。",
+   "mnemonic": "像反過來的 E，三橫朝左。",
+   "similar": [
+    {
+     "kana": "ユ",
+     "tip": "ヨ 有三橫，ユ 只有兩橫。"
+    },
+    {
+     "kana": "ロ",
+     "tip": "ヨ 左邊是開的，中間多一橫。"
+    }
+   ],
+   "originNote": "「与」是「與」的簡寫。"
+  },
+  {
+   "id": "kt-ra",
+   "kana": "ラ",
+   "romaji": "ra",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 0,
+   "lesson": 39,
+   "origin": "良",
+   "jyutping": "loeng4",
+   "pinyin": "liáng",
+   "kaiping": null,
+   "on": "リョウ（也讀 ロウ）",
+   "readingNote": "中文的 l，在日語裡都變成 r：良、利、留、礼、呂。",
+   "mnemonic": "「良」的頭：一橫，下面一個折。",
+   "similar": [
+    {
+     "kana": "フ",
+     "tip": "ラ 上面多一橫。"
+    },
+    {
+     "kana": "ヲ",
+     "tip": "ヲ 的兩橫接在右邊的長撇上。"
+    },
+    {
+     "kana": "ウ",
+     "tip": "ウ 左邊多一短豎。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ri",
+   "kana": "リ",
+   "romaji": "ri",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 1,
+   "lesson": 39,
+   "origin": "利",
+   "jyutping": "lei6",
+   "pinyin": "lì",
+   "kaiping": null,
+   "on": "リ",
+   "readingNote": "國語 lì 就是 ri，只是 l 變成 r。",
+   "mnemonic": "就是「刂」，和平假名「り」幾乎一樣。",
+   "similar": [
+    {
+     "kana": "ソ",
+     "tip": "リ 的兩筆都是直的，ソ 是斜的。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ru",
+   "kana": "ル",
+   "romaji": "ru",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 2,
+   "lesson": 39,
+   "origin": "流",
+   "jyutping": "lau4",
+   "pinyin": "liú",
+   "kaiping": null,
+   "on": "ル（也讀 リュウ）",
+   "readingNote": "聲母 l 變成 r，韻母要另外記。",
+   "mnemonic": "「流」右下角的兩筆，像「儿」。",
+   "similar": [
+    {
+     "kana": "レ",
+     "tip": "ル 左邊多一撇。"
+    }
+   ]
+  },
+  {
+   "id": "kt-re",
+   "kana": "レ",
+   "romaji": "re",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 3,
+   "lesson": 39,
+   "origin": "礼",
+   "jyutping": "lai5",
+   "pinyin": "lǐ",
+   "kaiping": null,
+   "on": "レイ（也讀 ライ）",
+   "readingNote": "粵語 lai5 對 レイ，和「計 gai3 → ケイ」「世 sai3 → セイ」是同一個規律。",
+   "mnemonic": "「礼」右邊的「乚」，往右上挑。",
+   "similar": [
+    {
+     "kana": "ル",
+     "tip": "レ 只有一筆。"
+    }
+   ],
+   "originNote": "原字是「禮」，「礼」是它的另一種寫法。"
+  },
+  {
+   "id": "kt-ro",
+   "kana": "ロ",
+   "romaji": "ro",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "ra",
+   "col": 4,
+   "lesson": 39,
+   "origin": "呂",
+   "jyutping": "leoi5",
+   "pinyin": "lǚ",
+   "kaiping": null,
+   "on": "ロ（也讀 リョ）",
+   "readingNote": "聲母 l 變成 r，韻母要另外記。",
+   "mnemonic": "就是「口」，「呂」的一半。",
+   "similar": [
+    {
+     "kana": "コ",
+     "tip": "ロ 左邊封起來，コ 是開的。"
+    }
+   ]
+  },
+  {
+   "id": "kt-wa",
+   "kana": "ワ",
+   "romaji": "wa",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "wa",
+   "col": 0,
+   "lesson": 40,
+   "origin": "和",
+   "jyutping": "wo4",
+   "pinyin": "hé",
+   "kaiping": null,
+   "on": "ワ",
+   "readingNote": "粵語 wo4 的聲母就是 w，國語 hé 對不上。",
+   "mnemonic": "「口」少了底下一橫。",
+   "similar": [
+    {
+     "kana": "ウ",
+     "tip": "ウ 頭上多一小豎。"
+    },
+    {
+     "kana": "フ",
+     "tip": "ワ 左邊多一短豎。"
+    },
+    {
+     "kana": "ク",
+     "tip": "ク 左邊是短撇，ワ 是短豎。"
+    }
+   ],
+   "originNote": "有不同說法：「和」的右邊，或是車輪形狀的記號「○」。"
+  },
+  {
+   "id": "kt-wo",
+   "kana": "ヲ",
+   "romaji": "wo",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "wa",
+   "col": 4,
+   "lesson": 40,
+   "origin": "乎",
+   "jyutping": "fu4",
+   "pinyin": "hū",
+   "kaiping": null,
+   "on": "コ（也讀 オ）",
+   "readingNote": "現在的中文讀音對不上，要單獨記。",
+   "mnemonic": "兩橫一長撇，像「フ」多一橫。",
+   "similar": [
+    {
+     "kana": "ラ",
+     "tip": "ヲ 的第二橫接在長撇上，ラ 上面那一橫是分開的。"
+    },
+    {
+     "kana": "フ",
+     "tip": "ヲ 中間多一橫。"
+    }
+   ],
+   "usage": "現在幾乎不用。外來語的 o 都寫「オ」。"
+  },
+  {
+   "id": "kt-n",
+   "kana": "ン",
+   "romaji": "n",
+   "script": "katakana",
+   "kind": "seion",
+   "row": "n",
+   "col": 0,
+   "lesson": 40,
+   "mnemonic": "一點，再由左下往右上挑。",
+   "similar": [
+    {
+     "kana": "ソ",
+     "tip": "ン 由下往上挑，ソ 由上往下撇。"
+    },
+    {
+     "kana": "シ",
+     "tip": "シ 有兩點。"
+    }
+   ],
+   "usage": "和平假名「ん」一樣，不會放在詞的開頭。",
+   "originNote": "有不同說法：可能是表示「鼻音往上挑」的一個記號，不是從漢字來的，所以這裡不放漢字。"
+  },
+  {
+   "id": "kt-ga",
+   "kana": "ガ",
+   "romaji": "ga",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 0,
+   "lesson": 41,
+   "base": "kt-ka",
+   "mnemonic": "「カ」加兩點，和平假名「が」同音。",
+   "similar": [
+    {
+     "kana": "カ",
+     "tip": "ガ 多了兩點，カ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-gi",
+   "kana": "ギ",
+   "romaji": "gi",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 1,
+   "lesson": 41,
+   "base": "kt-ki",
+   "mnemonic": "「キ」加兩點，和平假名「ぎ」同音。",
+   "similar": [
+    {
+     "kana": "キ",
+     "tip": "ギ 多了兩點，キ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-gu",
+   "kana": "グ",
+   "romaji": "gu",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 2,
+   "lesson": 41,
+   "base": "kt-ku",
+   "mnemonic": "「ク」加兩點，和平假名「ぐ」同音。",
+   "similar": [
+    {
+     "kana": "ク",
+     "tip": "グ 多了兩點，ク 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ge",
+   "kana": "ゲ",
+   "romaji": "ge",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 3,
+   "lesson": 41,
+   "base": "kt-ke",
+   "mnemonic": "「ケ」加兩點，和平假名「げ」同音。",
+   "similar": [
+    {
+     "kana": "ケ",
+     "tip": "ゲ 多了兩點，ケ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-go",
+   "kana": "ゴ",
+   "romaji": "go",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "g",
+   "col": 4,
+   "lesson": 41,
+   "base": "kt-ko",
+   "mnemonic": "「コ」加兩點，和平假名「ご」同音。",
+   "similar": [
+    {
+     "kana": "コ",
+     "tip": "ゴ 多了兩點，コ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-za",
+   "kana": "ザ",
+   "romaji": "za",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 0,
+   "lesson": 42,
+   "base": "kt-sa",
+   "mnemonic": "「サ」加兩點，和平假名「ざ」同音。",
+   "similar": [
+    {
+     "kana": "サ",
+     "tip": "ザ 多了兩點，サ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ji",
+   "kana": "ジ",
+   "romaji": "ji",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 1,
+   "lesson": 42,
+   "base": "kt-shi",
+   "mnemonic": "「シ」加兩點，和平假名「じ」同音。",
+   "similar": [
+    {
+     "kana": "シ",
+     "tip": "ジ 多了兩點，シ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-zu",
+   "kana": "ズ",
+   "romaji": "zu",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 2,
+   "lesson": 42,
+   "base": "kt-su",
+   "mnemonic": "「ス」加兩點，和平假名「ず」同音。",
+   "similar": [
+    {
+     "kana": "ス",
+     "tip": "ズ 多了兩點，ス 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ze",
+   "kana": "ゼ",
+   "romaji": "ze",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 3,
+   "lesson": 42,
+   "base": "kt-se",
+   "mnemonic": "「セ」加兩點，和平假名「ぜ」同音。",
+   "similar": [
+    {
+     "kana": "セ",
+     "tip": "ゼ 多了兩點，セ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-zo",
+   "kana": "ゾ",
+   "romaji": "zo",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "z",
+   "col": 4,
+   "lesson": 42,
+   "base": "kt-so",
+   "mnemonic": "「ソ」加兩點，和平假名「ぞ」同音。",
+   "similar": [
+    {
+     "kana": "ソ",
+     "tip": "ゾ 多了兩點，ソ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-da",
+   "kana": "ダ",
+   "romaji": "da",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 0,
+   "lesson": 43,
+   "base": "kt-ta",
+   "mnemonic": "「タ」加兩點，和平假名「だ」同音。",
+   "similar": [
+    {
+     "kana": "タ",
+     "tip": "ダ 多了兩點，タ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-di",
+   "kana": "ヂ",
+   "romaji": "ji",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 1,
+   "lesson": 43,
+   "base": "kt-chi",
+   "mnemonic": "「チ」加兩點，和平假名「ぢ」同音。",
+   "similar": [
+    {
+     "kana": "チ",
+     "tip": "ヂ 多了兩點，チ 沒有。"
+    }
+   ],
+   "usage": "外來語幾乎都用「ジ」，認得就好。"
+  },
+  {
+   "id": "kt-du",
+   "kana": "ヅ",
+   "romaji": "zu",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 2,
+   "lesson": 43,
+   "base": "kt-tsu",
+   "mnemonic": "「ツ」加兩點，和平假名「づ」同音。",
+   "similar": [
+    {
+     "kana": "ツ",
+     "tip": "ヅ 多了兩點，ツ 沒有。"
+    }
+   ],
+   "usage": "外來語幾乎都用「ズ」，認得就好。"
+  },
+  {
+   "id": "kt-de",
+   "kana": "デ",
+   "romaji": "de",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 3,
+   "lesson": 43,
+   "base": "kt-te",
+   "mnemonic": "「テ」加兩點，和平假名「で」同音。",
+   "similar": [
+    {
+     "kana": "テ",
+     "tip": "デ 多了兩點，テ 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-do",
+   "kana": "ド",
+   "romaji": "do",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "d",
+   "col": 4,
+   "lesson": 43,
+   "base": "kt-to",
+   "mnemonic": "「ト」加兩點，和平假名「ど」同音。",
+   "similar": [
+    {
+     "kana": "ト",
+     "tip": "ド 多了兩點，ト 沒有。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ba",
+   "kana": "バ",
+   "romaji": "ba",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 0,
+   "lesson": 44,
+   "base": "kt-ha",
+   "mnemonic": "「ハ」加兩點，和平假名「ば」同音。",
+   "similar": [
+    {
+     "kana": "ハ",
+     "tip": "バ 多了兩點，ハ 沒有。"
+    },
+    {
+     "kana": "パ",
+     "tip": "兩點是 ba，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "kt-bi",
+   "kana": "ビ",
+   "romaji": "bi",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 1,
+   "lesson": 44,
+   "base": "kt-hi",
+   "mnemonic": "「ヒ」加兩點，和平假名「び」同音。",
+   "similar": [
+    {
+     "kana": "ヒ",
+     "tip": "ビ 多了兩點，ヒ 沒有。"
+    },
+    {
+     "kana": "ピ",
+     "tip": "兩點是 bi，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "kt-bu",
+   "kana": "ブ",
+   "romaji": "bu",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 2,
+   "lesson": 44,
+   "base": "kt-fu",
+   "mnemonic": "「フ」加兩點，和平假名「ぶ」同音。",
+   "similar": [
+    {
+     "kana": "フ",
+     "tip": "ブ 多了兩點，フ 沒有。"
+    },
+    {
+     "kana": "プ",
+     "tip": "兩點是 bu，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "kt-be",
+   "kana": "ベ",
+   "romaji": "be",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 3,
+   "lesson": 44,
+   "base": "kt-he",
+   "mnemonic": "「ヘ」加兩點，和平假名「べ」同音。",
+   "similar": [
+    {
+     "kana": "ヘ",
+     "tip": "ベ 多了兩點，ヘ 沒有。"
+    },
+    {
+     "kana": "ペ",
+     "tip": "兩點是 be，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "kt-bo",
+   "kana": "ボ",
+   "romaji": "bo",
+   "script": "katakana",
+   "kind": "dakuon",
+   "row": "b",
+   "col": 4,
+   "lesson": 44,
+   "base": "kt-ho",
+   "mnemonic": "「ホ」加兩點，和平假名「ぼ」同音。",
+   "similar": [
+    {
+     "kana": "ホ",
+     "tip": "ボ 多了兩點，ホ 沒有。"
+    },
+    {
+     "kana": "ポ",
+     "tip": "兩點是 bo，小圈是 p。"
+    }
+   ]
+  },
+  {
+   "id": "kt-pa",
+   "kana": "パ",
+   "romaji": "pa",
+   "script": "katakana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 0,
+   "lesson": 45,
+   "base": "kt-ha",
+   "mnemonic": "「ハ」加上小圈，和平假名「ぱ」同音。",
+   "similar": [
+    {
+     "kana": "ハ",
+     "tip": "パ 多了小圈，ハ 沒有。"
+    },
+    {
+     "kana": "バ",
+     "tip": "小圈是 pa，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "kt-pi",
+   "kana": "ピ",
+   "romaji": "pi",
+   "script": "katakana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 1,
+   "lesson": 45,
+   "base": "kt-hi",
+   "mnemonic": "「ヒ」加上小圈，和平假名「ぴ」同音。",
+   "similar": [
+    {
+     "kana": "ヒ",
+     "tip": "ピ 多了小圈，ヒ 沒有。"
+    },
+    {
+     "kana": "ビ",
+     "tip": "小圈是 pi，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "kt-pu",
+   "kana": "プ",
+   "romaji": "pu",
+   "script": "katakana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 2,
+   "lesson": 45,
+   "base": "kt-fu",
+   "mnemonic": "「フ」加上小圈，和平假名「ぷ」同音。",
+   "similar": [
+    {
+     "kana": "フ",
+     "tip": "プ 多了小圈，フ 沒有。"
+    },
+    {
+     "kana": "ブ",
+     "tip": "小圈是 pu，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "kt-pe",
+   "kana": "ペ",
+   "romaji": "pe",
+   "script": "katakana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 3,
+   "lesson": 45,
+   "base": "kt-he",
+   "mnemonic": "「ヘ」加上小圈，和平假名「ぺ」同音。",
+   "similar": [
+    {
+     "kana": "ヘ",
+     "tip": "ペ 多了小圈，ヘ 沒有。"
+    },
+    {
+     "kana": "ベ",
+     "tip": "小圈是 pe，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "kt-po",
+   "kana": "ポ",
+   "romaji": "po",
+   "script": "katakana",
+   "kind": "handakuon",
+   "row": "p",
+   "col": 4,
+   "lesson": 45,
+   "base": "kt-ho",
+   "mnemonic": "「ホ」加上小圈，和平假名「ぽ」同音。",
+   "similar": [
+    {
+     "kana": "ホ",
+     "tip": "ポ 多了小圈，ホ 沒有。"
+    },
+    {
+     "kana": "ボ",
+     "tip": "小圈是 po，兩點是 b。"
+    }
+   ]
+  },
+  {
+   "id": "kt-q-baggu",
+   "kana": "バッグ",
+   "romaji": "baggu",
+   "script": "katakana",
+   "kind": "sokuon",
+   "row": "sokuon",
+   "col": 1,
+   "lesson": 46,
+   "written": "バッグ",
+   "zh": "包包",
+   "mnemonic": "小「ッ」和平假名的「っ」一樣：不發音，停一拍再讀下一個音。",
+   "similar": [],
+   "pair": {
+    "kana": "バグ",
+    "romaji": "bagu",
+    "written": "バグ",
+    "zh": "程式錯誤"
+   }
+  },
+  {
+   "id": "kt-l-biiru",
+   "kana": "ビール",
+   "romaji": "biiru",
+   "script": "katakana",
+   "kind": "long",
+   "row": "long",
+   "col": 1,
+   "lesson": 46,
+   "written": "ビール",
+   "zh": "啤酒",
+   "mnemonic": "「ー」把前面的母音拉長一拍。片假名的長音都用這一筆，不再另外寫母音。",
+   "similar": [],
+   "pair": {
+    "kana": "ビル",
+    "romaji": "biru",
+    "written": "ビル",
+    "zh": "大樓"
+   },
+   "vowel": "bar"
+  },
+  {
+   "id": "kt-q-matchi",
+   "kana": "マッチ",
+   "romaji": "matchi",
+   "script": "katakana",
+   "kind": "sokuon",
+   "row": "sokuon",
+   "col": 2,
+   "lesson": 46,
+   "written": "マッチ",
+   "zh": "火柴、比賽",
+   "mnemonic": "小「ッ」和平假名的「っ」一樣：不發音，停一拍再讀下一個音。「ッ」是停住，「ー」是拉長，都佔一拍。",
+   "similar": [],
+   "pair": {
+    "kana": "マーチ",
+    "romaji": "maachi",
+    "written": "マーチ",
+    "zh": "進行曲"
+   }
+  },
+  {
+   "id": "kt-l-haato",
+   "kana": "ハート",
+   "romaji": "haato",
+   "script": "katakana",
+   "kind": "long",
+   "row": "long",
+   "col": 2,
+   "lesson": 46,
+   "written": "ハート",
+   "zh": "心、愛心",
+   "mnemonic": "「ー」把前面的母音拉長一拍。片假名的長音都用這一筆，不再另外寫母音。「ッ」是停住，「ー」是拉長，都佔一拍。",
+   "similar": [],
+   "pair": {
+    "kana": "ハット",
+    "romaji": "hatto",
+    "written": "ハット",
+    "zh": "帽子（有帽簷）"
+   },
+   "vowel": "bar"
+  },
+  {
+   "id": "kt-kya",
+   "kana": "キャ",
+   "romaji": "kya",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yky",
+   "col": 0,
+   "lesson": 47,
+   "base": "kt-ki",
+   "small": "kt-ya",
+   "mnemonic": "「キ」加上小寫的「ャ」，和平假名「きゃ」同音。",
+   "similar": [
+    {
+     "kana": "キュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "キョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-kyu",
+   "kana": "キュ",
+   "romaji": "kyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yky",
+   "col": 1,
+   "lesson": 47,
+   "base": "kt-ki",
+   "small": "kt-yu",
+   "mnemonic": "「キ」加上小寫的「ュ」，和平假名「きゅ」同音。",
+   "similar": [
+    {
+     "kana": "キャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "キョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-kyo",
+   "kana": "キョ",
+   "romaji": "kyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yky",
+   "col": 2,
+   "lesson": 47,
+   "base": "kt-ki",
+   "small": "kt-yo",
+   "mnemonic": "「キ」加上小寫的「ョ」，和平假名「きょ」同音。",
+   "similar": [
+    {
+     "kana": "キャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "キュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ],
+   "usage": "外來語裡很少用，認得就好。"
+  },
+  {
+   "id": "kt-sha",
+   "kana": "シャ",
+   "romaji": "sha",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ysh",
+   "col": 0,
+   "lesson": 48,
+   "base": "kt-shi",
+   "small": "kt-ya",
+   "mnemonic": "「シ」加上小寫的「ャ」，和平假名「しゃ」同音。",
+   "similar": [
+    {
+     "kana": "シュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ショ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-shu",
+   "kana": "シュ",
+   "romaji": "shu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ysh",
+   "col": 1,
+   "lesson": 48,
+   "base": "kt-shi",
+   "small": "kt-yu",
+   "mnemonic": "「シ」加上小寫的「ュ」，和平假名「しゅ」同音。",
+   "similar": [
+    {
+     "kana": "シャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ショ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-sho",
+   "kana": "ショ",
+   "romaji": "sho",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ysh",
+   "col": 2,
+   "lesson": 48,
+   "base": "kt-shi",
+   "small": "kt-yo",
+   "mnemonic": "「シ」加上小寫的「ョ」，和平假名「しょ」同音。",
+   "similar": [
+    {
+     "kana": "シャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "シュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-cha",
+   "kana": "チャ",
+   "romaji": "cha",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ych",
+   "col": 0,
+   "lesson": 49,
+   "base": "kt-chi",
+   "small": "kt-ya",
+   "mnemonic": "「チ」加上小寫的「ャ」，和平假名「ちゃ」同音。",
+   "similar": [
+    {
+     "kana": "チュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "チョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-chu",
+   "kana": "チュ",
+   "romaji": "chu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ych",
+   "col": 1,
+   "lesson": 49,
+   "base": "kt-chi",
+   "small": "kt-yu",
+   "mnemonic": "「チ」加上小寫的「ュ」，和平假名「ちゅ」同音。",
+   "similar": [
+    {
+     "kana": "チャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "チョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-cho",
+   "kana": "チョ",
+   "romaji": "cho",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ych",
+   "col": 2,
+   "lesson": 49,
+   "base": "kt-chi",
+   "small": "kt-yo",
+   "mnemonic": "「チ」加上小寫的「ョ」，和平假名「ちょ」同音。",
+   "similar": [
+    {
+     "kana": "チャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "チュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-nya",
+   "kana": "ニャ",
+   "romaji": "nya",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yny",
+   "col": 0,
+   "lesson": 50,
+   "base": "kt-ni",
+   "small": "kt-ya",
+   "mnemonic": "「ニ」加上小寫的「ャ」，和平假名「にゃ」同音。",
+   "similar": [
+    {
+     "kana": "ニュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ニョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-nyu",
+   "kana": "ニュ",
+   "romaji": "nyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yny",
+   "col": 1,
+   "lesson": 50,
+   "base": "kt-ni",
+   "small": "kt-yu",
+   "mnemonic": "「ニ」加上小寫的「ュ」，和平假名「にゅ」同音。",
+   "similar": [
+    {
+     "kana": "ニャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ニョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-nyo",
+   "kana": "ニョ",
+   "romaji": "nyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yny",
+   "col": 2,
+   "lesson": 50,
+   "base": "kt-ni",
+   "small": "kt-yo",
+   "mnemonic": "「ニ」加上小寫的「ョ」，和平假名「にょ」同音。",
+   "similar": [
+    {
+     "kana": "ニャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ニュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-hya",
+   "kana": "ヒャ",
+   "romaji": "hya",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yhy",
+   "col": 0,
+   "lesson": 51,
+   "base": "kt-hi",
+   "small": "kt-ya",
+   "mnemonic": "「ヒ」加上小寫的「ャ」，和平假名「ひゃ」同音。",
+   "similar": [
+    {
+     "kana": "ヒュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ヒョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ],
+   "usage": "外來語裡很少用，認得就好。"
+  },
+  {
+   "id": "kt-hyu",
+   "kana": "ヒュ",
+   "romaji": "hyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yhy",
+   "col": 1,
+   "lesson": 51,
+   "base": "kt-hi",
+   "small": "kt-yu",
+   "mnemonic": "「ヒ」加上小寫的「ュ」，和平假名「ひゅ」同音。",
+   "similar": [
+    {
+     "kana": "ヒャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ヒョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-hyo",
+   "kana": "ヒョ",
+   "romaji": "hyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yhy",
+   "col": 2,
+   "lesson": 51,
+   "base": "kt-hi",
+   "small": "kt-yo",
+   "mnemonic": "「ヒ」加上小寫的「ョ」，和平假名「ひょ」同音。",
+   "similar": [
+    {
+     "kana": "ヒャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ヒュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ],
+   "usage": "外來語裡很少用，認得就好。"
+  },
+  {
+   "id": "kt-mya",
+   "kana": "ミャ",
+   "romaji": "mya",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ymy",
+   "col": 0,
+   "lesson": 52,
+   "base": "kt-mi",
+   "small": "kt-ya",
+   "mnemonic": "「ミ」加上小寫的「ャ」，和平假名「みゃ」同音。",
+   "similar": [
+    {
+     "kana": "ミュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ミョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-myu",
+   "kana": "ミュ",
+   "romaji": "myu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ymy",
+   "col": 1,
+   "lesson": 52,
+   "base": "kt-mi",
+   "small": "kt-yu",
+   "mnemonic": "「ミ」加上小寫的「ュ」，和平假名「みゅ」同音。",
+   "similar": [
+    {
+     "kana": "ミャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ミョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-myo",
+   "kana": "ミョ",
+   "romaji": "myo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ymy",
+   "col": 2,
+   "lesson": 52,
+   "base": "kt-mi",
+   "small": "kt-yo",
+   "mnemonic": "「ミ」加上小寫的「ョ」，和平假名「みょ」同音。",
+   "similar": [
+    {
+     "kana": "ミャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ミュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ],
+   "usage": "外來語裡很少用，認得就好。"
+  },
+  {
+   "id": "kt-rya",
+   "kana": "リャ",
+   "romaji": "rya",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yry",
+   "col": 0,
+   "lesson": 53,
+   "base": "kt-ri",
+   "small": "kt-ya",
+   "mnemonic": "「リ」加上小寫的「ャ」，和平假名「りゃ」同音。",
+   "similar": [
+    {
+     "kana": "リュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "リョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ryu",
+   "kana": "リュ",
+   "romaji": "ryu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yry",
+   "col": 1,
+   "lesson": 53,
+   "base": "kt-ri",
+   "small": "kt-yu",
+   "mnemonic": "「リ」加上小寫的「ュ」，和平假名「りゅ」同音。",
+   "similar": [
+    {
+     "kana": "リャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "リョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ryo",
+   "kana": "リョ",
+   "romaji": "ryo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yry",
+   "col": 2,
+   "lesson": 53,
+   "base": "kt-ri",
+   "small": "kt-yo",
+   "mnemonic": "「リ」加上小寫的「ョ」，和平假名「りょ」同音。",
+   "similar": [
+    {
+     "kana": "リャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "リュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-gya",
+   "kana": "ギャ",
+   "romaji": "gya",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ygy",
+   "col": 0,
+   "lesson": 54,
+   "base": "kt-gi",
+   "small": "kt-ya",
+   "mnemonic": "「ギ」加上小寫的「ャ」，和平假名「ぎゃ」同音。",
+   "similar": [
+    {
+     "kana": "ギュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ギョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-gyu",
+   "kana": "ギュ",
+   "romaji": "gyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ygy",
+   "col": 1,
+   "lesson": 54,
+   "base": "kt-gi",
+   "small": "kt-yu",
+   "mnemonic": "「ギ」加上小寫的「ュ」，和平假名「ぎゅ」同音。",
+   "similar": [
+    {
+     "kana": "ギャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ギョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-gyo",
+   "kana": "ギョ",
+   "romaji": "gyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ygy",
+   "col": 2,
+   "lesson": 54,
+   "base": "kt-gi",
+   "small": "kt-yo",
+   "mnemonic": "「ギ」加上小寫的「ョ」，和平假名「ぎょ」同音。",
+   "similar": [
+    {
+     "kana": "ギャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ギュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ja",
+   "kana": "ジャ",
+   "romaji": "ja",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yj",
+   "col": 0,
+   "lesson": 55,
+   "base": "kt-ji",
+   "small": "kt-ya",
+   "mnemonic": "「ジ」加上小寫的「ャ」，和平假名「じゃ」同音。",
+   "similar": [
+    {
+     "kana": "ジュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ジョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-ju",
+   "kana": "ジュ",
+   "romaji": "ju",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yj",
+   "col": 1,
+   "lesson": 55,
+   "base": "kt-ji",
+   "small": "kt-yu",
+   "mnemonic": "「ジ」加上小寫的「ュ」，和平假名「じゅ」同音。",
+   "similar": [
+    {
+     "kana": "ジャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ジョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-jo",
+   "kana": "ジョ",
+   "romaji": "jo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yj",
+   "col": 2,
+   "lesson": 55,
+   "base": "kt-ji",
+   "small": "kt-yo",
+   "mnemonic": "「ジ」加上小寫的「ョ」，和平假名「じょ」同音。",
+   "similar": [
+    {
+     "kana": "ジャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ジュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-bya",
+   "kana": "ビャ",
+   "romaji": "bya",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yby",
+   "col": 0,
+   "lesson": 56,
+   "base": "kt-bi",
+   "small": "kt-ya",
+   "mnemonic": "「ビ」加上小寫的「ャ」，和平假名「びゃ」同音。",
+   "similar": [
+    {
+     "kana": "ビュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ビョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ],
+   "usage": "外來語裡很少用，認得就好。"
+  },
+  {
+   "id": "kt-byu",
+   "kana": "ビュ",
+   "romaji": "byu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yby",
+   "col": 1,
+   "lesson": 56,
+   "base": "kt-bi",
+   "small": "kt-yu",
+   "mnemonic": "「ビ」加上小寫的「ュ」，和平假名「びゅ」同音。",
+   "similar": [
+    {
+     "kana": "ビャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ビョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-byo",
+   "kana": "ビョ",
+   "romaji": "byo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "yby",
+   "col": 2,
+   "lesson": 56,
+   "base": "kt-bi",
+   "small": "kt-yo",
+   "mnemonic": "「ビ」加上小寫的「ョ」，和平假名「びょ」同音。",
+   "similar": [
+    {
+     "kana": "ビャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ビュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ],
+   "usage": "外來語裡很少用，認得就好。"
+  },
+  {
+   "id": "kt-pya",
+   "kana": "ピャ",
+   "romaji": "pya",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ypy",
+   "col": 0,
+   "lesson": 57,
+   "base": "kt-pi",
+   "small": "kt-ya",
+   "mnemonic": "「ピ」加上小寫的「ャ」，和平假名「ぴゃ」同音。",
+   "similar": [
+    {
+     "kana": "ピュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ピョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ],
+   "usage": "外來語裡很少用，認得就好。"
+  },
+  {
+   "id": "kt-pyu",
+   "kana": "ピュ",
+   "romaji": "pyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ypy",
+   "col": 1,
+   "lesson": 57,
+   "base": "kt-pi",
+   "small": "kt-yu",
+   "mnemonic": "「ピ」加上小寫的「ュ」，和平假名「ぴゅ」同音。",
+   "similar": [
+    {
+     "kana": "ピャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ピョ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ]
+  },
+  {
+   "id": "kt-pyo",
+   "kana": "ピョ",
+   "romaji": "pyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "row": "ypy",
+   "col": 2,
+   "lesson": 57,
+   "base": "kt-pi",
+   "small": "kt-yo",
+   "mnemonic": "「ピ」加上小寫的「ョ」，和平假名「ぴょ」同音。",
+   "similar": [
+    {
+     "kana": "ピャ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    },
+    {
+     "kana": "ピュ",
+     "tip": "看後面的小字：ャ 是 a，ュ 是 u，ョ 是 o。"
+    }
+   ],
+   "usage": "外來語裡很少用，認得就好。"
   }
  ],
  "historic": [
@@ -2614,6 +5132,50 @@
    ],
    "usage": "現在不用了，改寫成「え」。古書和少數人名、店名還看得到，不列入練習。",
    "originNote": "字典寫的是舊字形「惠」，這裡用日本現在的寫法「恵」。"
+  },
+  {
+   "id": "kt-wi",
+   "kana": "ヰ",
+   "romaji": "wi",
+   "script": "katakana",
+   "kind": "historic",
+   "row": "wa",
+   "col": 1,
+   "lesson": 99,
+   "origin": "井",
+   "jyutping": "zing2",
+   "pinyin": "jǐng",
+   "kaiping": null,
+   "on": "セイ（也讀 ショウ）",
+   "readingNote": "讀 wi 來自訓讀：日語的「井」古時讀 ゐ。和中文發音無關。",
+   "mnemonic": "像「井」，左邊那一豎縮短。",
+   "similar": [],
+   "usage": "現在不用了，改寫成「イ」，不列入練習。"
+  },
+  {
+   "id": "kt-we",
+   "kana": "ヱ",
+   "romaji": "we",
+   "script": "katakana",
+   "kind": "historic",
+   "row": "wa",
+   "col": 3,
+   "lesson": 99,
+   "origin": "恵",
+   "jyutping": "wai6",
+   "pinyin": "huì",
+   "kaiping": null,
+   "on": "エ（古音 ヱ）",
+   "readingNote": "粵語 wai6 的 w，和古代的讀音 we 一樣。",
+   "mnemonic": "像「工」，上面多一個折。",
+   "similar": [
+    {
+     "kana": "エ",
+     "tip": "ヱ 上面會折下來。"
+    }
+   ],
+   "usage": "現在不用了，改寫成「エ」。少數店名、商品名還看得到，不列入練習。",
+   "originNote": "字典寫的是舊字形「惠」，而且只說「可能是」。"
   }
  ]
 }

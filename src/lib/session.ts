@@ -11,7 +11,8 @@ export type Step =
   | { type: 'ask'; phase: Phase; kana: Kana; skill: Skill; mode: Mode; retry?: boolean; among?: Kana[] }
   | { type: 'write'; phase: Phase; kana: Kana; trace: boolean; retry?: boolean }
   | { type: 'word'; phase: Phase; word: Word; retry?: boolean }
-export type Phase = 'review' | 'write' | 'new' | 'quiz' | 'drill' | 'skip'
+  | { type: 'game'; phase: 'game'; fresh: Kana[] }
+export type Phase = 'review' | 'write' | 'new' | 'quiz' | 'drill' | 'skip' | 'game'
 type Cards = Map<string, Progress>
 type Rng = () => number
 
@@ -38,8 +39,8 @@ export function planToday(cards: Cards, s: Settings, now: number): Plan {
   }).slice(0, room)
   return { reviews, later, fresh, writes }
 }
-/** 粗略估計分鐘數：每題約 7 秒，寫字複習 12 秒，新字介紹 15 秒，學寫一個字 30 秒。 */
-export const minutes = (p: Plan) => Math.max(1, Math.round((p.reviews.reduce((n, r) => n + (r.skill === 'write' ? 12 : 7), 0) + p.writes.length * 30 + p.fresh.length * 15 + (p.fresh.length * 3 + 6) * 7) / 60))
+/** 粗略估計分鐘數：每題約 7 秒，寫字複習 12 秒，新字介紹 15 秒，學寫一個字 30 秒，最後的小遊戲一分鐘。 */
+export const minutes = (p: Plan) => Math.max(1, Math.round((p.reviews.reduce((n, r) => n + (r.skill === 'write' ? 12 : 7), 0) + p.writes.length * 30 + p.fresh.length * 15 + (p.fresh.length * 3 + 6) * 7 + 60) / 60))
 
 const readMode = (p: Progress | undefined, s: Settings): Mode => {
   if (s.answer === 'type') return 'type'
@@ -64,17 +65,19 @@ export function buildSession(plan: Plan, cards: Cards, logs: Log[], s: Settings,
     out.push(...pair.map((kana): Step => ({ type: 'intro', kana })))
     out.push(...[...pair].reverse().map((k) => ask(k, 'read')), ...shuffle([...pair.map((k) => ask(k, 'listen')), ...before.map((k) => ask(k, 'read'))], rng))
   }
-  out.push(...quickTest(cards, logs, plan.fresh, s, rng))
+  out.push(...quickTest(cards, logs, plan.fresh, s, rng, 6))
+  // 學過四個字以上，最後玩一個小遊戲
+  if (KANA.filter((k) => !k.pair && (cards.has(`${k.id}:read`) || plan.fresh.includes(k))).length >= 4) out.push({ type: 'game', phase: 'game', fresh: plan.fresh })
   return out
 }
 
-/** 結尾的快速測驗：今天的新字、最弱的舊字，加上幾個真詞。 */
+/** 遊戲前的快速測驗：今天的新字、最弱的舊字，加上幾個真詞。 */
 export function quickTest(cards: Cards, logs: Log[], fresh: Kana[], s: Settings, rng: Rng = Math.random, size = 10): Step[] {
   const known = KANA.filter((k) => cards.has(`${k.id}:read`) || fresh.includes(k))
   if (!known.length) return []
   const words = wordsUsing(new Set(known.map(gives)))
   const touches = (w: Word) => (fresh.length ? fresh : weakest(cards, logs, 5)).some((k) => has(w, k))
-  const pick = shuffle(words, rng).sort((a, b) => Number(touches(b)) - Number(touches(a))).slice(0, 4)
+  const pick = shuffle(words, rng).sort((a, b) => Number(touches(b)) - Number(touches(a))).slice(0, Math.min(4, size / 2))
   const pool = [...shuffle(fresh, rng), ...weakest(cards, logs, size)].filter((k, i, a) => a.indexOf(k) === i).slice(0, size - pick.length)
   return shuffle<Step>([
     ...pool.map((kana, i): Step => {
@@ -95,7 +98,7 @@ export function weakest(cards: Cards, logs: Log[], n: number): Kana[] {
 
 /** 答錯的題隔三題再出現；剩下不到三題就放最後。 */
 export function requeue(rest: Step[], step: Step): Step[] {
-  if (step.type === 'intro') return rest
+  if (step.type === 'intro' || step.type === 'game') return rest
   const again = { ...step, retry: true, ...(step.type === 'write' && { trace: true }) } as Step
   return [...rest.slice(0, 3), again, ...rest.slice(3)]
 }
@@ -103,18 +106,18 @@ export function requeue(rest: Step[], step: Step): Step[] {
 /** 單個假名、拗音、成對的詞，各自和同類的放在一起。 */
 const shape = (k: Kana) => (k.kind === 'yoon' ? 'yoon' : k.kind === 'sokuon' || k.kind === 'long' ? 'pair' : 'one')
 
-/** 選項：優先放你以前真的選錯過的、長得像的，再放其他認識的字。讀音相同的不會同時出現。 */
+/** 選項只放同一種假名（平假名或片假名）：優先放你以前真的選錯過的、長得像的，再放其他認識的字。讀音相同的不會同時出現。 */
 export function options(k: Kana, introduced: Set<string>, logs: Log[], rng: Rng = Math.random, n = 4, among?: Kana[]): Kana[] {
   if (among) return shuffle(among, rng)
   if (shape(k) === 'pair') return shuffle([kanaById.get(itemOf(k))!, kanaById.get(`${itemOf(k)}-x`)!], rng)
   const mixed = logs.filter((l) => l.item === k.id && !l.ok && l.picked).map((l) => kanaById.get(l.picked!))
   const alike = k.similar.map((x) => kanaByChar.get(x.kana))
-  const known = shuffle(KANA.filter((x) => introduced.has(x.id)), rng)
+  const known = shuffle(KANA.filter((x) => introduced.has(x.id) && x.script === k.script), rng)
   const near = shuffle(KANA.filter((x) => Math.abs(x.lesson - k.lesson) <= 1), rng).sort((a, b) => Math.abs(a.lesson - k.lesson) - Math.abs(b.lesson - k.lesson))
   const out = [k], used = new Set([sound(k)])
   for (const c of [...shuffle([...mixed.slice(-4), ...alike], rng), ...known, ...near]) {
     if (out.length >= n) break
-    if (c && c.kind !== 'historic' && shape(c) === shape(k) && !used.has(sound(c))) { out.push(c); used.add(sound(c)) }
+    if (c && c.kind !== 'historic' && shape(c) === shape(k) && c.script === k.script && !used.has(sound(c))) { out.push(c); used.add(sound(c)) }
   }
   return shuffle(out, rng)
 }

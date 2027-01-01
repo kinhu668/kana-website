@@ -1933,6 +1933,1462 @@
    "written": "発表",
    "zh": "發表",
    "level": null
+  },
+  {
+   "id": "kt-ea",
+   "kana": "エア",
+   "written": "エア",
+   "zh": "空氣、航空",
+   "level": null
+  },
+  {
+   "id": "kt-uea",
+   "kana": "ウエア",
+   "written": "ウエア",
+   "zh": "衣服、服裝",
+   "level": null
+  },
+  {
+   "id": "kt-kakao",
+   "kana": "カカオ",
+   "written": "カカオ",
+   "zh": "可可豆",
+   "level": null
+  },
+  {
+   "id": "kt-kokoa",
+   "kana": "ココア",
+   "written": "ココア",
+   "zh": "可可（飲料）",
+   "level": null
+  },
+  {
+   "id": "kt-kiui",
+   "kana": "キウイ",
+   "written": "キウイ",
+   "zh": "奇異果",
+   "level": null
+  },
+  {
+   "id": "kt-kea",
+   "kana": "ケア",
+   "written": "ケア",
+   "zh": "照顧、護理",
+   "level": null
+  },
+  {
+   "id": "kt-eko",
+   "kana": "エコ",
+   "written": "エコ",
+   "zh": "環保",
+   "level": null
+  },
+  {
+   "id": "kt-koa",
+   "kana": "コア",
+   "written": "コア",
+   "zh": "核心",
+   "level": null
+  },
+  {
+   "id": "kt-kii",
+   "kana": "キー",
+   "written": "キー",
+   "zh": "鑰匙、按鍵",
+   "level": null
+  },
+  {
+   "id": "kt-kaa",
+   "kana": "カー",
+   "written": "カー",
+   "zh": "汽車",
+   "level": null
+  },
+  {
+   "id": "kt-keeki",
+   "kana": "ケーキ",
+   "written": "ケーキ",
+   "zh": "蛋糕",
+   "level": null
+  },
+  {
+   "id": "kt-ookee",
+   "kana": "オーケー",
+   "written": "オーケー",
+   "zh": "好、沒問題",
+   "level": null
+  },
+  {
+   "id": "kt-aisu",
+   "kana": "アイス",
+   "written": "アイス",
+   "zh": "冰淇淋、冰",
+   "level": null
+  },
+  {
+   "id": "kt-sukii",
+   "kana": "スキー",
+   "written": "スキー",
+   "zh": "滑雪",
+   "level": null
+  },
+  {
+   "id": "kt-saakasu",
+   "kana": "サーカス",
+   "written": "サーカス",
+   "zh": "馬戲團",
+   "level": null
+  },
+  {
+   "id": "kt-shiisoo",
+   "kana": "シーソー",
+   "written": "シーソー",
+   "zh": "蹺蹺板",
+   "level": null
+  },
+  {
+   "id": "kt-soosu",
+   "kana": "ソース",
+   "written": "ソース",
+   "zh": "醬汁",
+   "level": null
+  },
+  {
+   "id": "kt-koosu",
+   "kana": "コース",
+   "written": "コース",
+   "zh": "路線、課程",
+   "level": null
+  },
+  {
+   "id": "kt-keesu",
+   "kana": "ケース",
+   "written": "ケース",
+   "zh": "盒子、情況",
+   "level": null
+  },
+  {
+   "id": "kt-akusesu",
+   "kana": "アクセス",
+   "written": "アクセス",
+   "zh": "交通、連線",
+   "level": null
+  },
+  {
+   "id": "kt-kisu",
+   "kana": "キス",
+   "written": "キス",
+   "zh": "接吻",
+   "level": null
+  },
+  {
+   "id": "kt-oashisu",
+   "kana": "オアシス",
+   "written": "オアシス",
+   "zh": "綠洲",
+   "level": null
+  },
+  {
+   "id": "kt-takushii",
+   "kana": "タクシー",
+   "written": "タクシー",
+   "zh": "計程車",
+   "level": null
+  },
+  {
+   "id": "kt-sutaa",
+   "kana": "スター",
+   "written": "スター",
+   "zh": "明星、星星",
+   "level": null
+  },
+  {
+   "id": "kt-tesuto",
+   "kana": "テスト",
+   "written": "テスト",
+   "zh": "考試、測試",
+   "level": null
+  },
+  {
+   "id": "kt-toosuto",
+   "kana": "トースト",
+   "written": "トースト",
+   "zh": "烤吐司",
+   "level": null
+  },
+  {
+   "id": "kt-suutsu",
+   "kana": "スーツ",
+   "written": "スーツ",
+   "zh": "西裝、套裝",
+   "level": null
+  },
+  {
+   "id": "kt-shiitsu",
+   "kana": "シーツ",
+   "written": "シーツ",
+   "zh": "床單",
+   "level": null
+  },
+  {
+   "id": "kt-koochi",
+   "kana": "コーチ",
+   "written": "コーチ",
+   "zh": "教練",
+   "level": null
+  },
+  {
+   "id": "kt-suteeki",
+   "kana": "ステーキ",
+   "written": "ステーキ",
+   "zh": "牛排",
+   "level": null
+  },
+  {
+   "id": "kt-chiitaa",
+   "kana": "チーター",
+   "written": "チーター",
+   "zh": "獵豹",
+   "level": null
+  },
+  {
+   "id": "kt-sakkaa",
+   "kana": "サッカー",
+   "written": "サッカー",
+   "zh": "足球",
+   "level": null
+  },
+  {
+   "id": "kt-kukkii",
+   "kana": "クッキー",
+   "written": "クッキー",
+   "zh": "餅乾",
+   "level": null
+  },
+  {
+   "id": "kt-chiketto",
+   "kana": "チケット",
+   "written": "チケット",
+   "zh": "票",
+   "level": null
+  },
+  {
+   "id": "kt-setto",
+   "kana": "セット",
+   "written": "セット",
+   "zh": "一套、組合",
+   "level": null
+  },
+  {
+   "id": "kt-suitchi",
+   "kana": "スイッチ",
+   "written": "スイッチ",
+   "zh": "開關",
+   "level": null
+  },
+  {
+   "id": "kt-kikku",
+   "kana": "キック",
+   "written": "キック",
+   "zh": "踢",
+   "level": null
+  },
+  {
+   "id": "kt-naito",
+   "kana": "ナイト",
+   "written": "ナイト",
+   "zh": "夜晚",
+   "level": null
+  },
+  {
+   "id": "kt-nattsu",
+   "kana": "ナッツ",
+   "written": "ナッツ",
+   "zh": "堅果",
+   "level": null
+  },
+  {
+   "id": "kt-tenisu",
+   "kana": "テニス",
+   "written": "テニス",
+   "zh": "網球",
+   "level": null
+  },
+  {
+   "id": "kt-nitto",
+   "kana": "ニット",
+   "written": "ニット",
+   "zh": "針織品",
+   "level": null
+  },
+  {
+   "id": "kt-kanuu",
+   "kana": "カヌー",
+   "written": "カヌー",
+   "zh": "獨木舟",
+   "level": null
+  },
+  {
+   "id": "kt-nekutai",
+   "kana": "ネクタイ",
+   "written": "ネクタイ",
+   "zh": "領帶",
+   "level": null
+  },
+  {
+   "id": "kt-netto",
+   "kana": "ネット",
+   "written": "ネット",
+   "zh": "網、網路",
+   "level": null
+  },
+  {
+   "id": "kt-nooto",
+   "kana": "ノート",
+   "written": "ノート",
+   "zh": "筆記本",
+   "level": null
+  },
+  {
+   "id": "kt-nokku",
+   "kana": "ノック",
+   "written": "ノック",
+   "zh": "敲門",
+   "level": null
+  },
+  {
+   "id": "kt-haato",
+   "kana": "ハート",
+   "written": "ハート",
+   "zh": "心、愛心",
+   "level": null
+  },
+  {
+   "id": "kt-haikingu",
+   "kana": "ハイキング",
+   "written": "ハイキング",
+   "zh": "健行、遠足",
+   "level": null
+  },
+  {
+   "id": "kt-hankachi",
+   "kana": "ハンカチ",
+   "written": "ハンカチ",
+   "zh": "手帕",
+   "level": null
+  },
+  {
+   "id": "kt-koohii",
+   "kana": "コーヒー",
+   "written": "コーヒー",
+   "zh": "咖啡",
+   "level": null
+  },
+  {
+   "id": "kt-hiitaa",
+   "kana": "ヒーター",
+   "written": "ヒーター",
+   "zh": "暖氣、電暖器",
+   "level": null
+  },
+  {
+   "id": "kt-hitto",
+   "kana": "ヒット",
+   "written": "ヒット",
+   "zh": "大受歡迎、安打",
+   "level": null
+  },
+  {
+   "id": "kt-naifu",
+   "kana": "ナイフ",
+   "written": "ナイフ",
+   "zh": "刀子",
+   "level": null
+  },
+  {
+   "id": "kt-sofuto",
+   "kana": "ソフト",
+   "written": "ソフト",
+   "zh": "柔軟、軟體",
+   "level": null
+  },
+  {
+   "id": "kt-hea",
+   "kana": "ヘア",
+   "written": "ヘア",
+   "zh": "頭髮",
+   "level": null
+  },
+  {
+   "id": "kt-heddo",
+   "kana": "ヘッド",
+   "written": "ヘッド",
+   "zh": "頭、前端",
+   "level": null
+  },
+  {
+   "id": "kt-hoosu",
+   "kana": "ホース",
+   "written": "ホース",
+   "zh": "水管",
+   "level": null
+  },
+  {
+   "id": "kt-hotto",
+   "kana": "ホット",
+   "written": "ホット",
+   "zh": "熱的",
+   "level": null
+  },
+  {
+   "id": "kt-maiku",
+   "kana": "マイク",
+   "written": "マイク",
+   "zh": "麥克風",
+   "level": null
+  },
+  {
+   "id": "kt-masuku",
+   "kana": "マスク",
+   "written": "マスク",
+   "zh": "口罩、面具",
+   "level": null
+  },
+  {
+   "id": "kt-tomato",
+   "kana": "トマト",
+   "written": "トマト",
+   "zh": "番茄",
+   "level": null
+  },
+  {
+   "id": "kt-misu",
+   "kana": "ミス",
+   "written": "ミス",
+   "zh": "失誤",
+   "level": null
+  },
+  {
+   "id": "kt-mikkusu",
+   "kana": "ミックス",
+   "written": "ミックス",
+   "zh": "混合",
+   "level": null
+  },
+  {
+   "id": "kt-hamu",
+   "kana": "ハム",
+   "written": "ハム",
+   "zh": "火腿",
+   "level": null
+  },
+  {
+   "id": "kt-chiimu",
+   "kana": "チーム",
+   "written": "チーム",
+   "zh": "隊伍",
+   "level": null
+  },
+  {
+   "id": "kt-hoomu",
+   "kana": "ホーム",
+   "written": "ホーム",
+   "zh": "月台、家",
+   "level": null
+  },
+  {
+   "id": "kt-memo",
+   "kana": "メモ",
+   "written": "メモ",
+   "zh": "筆記、便條",
+   "level": null
+  },
+  {
+   "id": "kt-meekaa",
+   "kana": "メーカー",
+   "written": "メーカー",
+   "zh": "廠商",
+   "level": null
+  },
+  {
+   "id": "kt-anime",
+   "kana": "アニメ",
+   "written": "アニメ",
+   "zh": "動畫",
+   "level": null
+  },
+  {
+   "id": "kt-mootaa",
+   "kana": "モーター",
+   "written": "モーター",
+   "zh": "馬達",
+   "level": null
+  },
+  {
+   "id": "kt-taiya",
+   "kana": "タイヤ",
+   "written": "タイヤ",
+   "zh": "輪胎",
+   "level": null
+  },
+  {
+   "id": "kt-iyahon",
+   "kana": "イヤホン",
+   "written": "イヤホン",
+   "zh": "耳機",
+   "level": null
+  },
+  {
+   "id": "kt-daiya",
+   "kana": "ダイヤ",
+   "written": "ダイヤ",
+   "zh": "鑽石、列車時刻表",
+   "level": null
+  },
+  {
+   "id": "kt-yuumoa",
+   "kana": "ユーモア",
+   "written": "ユーモア",
+   "zh": "幽默",
+   "level": null
+  },
+  {
+   "id": "kt-yuniiku",
+   "kana": "ユニーク",
+   "written": "ユニーク",
+   "zh": "獨特",
+   "level": null
+  },
+  {
+   "id": "kt-yotto",
+   "kana": "ヨット",
+   "written": "ヨット",
+   "zh": "帆船、遊艇",
+   "level": null
+  },
+  {
+   "id": "kt-yooyoo",
+   "kana": "ヨーヨー",
+   "written": "ヨーヨー",
+   "zh": "溜溜球",
+   "level": null
+  },
+  {
+   "id": "kt-kamera",
+   "kana": "カメラ",
+   "written": "カメラ",
+   "zh": "相機",
+   "level": null
+  },
+  {
+   "id": "kt-kurasu",
+   "kana": "クラス",
+   "written": "クラス",
+   "zh": "班級",
+   "level": null
+  },
+  {
+   "id": "kt-raito",
+   "kana": "ライト",
+   "written": "ライト",
+   "zh": "燈",
+   "level": null
+  },
+  {
+   "id": "kt-amerika",
+   "kana": "アメリカ",
+   "written": "アメリカ",
+   "zh": "美國",
+   "level": null
+  },
+  {
+   "id": "kt-itaria",
+   "kana": "イタリア",
+   "written": "イタリア",
+   "zh": "義大利",
+   "level": null
+  },
+  {
+   "id": "kt-risuto",
+   "kana": "リスト",
+   "written": "リスト",
+   "zh": "清單",
+   "level": null
+  },
+  {
+   "id": "kt-hoteru",
+   "kana": "ホテル",
+   "written": "ホテル",
+   "zh": "飯店、旅館",
+   "level": null
+  },
+  {
+   "id": "kt-taoru",
+   "kana": "タオル",
+   "written": "タオル",
+   "zh": "毛巾",
+   "level": null
+  },
+  {
+   "id": "kt-miruku",
+   "kana": "ミルク",
+   "written": "ミルク",
+   "zh": "牛奶",
+   "level": null
+  },
+  {
+   "id": "kt-toire",
+   "kana": "トイレ",
+   "written": "トイレ",
+   "zh": "廁所",
+   "level": null
+  },
+  {
+   "id": "kt-karee",
+   "kana": "カレー",
+   "written": "カレー",
+   "zh": "咖哩",
+   "level": null
+  },
+  {
+   "id": "kt-reesu",
+   "kana": "レース",
+   "written": "レース",
+   "zh": "比賽、蕾絲",
+   "level": null
+  },
+  {
+   "id": "kt-rokku",
+   "kana": "ロック",
+   "written": "ロック",
+   "zh": "搖滾樂、鎖",
+   "level": null
+  },
+  {
+   "id": "kt-kiro",
+   "kana": "キロ",
+   "written": "キロ",
+   "zh": "公斤、公里",
+   "level": null
+  },
+  {
+   "id": "kt-furoa",
+   "kana": "フロア",
+   "written": "フロア",
+   "zh": "樓層、地板",
+   "level": null
+  },
+  {
+   "id": "kt-tawaa",
+   "kana": "タワー",
+   "written": "タワー",
+   "zh": "塔、高樓",
+   "level": null
+  },
+  {
+   "id": "kt-wain",
+   "kana": "ワイン",
+   "written": "ワイン",
+   "zh": "葡萄酒",
+   "level": null
+  },
+  {
+   "id": "kt-waifu",
+   "kana": "ワイフ",
+   "written": "ワイフ",
+   "zh": "妻子",
+   "level": null
+  },
+  {
+   "id": "kt-resutoran",
+   "kana": "レストラン",
+   "written": "レストラン",
+   "zh": "餐廳",
+   "level": null
+  },
+  {
+   "id": "kt-raamen",
+   "kana": "ラーメン",
+   "written": "ラーメン",
+   "zh": "拉麵",
+   "level": null
+  },
+  {
+   "id": "kt-meron",
+   "kana": "メロン",
+   "written": "メロン",
+   "zh": "哈密瓜",
+   "level": null
+  },
+  {
+   "id": "kt-remon",
+   "kana": "レモン",
+   "written": "レモン",
+   "zh": "檸檬",
+   "level": null
+  },
+  {
+   "id": "kt-gasu",
+   "kana": "ガス",
+   "written": "ガス",
+   "zh": "瓦斯、氣體",
+   "level": null
+  },
+  {
+   "id": "kt-gamu",
+   "kana": "ガム",
+   "written": "ガム",
+   "zh": "口香糖",
+   "level": null
+  },
+  {
+   "id": "kt-garasu",
+   "kana": "ガラス",
+   "written": "ガラス",
+   "zh": "玻璃",
+   "level": null
+  },
+  {
+   "id": "kt-gitaa",
+   "kana": "ギター",
+   "written": "ギター",
+   "zh": "吉他",
+   "level": null
+  },
+  {
+   "id": "kt-gifuto",
+   "kana": "ギフト",
+   "written": "ギフト",
+   "zh": "禮物",
+   "level": null
+  },
+  {
+   "id": "kt-gurasu",
+   "kana": "グラス",
+   "written": "グラス",
+   "zh": "玻璃杯",
+   "level": null
+  },
+  {
+   "id": "kt-guramu",
+   "kana": "グラム",
+   "written": "グラム",
+   "zh": "公克",
+   "level": null
+  },
+  {
+   "id": "kt-geemu",
+   "kana": "ゲーム",
+   "written": "ゲーム",
+   "zh": "遊戲",
+   "level": null
+  },
+  {
+   "id": "kt-gesuto",
+   "kana": "ゲスト",
+   "written": "ゲスト",
+   "zh": "來賓",
+   "level": null
+  },
+  {
+   "id": "kt-gorufu",
+   "kana": "ゴルフ",
+   "written": "ゴルフ",
+   "zh": "高爾夫球",
+   "level": null
+  },
+  {
+   "id": "kt-gooru",
+   "kana": "ゴール",
+   "written": "ゴール",
+   "zh": "終點、球門",
+   "level": null
+  },
+  {
+   "id": "kt-mozaiku",
+   "kana": "モザイク",
+   "written": "モザイク",
+   "zh": "馬賽克",
+   "level": null
+  },
+  {
+   "id": "kt-reezaa",
+   "kana": "レーザー",
+   "written": "レーザー",
+   "zh": "雷射",
+   "level": null
+  },
+  {
+   "id": "kt-rajio",
+   "kana": "ラジオ",
+   "written": "ラジオ",
+   "zh": "收音機",
+   "level": null
+  },
+  {
+   "id": "kt-orenji",
+   "kana": "オレンジ",
+   "written": "オレンジ",
+   "zh": "柳橙",
+   "level": null
+  },
+  {
+   "id": "kt-chiizu",
+   "kana": "チーズ",
+   "written": "チーズ",
+   "zh": "起司",
+   "level": null
+  },
+  {
+   "id": "kt-saizu",
+   "kana": "サイズ",
+   "written": "サイズ",
+   "zh": "尺寸",
+   "level": null
+  },
+  {
+   "id": "kt-kuizu",
+   "kana": "クイズ",
+   "written": "クイズ",
+   "zh": "猜謎、問答",
+   "level": null
+  },
+  {
+   "id": "kt-zero",
+   "kana": "ゼロ",
+   "written": "ゼロ",
+   "zh": "零",
+   "level": null
+  },
+  {
+   "id": "kt-zerii",
+   "kana": "ゼリー",
+   "written": "ゼリー",
+   "zh": "果凍",
+   "level": null
+  },
+  {
+   "id": "kt-zoon",
+   "kana": "ゾーン",
+   "written": "ゾーン",
+   "zh": "區域",
+   "level": null
+  },
+  {
+   "id": "kt-rizooto",
+   "kana": "リゾート",
+   "written": "リゾート",
+   "zh": "度假村",
+   "level": null
+  },
+  {
+   "id": "kt-sarada",
+   "kana": "サラダ",
+   "written": "サラダ",
+   "zh": "沙拉",
+   "level": null
+  },
+  {
+   "id": "kt-dansu",
+   "kana": "ダンス",
+   "written": "ダンス",
+   "zh": "跳舞",
+   "level": null
+  },
+  {
+   "id": "kt-sooda",
+   "kana": "ソーダ",
+   "written": "ソーダ",
+   "zh": "汽水、蘇打",
+   "level": null
+  },
+  {
+   "id": "kt-deeto",
+   "kana": "デート",
+   "written": "デート",
+   "zh": "約會",
+   "level": null
+  },
+  {
+   "id": "kt-desuku",
+   "kana": "デスク",
+   "written": "デスク",
+   "zh": "書桌",
+   "level": null
+  },
+  {
+   "id": "kt-aidea",
+   "kana": "アイデア",
+   "written": "アイデア",
+   "zh": "點子",
+   "level": null
+  },
+  {
+   "id": "kt-doa",
+   "kana": "ドア",
+   "written": "ドア",
+   "zh": "門",
+   "level": null
+  },
+  {
+   "id": "kt-kaado",
+   "kana": "カード",
+   "written": "カード",
+   "zh": "卡片",
+   "level": null
+  },
+  {
+   "id": "kt-dorama",
+   "kana": "ドラマ",
+   "written": "ドラマ",
+   "zh": "電視劇",
+   "level": null
+  },
+  {
+   "id": "kt-basu",
+   "kana": "バス",
+   "written": "バス",
+   "zh": "公車、巴士",
+   "level": null
+  },
+  {
+   "id": "kt-banana",
+   "kana": "バナナ",
+   "written": "バナナ",
+   "zh": "香蕉",
+   "level": null
+  },
+  {
+   "id": "kt-bataa",
+   "kana": "バター",
+   "written": "バター",
+   "zh": "奶油",
+   "level": null
+  },
+  {
+   "id": "kt-terebi",
+   "kana": "テレビ",
+   "written": "テレビ",
+   "zh": "電視",
+   "level": null
+  },
+  {
+   "id": "kt-bitamin",
+   "kana": "ビタミン",
+   "written": "ビタミン",
+   "zh": "維他命",
+   "level": null
+  },
+  {
+   "id": "kt-teeburu",
+   "kana": "テーブル",
+   "written": "テーブル",
+   "zh": "桌子",
+   "level": null
+  },
+  {
+   "id": "kt-buutsu",
+   "kana": "ブーツ",
+   "written": "ブーツ",
+   "zh": "靴子",
+   "level": null
+  },
+  {
+   "id": "kt-burashi",
+   "kana": "ブラシ",
+   "written": "ブラシ",
+   "zh": "刷子",
+   "level": null
+  },
+  {
+   "id": "kt-beddo",
+   "kana": "ベッド",
+   "written": "ベッド",
+   "zh": "床",
+   "level": null
+  },
+  {
+   "id": "kt-beruto",
+   "kana": "ベルト",
+   "written": "ベルト",
+   "zh": "皮帶",
+   "level": null
+  },
+  {
+   "id": "kt-booru",
+   "kana": "ボール",
+   "written": "ボール",
+   "zh": "球",
+   "level": null
+  },
+  {
+   "id": "kt-botan",
+   "kana": "ボタン",
+   "written": "ボタン",
+   "zh": "鈕扣、按鈕",
+   "level": null
+  },
+  {
+   "id": "kt-pan",
+   "kana": "パン",
+   "written": "パン",
+   "zh": "麵包",
+   "level": null
+  },
+  {
+   "id": "kt-pasuta",
+   "kana": "パスタ",
+   "written": "パスタ",
+   "zh": "義大利麵",
+   "level": null
+  },
+  {
+   "id": "kt-suupaa",
+   "kana": "スーパー",
+   "written": "スーパー",
+   "zh": "超級市場",
+   "level": null
+  },
+  {
+   "id": "kt-piano",
+   "kana": "ピアノ",
+   "written": "ピアノ",
+   "zh": "鋼琴",
+   "level": null
+  },
+  {
+   "id": "kt-pinku",
+   "kana": "ピンク",
+   "written": "ピンク",
+   "zh": "粉紅色",
+   "level": null
+  },
+  {
+   "id": "kt-kopii",
+   "kana": "コピー",
+   "written": "コピー",
+   "zh": "影印、複製",
+   "level": null
+  },
+  {
+   "id": "kt-puuru",
+   "kana": "プール",
+   "written": "プール",
+   "zh": "游泳池",
+   "level": null
+  },
+  {
+   "id": "kt-suupu",
+   "kana": "スープ",
+   "written": "スープ",
+   "zh": "湯",
+   "level": null
+  },
+  {
+   "id": "kt-koppu",
+   "kana": "コップ",
+   "written": "コップ",
+   "zh": "杯子",
+   "level": null
+  },
+  {
+   "id": "kt-pen",
+   "kana": "ペン",
+   "written": "ペン",
+   "zh": "筆",
+   "level": null
+  },
+  {
+   "id": "kt-peeji",
+   "kana": "ページ",
+   "written": "ページ",
+   "zh": "頁",
+   "level": null
+  },
+  {
+   "id": "kt-petto",
+   "kana": "ペット",
+   "written": "ペット",
+   "zh": "寵物",
+   "level": null
+  },
+  {
+   "id": "kt-posuto",
+   "kana": "ポスト",
+   "written": "ポスト",
+   "zh": "郵筒、信箱",
+   "level": null
+  },
+  {
+   "id": "kt-supootsu",
+   "kana": "スポーツ",
+   "written": "スポーツ",
+   "zh": "運動",
+   "level": null
+  },
+  {
+   "id": "kt-poketto",
+   "kana": "ポケット",
+   "written": "ポケット",
+   "zh": "口袋",
+   "level": null
+  },
+  {
+   "id": "kt-biiru",
+   "kana": "ビール",
+   "written": "ビール",
+   "zh": "啤酒",
+   "level": null
+  },
+  {
+   "id": "kt-biru",
+   "kana": "ビル",
+   "written": "ビル",
+   "zh": "大樓",
+   "level": null
+  },
+  {
+   "id": "kt-kyanpu",
+   "kana": "キャンプ",
+   "written": "キャンプ",
+   "zh": "露營",
+   "level": null
+  },
+  {
+   "id": "kt-kyabetsu",
+   "kana": "キャベツ",
+   "written": "キャベツ",
+   "zh": "高麗菜、椰菜",
+   "level": null
+  },
+  {
+   "id": "kt-kyarameru",
+   "kana": "キャラメル",
+   "written": "キャラメル",
+   "zh": "牛奶糖、焦糖",
+   "level": null
+  },
+  {
+   "id": "kt-baabekyuu",
+   "kana": "バーベキュー",
+   "written": "バーベキュー",
+   "zh": "烤肉",
+   "level": null
+  },
+  {
+   "id": "kt-resukyuu",
+   "kana": "レスキュー",
+   "written": "レスキュー",
+   "zh": "救援",
+   "level": null
+  },
+  {
+   "id": "kt-shatsu",
+   "kana": "シャツ",
+   "written": "シャツ",
+   "zh": "襯衫",
+   "level": null
+  },
+  {
+   "id": "kt-shawaa",
+   "kana": "シャワー",
+   "written": "シャワー",
+   "zh": "淋浴",
+   "level": null
+  },
+  {
+   "id": "kt-shanpuu",
+   "kana": "シャンプー",
+   "written": "シャンプー",
+   "zh": "洗髮精",
+   "level": null
+  },
+  {
+   "id": "kt-shuuto",
+   "kana": "シュート",
+   "written": "シュート",
+   "zh": "射門、投籃",
+   "level": null
+  },
+  {
+   "id": "kt-rasshu",
+   "kana": "ラッシュ",
+   "written": "ラッシュ",
+   "zh": "尖峰時間",
+   "level": null
+  },
+  {
+   "id": "kt-shoppu",
+   "kana": "ショップ",
+   "written": "ショップ",
+   "zh": "商店",
+   "level": null
+  },
+  {
+   "id": "kt-shoo",
+   "kana": "ショー",
+   "written": "ショー",
+   "zh": "表演",
+   "level": null
+  },
+  {
+   "id": "kt-shokku",
+   "kana": "ショック",
+   "written": "ショック",
+   "zh": "震驚、打擊",
+   "level": null
+  },
+  {
+   "id": "kt-chansu",
+   "kana": "チャンス",
+   "written": "チャンス",
+   "zh": "機會",
+   "level": null
+  },
+  {
+   "id": "kt-channeru",
+   "kana": "チャンネル",
+   "written": "チャンネル",
+   "zh": "頻道",
+   "level": null
+  },
+  {
+   "id": "kt-chaahan",
+   "kana": "チャーハン",
+   "written": "チャーハン",
+   "zh": "炒飯",
+   "level": null
+  },
+  {
+   "id": "kt-chuubu",
+   "kana": "チューブ",
+   "written": "チューブ",
+   "zh": "管子、軟管",
+   "level": null
+  },
+  {
+   "id": "kt-shichuu",
+   "kana": "シチュー",
+   "written": "シチュー",
+   "zh": "燉菜",
+   "level": null
+  },
+  {
+   "id": "kt-chuurippu",
+   "kana": "チューリップ",
+   "written": "チューリップ",
+   "zh": "鬱金香",
+   "level": null
+  },
+  {
+   "id": "kt-chokoreeto",
+   "kana": "チョコレート",
+   "written": "チョコレート",
+   "zh": "巧克力",
+   "level": null
+  },
+  {
+   "id": "kt-chooku",
+   "kana": "チョーク",
+   "written": "チョーク",
+   "zh": "粉筆",
+   "level": null
+  },
+  {
+   "id": "kt-konyakku",
+   "kana": "コニャック",
+   "written": "コニャック",
+   "zh": "干邑白蘭地",
+   "level": null
+  },
+  {
+   "id": "kt-raniinya",
+   "kana": "ラニーニャ",
+   "written": "ラニーニャ",
+   "zh": "反聖嬰現象",
+   "level": null
+  },
+  {
+   "id": "kt-nyuusu",
+   "kana": "ニュース",
+   "written": "ニュース",
+   "zh": "新聞",
+   "level": null
+  },
+  {
+   "id": "kt-menyuu",
+   "kana": "メニュー",
+   "written": "メニュー",
+   "zh": "菜單",
+   "level": null
+  },
+  {
+   "id": "kt-nyokki",
+   "kana": "ニョッキ",
+   "written": "ニョッキ",
+   "zh": "義式麵疙瘩",
+   "level": null
+  },
+  {
+   "id": "kt-hyuuzu",
+   "kana": "ヒューズ",
+   "written": "ヒューズ",
+   "zh": "保險絲",
+   "level": null
+  },
+  {
+   "id": "kt-hyuuman",
+   "kana": "ヒューマン",
+   "written": "ヒューマン",
+   "zh": "人類的",
+   "level": null
+  },
+  {
+   "id": "kt-myanmaa",
+   "kana": "ミャンマー",
+   "written": "ミャンマー",
+   "zh": "緬甸",
+   "level": null
+  },
+  {
+   "id": "kt-myuujikku",
+   "kana": "ミュージック",
+   "written": "ミュージック",
+   "zh": "音樂",
+   "level": null
+  },
+  {
+   "id": "kt-myuujikaru",
+   "kana": "ミュージカル",
+   "written": "ミュージカル",
+   "zh": "音樂劇",
+   "level": null
+  },
+  {
+   "id": "kt-ryama",
+   "kana": "リャマ",
+   "written": "リャマ",
+   "zh": "大羊駝",
+   "level": null
+  },
+  {
+   "id": "kt-ryukku",
+   "kana": "リュック",
+   "written": "リュック",
+   "zh": "背包",
+   "level": null
+  },
+  {
+   "id": "kt-matoryooshika",
+   "kana": "マトリョーシカ",
+   "written": "マトリョーシカ",
+   "zh": "俄羅斯娃娃",
+   "level": null
+  },
+  {
+   "id": "kt-gyagu",
+   "kana": "ギャグ",
+   "written": "ギャグ",
+   "zh": "笑料、搞笑",
+   "level": null
+  },
+  {
+   "id": "kt-gyappu",
+   "kana": "ギャップ",
+   "written": "ギャップ",
+   "zh": "差距、落差",
+   "level": null
+  },
+  {
+   "id": "kt-regyuraa",
+   "kana": "レギュラー",
+   "written": "レギュラー",
+   "zh": "正規、固定班底",
+   "level": null
+  },
+  {
+   "id": "kt-gyooza",
+   "kana": "ギョーザ",
+   "written": "ギョーザ",
+   "zh": "餃子",
+   "level": null
+  },
+  {
+   "id": "kt-jamu",
+   "kana": "ジャム",
+   "written": "ジャム",
+   "zh": "果醬",
+   "level": null
+  },
+  {
+   "id": "kt-jaketto",
+   "kana": "ジャケット",
+   "written": "ジャケット",
+   "zh": "夾克、外套",
+   "level": null
+  },
+  {
+   "id": "kt-pajama",
+   "kana": "パジャマ",
+   "written": "パジャマ",
+   "zh": "睡衣",
+   "level": null
+  },
+  {
+   "id": "kt-juusu",
+   "kana": "ジュース",
+   "written": "ジュース",
+   "zh": "果汁",
+   "level": null
+  },
+  {
+   "id": "kt-kajuaru",
+   "kana": "カジュアル",
+   "written": "カジュアル",
+   "zh": "休閒的",
+   "level": null
+  },
+  {
+   "id": "kt-jogingu",
+   "kana": "ジョギング",
+   "written": "ジョギング",
+   "zh": "慢跑",
+   "level": null
+  },
+  {
+   "id": "kt-jooku",
+   "kana": "ジョーク",
+   "written": "ジョーク",
+   "zh": "笑話",
+   "level": null
+  },
+  {
+   "id": "kt-debyuu",
+   "kana": "デビュー",
+   "written": "デビュー",
+   "zh": "出道",
+   "level": null
+  },
+  {
+   "id": "kt-intabyuu",
+   "kana": "インタビュー",
+   "written": "インタビュー",
+   "zh": "採訪",
+   "level": null
+  },
+  {
+   "id": "kt-pyuuma",
+   "kana": "ピューマ",
+   "written": "ピューマ",
+   "zh": "美洲獅",
+   "level": null
+  },
+  {
+   "id": "kt-konpyuutaa",
+   "kana": "コンピューター",
+   "written": "コンピューター",
+   "zh": "電腦",
+   "level": null
   }
  ]
 }

@@ -1,7 +1,7 @@
 import { createEmptyCard, fsrs, generatorParameters, Rating, type Card, type Grade } from 'ts-fsrs'
 
 export type Skill = 'read' | 'listen' | 'write'
-export type Mode = 'flash' | 'choice' | 'type' | 'listen' | 'word' | 'write'
+export type Mode = 'flash' | 'choice' | 'type' | 'listen' | 'word' | 'write' | 'match' | 'fast' | 'fall'
 export interface Progress {
   /** 例如 ka:read。以後的詞彙、漢字也用同樣的格式。 */
   id: string; item: string; skill: Skill
@@ -21,7 +21,7 @@ const DAY = 86400000
 export const dayOf = (t: number) => { const d = new Date(t - 4 * 3600000); return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY) }
 export const isDue = (p: Progress, now: number) => dayOf(p.due) <= dayOf(now)
 
-const DEFAULT_RT: Record<Mode, number> = { flash: 2500, choice: 2800, type: 4000, listen: 3500, word: 4000, write: 9000 }
+const DEFAULT_RT: Record<Mode, number> = { flash: 2500, choice: 2800, type: 4000, listen: 3500, word: 4000, write: 9000, match: 6000, fast: 2200, fall: 3000 }
 /** 你自己平常的速度：同一種題最近 30 次答對的中位數。次數太少時用預設值。 */
 export function usualTime(logs: Log[], mode: Mode): number {
   const t = logs.filter((l) => l.mode === mode && l.ok).slice(-30).map((l) => l.rt).sort((a, b) => a - b)
@@ -37,6 +37,8 @@ export function grade(ok: boolean, rt: number, usual: number, isNew: boolean): G
 }
 
 export function schedule(prev: Progress | undefined, item: string, skill: Skill, rating: Grade, now: number): Progress {
+  // 手機時間調錯過的話，上次練習可能在「未來」：當成剛剛練過，不能出錯
+  if (prev) now = Math.max(now, prev.last)
   const base: Card = prev
     ? {
       ...createEmptyCard(new Date(prev.created)), due: new Date(prev.due), stability: prev.stability, difficulty: prev.difficulty,

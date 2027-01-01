@@ -10,10 +10,11 @@ kata = lambda t: ''.join(chr(ord(c) + 96) if 'ぁ' <= c <= 'ん' else c for c in
 SAME = {'を': 'オ', 'ぢ': 'ジ', 'づ': 'ズ'}
 # 單個假名寫成片假名，避免「は」被念成 wa、「へ」被念成 e
 single = lambda k: k.get('written') or (k['kana'] if k['lesson'] <= 3 else SAME.get(k['kana'], kata(k['kana'])))
-jobs = [(f"k-{k['id']}", single(k), '-12%') for k in K] + [(f"k-{k['id']}-x", k['pair']['written'], '-12%') for k in K if 'pair' in k]
+# 片假名和平假名同音，共用音檔；只有片假名的成對詞要自己的
+jobs = [(f"k-{k['id']}", single(k), '-12%') for k in K if k['script'] == 'hiragana' or 'pair' in k] + [(f"k-{k['id']}-x", k['pair']['written'], '-12%') for k in K if 'pair' in k]
 jobs += [(f"w-{w['id']}", w['written'], '-10%') for w in load('words.json')['words']]
 # 漢字有別的讀法，或直接念會含糊的，換一種寫法再生成
-FIX = {'w-au': '会う。', 'k-i': 'イ。'}
+FIX = {'w-au': '会う。', 'k-i': 'イ。', 'k-kt-l-ekoo': 'エコーー'}
 for w in 'uchi watashi myou myouji kyou byakuya ryuu nihon jouzu heta tsuno hanaji soto shita toshi guai ie kuchi tsuki oto sakana nuno ha hi fune hone machi mise michi kumo sora kuruma karada ude koori kyaku sanmyaku kawa'.split():
     FIX['w-' + w] = next(x['kana'] for x in load('words.json')['words'] if x['id'] == w)
 def go(j):

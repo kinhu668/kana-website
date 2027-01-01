@@ -1,12 +1,14 @@
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import { existsSync } from 'node:fs'
-import { evolutionOf, gives, glyphs, KANA, kanaById, LESSONS, WORDS, wordsFor, wordsUsing, type Kana } from '../src/lib/content'
+import { audioOf, evolutionOf, gives, glyphs, KANA, kanaByChar, kanaById, LESSONS, partner, WORDS, wordsFor, wordsLater, wordsUsing, type Kana } from '../src/lib/content'
 import { buildDrill, groups } from '../src/lib/drill'
+import { dealMatch, drawer, fallSeconds, gameOfDay, matchable, playable, spawnSeconds } from '../src/lib/games'
+import { score } from '../src/lib/score'
 import { isCorrect, romaji } from '../src/lib/romaji'
 import { buildSession, DEFAULTS, minutes, options, planToday, quickTest, requeue, REVIEW_CAP, skipTest, type Step } from '../src/lib/session'
 import { dayOf, grade, isDue, level, schedule, usualTime, type Log, type Progress, type Skill } from '../src/lib/srs'
-import { fromFile, indexedDb, merge, Store, toFile } from '../src/lib/store'
+import { cleanMeta, fromFile, indexedDb, merge, Store, toFile } from '../src/lib/store'
 
 const NOW = new Date(2027, 0, 10, 20).getTime(), DAY = 86400000
 const rng = () => 0.42
@@ -69,7 +71,7 @@ describe('今日任務', () => {
   it('整次練習：先複習，再新字，最後測驗；新字一定先介紹才考', () => {
     const cards = learn(['a', 'i', 'u', 'e', 'o'], NOW - 5 * DAY), plan = planToday(cards, DEFAULTS, NOW)
     const steps = buildSession(plan, cards, [], DEFAULTS, rng)
-    const phase = (s: Step) => (s.type === 'intro' ? 1 : { review: 0, write: 0.5, new: 1, quiz: 2, drill: 9, skip: 9 }[s.phase])
+    const phase = (s: Step) => (s.type === 'intro' ? 1 : { review: 0, write: 0.5, new: 1, quiz: 2, drill: 9, skip: 9, game: 3 }[s.phase])
     expect(steps.map(phase)).toEqual([...steps.map(phase)].sort())
     const known = new Set(['a', 'i', 'u', 'e', 'o'])
     for (const s of steps) {
@@ -118,10 +120,11 @@ describe('進度保存', () => {
 describe('內容資料', () => {
   const alone = new Set(['びゅ', 'ひゅ', 'ぴゅ', 'を', 'びゃ', 'おばあさん'])
   it.each(KANA)('$kana 資料齊全', (k) => {
-    if (k.kana !== 'ぢ' && k.kana !== 'づ') expect(romaji(k.kana)).toBe(k.romaji)
+    if (!'ぢづヂヅ'.includes(k.kana)) expect(romaji(k.kana)).toBe(k.romaji)
     expect(isCorrect(k.kana, k.romaji)).toBe(true)
-    expect(existsSync(`public/audio/k-${k.id}.mp3`)).toBe(true)
-    if (k.kind === 'seion') {
+    expect(existsSync(`public/audio/${audioOf(k)}.mp3`)).toBe(true)
+    if (k.kind === 'seion' && k.kana === 'ン') expect([k.origin, k.originNote?.includes('不同說法')]).toEqual([undefined, true])
+    else if (k.kind === 'seion') {
       expect(evolutionOf(k.kana)?.kanji).toBe(k.origin)
       expect(evolutionOf(k.kana)?.sources.length).toBeGreaterThan(0)
       evolutionOf(k.kana)?.references?.items.forEach((r) => expect(existsSync(`public/${r.src}`)).toBe(true))
@@ -129,8 +132,8 @@ describe('內容資料', () => {
     if (k.base) expect(kanaById.get(k.base)!.lesson).toBeLessThan(k.lesson)
     if (k.pair) { expect(romaji(k.pair.kana)).toBe(k.pair.romaji); expect(existsSync(`public/audio/k-${k.id}-x.mp3`)).toBe(true) }
     if (!k.pair && k.kind !== 'yoon') expect(glyphs[k.kana].length).toBeGreaterThan(0)
-    const w = wordsFor(k)
-    expect(w.length).toBeGreaterThanOrEqual(k.kana === 'みゅ' ? 0 : alone.has(k.kana) ? 1 : 2)
+    const w = k.script === 'katakana' && !wordsFor(k).length ? wordsLater(k) : wordsFor(k)
+    expect(w.length).toBeGreaterThanOrEqual(k.script === 'katakana' ? (k.usage ? 0 : 1) : k.kana === 'みゅ' ? 0 : alone.has(k.kana) ? 1 : 2)
   })
   it('例詞都有音檔，也都學得到', () => {
     WORDS.forEach((w) => expect(existsSync(`public/audio/w-${w.id}.mp3`), w.id).toBe(true))
@@ -142,20 +145,28 @@ describe('內容資料', () => {
     for (const x of ['sensei', 'tooi', 'kyou', 'okaasan', 'yakyuu', 'hikouki']) expect(ids).not.toContain(x)
     for (const x of ['kippu', 'chotto', 'shashin', 'kiku', 'au', 'tsukue', 'shiroi']) expect(ids).toContain(x)
   })
-  it('全部平假名：46 清音、25 濁音半濁音、33 拗音', () => expect(['seion', 'dakuon', 'handakuon', 'yoon'].map((t) => KANA.filter((k) => k.kind === t).length)).toEqual([46, 20, 5, 33]))
+  it.each(['hiragana', 'katakana'])('%s：46 清音、25 濁音半濁音、33 拗音', (x) => expect(['seion', 'dakuon', 'handakuon', 'yoon'].map((t) => KANA.filter((k) => k.script === x && k.kind === t).length)).toEqual([46, 20, 5, 33]))
+  it('先學完平假名才學片假名', () => expect(KANA.findIndex((k) => k.script === 'katakana')).toBe(KANA.filter((k) => k.script === 'hiragana').length))
+  it('片假名和平假名一一對應，讀音相同', () => KANA.filter((k) => !k.pair).forEach((k) => { const p = partner(k)!; expect([p.romaji, partner(p)], k.kana).toEqual([k.romaji, k]) }))
+  it('片假名的詞要學過 ー 和 ッ 才出現', () => {
+    const ids = wordsUsing(new Set(KANA.filter((k) => !k.pair).map(gives))).map((w) => w.kana)
+    for (const x of ['コーヒー', 'チケット']) expect(ids).not.toContain(x)
+    for (const x of ['カメラ', 'ホテル']) expect(ids).toContain(x)
+  })
+  it('易混字裡提到的字都存在', () => KANA.filter((k) => k.script === 'katakana').forEach((k) => k.similar.forEach((s) => expect(kanaByChar.has(s.kana), k.kana + s.kana).toBe(true))))
 })
 
 describe('新的讀音寫法', () => {
-  it.each([['きゃ', 'kya'], ['しゃ', 'sya'], ['じょ', 'zyo'], ['ちゅ', 'tyu'], ['きって', 'kitte'], ['ざっし', 'zassi'], ['ざっし', 'zasshi'], ['まっちゃ', 'matcha'], ['まっちゃ', 'maccha'], ['を', 'o'], ['を', 'wo'], ['ぢ', 'ji'], ['ぢ', 'di'], ['づ', 'zu'], ['づ', 'du'], ['ほんや', "hon'ya"], ['おばあさん', 'obaasan']])('%s 接受 %s', (k, v) => expect(isCorrect(k, v)).toBe(true))
-  it.each([['きって', 'kite'], ['おばあさん', 'obasan'], ['きゃ', 'kiya'], ['が', 'ka'], ['ぱ', 'ba']])('%s 不接受 %s', (k, v) => expect(isCorrect(k, v)).toBe(false))
+  it.each([['きゃ', 'kya'], ['しゃ', 'sya'], ['じょ', 'zyo'], ['ちゅ', 'tyu'], ['きって', 'kitte'], ['ざっし', 'zassi'], ['ざっし', 'zasshi'], ['まっちゃ', 'matcha'], ['まっちゃ', 'maccha'], ['を', 'o'], ['を', 'wo'], ['ぢ', 'ji'], ['ぢ', 'di'], ['づ', 'zu'], ['づ', 'du'], ['ほんや', "hon'ya"], ['おばあさん', 'obaasan'], ['シャツ', 'syatu'], ['コーヒー', 'koohii'], ['コーヒー', 'ko-hi-'], ['コーヒー', 'kōhī'], ['マッチ', 'matchi'], ['チョコレート', 'chokoreeto'], ['ヲ', 'o']])('%s 接受 %s', (k, v) => expect(isCorrect(k, v)).toBe(true))
+  it.each([['きって', 'kite'], ['おばあさん', 'obasan'], ['きゃ', 'kiya'], ['が', 'ka'], ['ぱ', 'ba'], ['ビール', 'biru'], ['ビル', 'biiru'], ['シ', 'tsu'], ['カット', 'kaato']])('%s 不接受 %s', (k, v) => expect(isCorrect(k, v)).toBe(false))
 })
 
 describe('出題', () => {
-  const everyone = new Set(KANA.map((k) => k.id)), snd = (k: Kana) => (k.kana === 'を' ? 'o' : k.romaji)
+  const everyone = new Set(KANA.map((k) => k.id)), snd = (k: Kana) => ('をヲ'.includes(k.kana) ? 'o' : k.romaji)
   it('選項裡沒有兩個讀音一樣的，也都是同一類', () => {
     for (let n = 0; n < 5; n++) for (const k of KANA) {
       const o = options(k, everyone, [])
-      expect(o).toContain(k); expect(o).toHaveLength(k.pair ? 2 : 4); expect(new Set(o.map(snd)).size).toBe(o.length)
+      expect(o).toContain(k); expect(o).toHaveLength(k.pair ? 2 : 4); expect(new Set(o.map(snd)).size).toBe(o.length); expect(o.every((x) => x.script === k.script)).toBe(true)
       if (k.kind === 'yoon') expect(o.every((x) => x.kind === 'yoon')).toBe(true)
     }
   })
@@ -196,15 +207,66 @@ describe('出題', () => {
 })
 
 describe('三個月的負擔', () => {
-  it('每天五個新字、答對九成：學得完，而且每天時間合理', () => {
+  it('每天五個新字、答對九成，平假名和片假名都學完：學得完，而且每天時間合理', () => {
     let seed = 7; const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647)
     const cards = new Map<string, Progress>(), mins: number[] = []; let done = 0
     const go = (id: string, s: Skill, t: number) => { const ok = rand() < 0.9; const p = schedule(cards.get(`${id}:${s}`), id, s, ok ? 3 : 1, t); cards.set(p.id, p) }
-    for (let d = 0; d < 90; d++) {
+    for (let d = 0; d < 110; d++) {
       const t = NOW + d * DAY, p = planToday(cards, DEFAULTS, t); mins.push(minutes(p))
       p.reviews.forEach((r) => go(r.item, r.skill, t)); p.writes.forEach((k) => go(k.id, 'write', t)); p.fresh.forEach((k) => { go(k.id, 'read', t); go(k.id, 'listen', t) })
       if (!done && KANA.every((k) => cards.has(`${k.id}:read`))) done = d + 1
     }
     expect(done).toBeGreaterThan(0); expect(Math.max(...mins)).toBeLessThanOrEqual(12)
+  })
+})
+
+it('手機時間倒退也不會出錯', () => {
+  const p = schedule(undefined, 'a', 'read', 3, NOW + 15 * DAY)
+  for (const r of [1, 3] as const) { const q = schedule(p, 'a', 'read', r, NOW); expect(q.last).toBe(NOW + 15 * DAY); expect(q.due).toBeGreaterThan(q.last) }
+})
+describe('小遊戲', () => {
+  const some = (ids: string[]) => learn(ids, NOW), hira = KANA.filter((k) => k.script === 'hiragana' && !k.pair).map((k) => k.id), both = [...hira, ...hira.map((i) => `kt-${i}`)]
+  it('只抽學過的字，不抽成對的長詞', () => {
+    const c = some(['a', 'i', 'u', 'e', 'q-kitte']), d = drawer(playable(c), c, [])
+    for (let i = 0; i < 60; i++) expect(['a', 'i', 'u', 'e']).toContain(d.draw().id)
+  })
+  it('不會馬上重複；字很少也不會卡住', () => {
+    const c = some(both), d = drawer(playable(c), c, []); let last = ''
+    for (let i = 0; i < 300; i++) { const k = d.draw().id; expect(k).not.toBe(last); last = k }
+    const one = some(['a']); expect(drawer(playable(one), one, []).draw().id).toBe('a')
+  })
+  it('較弱、常錯的字抽到更多', () => {
+    const c = some(hira.slice(0, 20)); c.forEach((p) => { p.stability = p.item === 'a' ? 1 : 40 })
+    const d = drawer(playable(c), c, Array.from({ length: 3 }, () => log({ item: 'a', ok: false }))); let n = 0
+    for (let i = 0; i < 600; i++) if (d.draw().id === 'a') n++
+    expect(n).toBeGreaterThan(70) // 平均分是 30
+  })
+  it('翻牌：六對，兩張一組，不會有兩對互相配得起來', () => {
+    for (const kind of ['kana', 'origin'] as const) for (let n = 0; n < 40; n++) {
+      const cs = dealMatch(kind, some(both), [])
+      expect(cs).toHaveLength(12); expect(new Set(cs.map((c) => c.text)).size).toBe(12); expect(new Set(cs.map((c) => c.kana.id)).size).toBe(6); expect(new Set(cs.map((c) => snd(c.kana))).size).toBe(6)
+    }
+    expect(matchable('kana', some(hira))).toEqual([])
+    expect(dealMatch('origin', some(['a', 'i', 'u', 'e']), [])).toHaveLength(8)
+  })
+  const snd = (k: Kana) => ('をヲ'.includes(k.kana) ? 'o' : k.romaji)
+  it('今日任務最後是小遊戲；學不到四個字就沒有', () => {
+    const s = (c: Map<string, Progress>, n: number) => buildSession({ reviews: [], later: 0, fresh: KANA.slice(0, n), writes: [] }, c, [], DEFAULTS).at(-1)?.type
+    expect(s(new Map(), 5)).toBe('game'); expect(s(new Map(), 3)).not.toBe('game')
+    expect(new Set([0, 1, 2].map((d) => gameOfDay(NOW + d * DAY))).size).toBe(3)
+  })
+  it('越玩越快，但有底線', () => { expect(fallSeconds(0)).toBe(8); expect(fallSeconds(500)).toBe(3.2); expect(spawnSeconds(500)).toBe(1.7) })
+  it('計分：到期的字會重新安排；沒到期答對只留紀錄，答錯才提前；同一局只算第一次', () => {
+    const st = new Store(null); some(['a', 'i']).forEach((p) => st.cards.set(p.id, p))
+    const due = (i: string) => st.cards.get(`${i}:read`)!.due, go = (item: string, ok: boolean, t: number, seen = new Set<string>()) => score(st, seen, { item, skill: 'read', mode: 'fast', ok, rt: 1500 }, t)
+    const a = due('a'); go('a', true, NOW + 1000); expect(due('a')).toBe(a)
+    const later = a + DAY; go('a', true, later); expect(due('a')).toBeGreaterThan(later)
+    const seen = new Set<string>(), t = NOW + 2000; go('i', false, t, seen); const i = due('i'); expect(st.cards.get('i:read')!.last).toBe(t); go('i', false, t + 1000, seen); expect(due('i')).toBe(i)
+    expect(st.logs).toHaveLength(4)
+  })
+  it('個人最佳：舊備份沒有也能讀；合併時留較好的', () => {
+    expect(cleanMeta({}).best).toEqual({ fast: 0, fall: 0, match: 0 })
+    const m = (best: object) => ({ cards: [], logs: [], meta: { best } as any })
+    expect(merge(m({ fast: 20, fall: 9, match: 12 }), m({ fast: 15, fall: 30, match: 0 })).meta.best).toEqual({ fast: 20, fall: 30, match: 12 })
   })
 })

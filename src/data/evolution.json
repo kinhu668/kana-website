@@ -7542,11 +7542,448 @@
   }
  },
  {
+  "id": "a-kata",
+  "kana": "ア",
+  "kanji": "阿",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%82-420491"
+   }
+  ],
+  "summary": "「ア」取自「阿」左邊的「阝」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「阿」",
+    "text": "一共八筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下左邊的「阝」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ア」",
+    "text": "「阝」拉開，變成一個折加一撇。"
+   }
+  ],
+  "kanjiWidth": 6.2,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "hook"
+     },
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "i-kata",
+  "kana": "イ",
+  "kanji": "伊",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%84-429839"
+   }
+  ],
+  "summary": "「イ」取自「伊」左邊的「亻」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「伊」",
+    "text": "一共六筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下左邊的「亻」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「イ」",
+    "text": "「亻」放大，就是「イ」。"
+   }
+  ],
+  "kanjiWidth": 6.6,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "u-kata",
+  "kana": "ウ",
+  "kanji": "宇",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%86-438129"
+   }
+  ],
+  "summary": "「ウ」取自「宇」上面的「宀」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「宇」",
+    "text": "一共六筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下上面的「宀」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ウ」",
+    "text": "右邊的鉤拉長，往左下撇。"
+   }
+  ],
+  "kanjiWidth": 7,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "e-kata",
+  "kana": "エ",
+  "kanji": "江",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%88-442787"
+   }
+  ],
+  "summary": "「エ」取自「江」右邊的「工」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「江」",
+    "text": "一共六筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下右邊的「工」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「エ」",
+    "text": "「工」放大，就是「エ」。"
+   }
+  ],
+  "kanjiWidth": 7,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 4,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 5,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "o-kata",
+  "kana": "オ",
+  "kanji": "於",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%8A-448339"
+   }
+  ],
+  "summary": "「オ」取自「於」左邊的「方」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「於」",
+    "text": "一共八筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下左邊的「方」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「オ」",
+    "text": "「方」變成一橫、一豎鉤、一撇。"
+   }
+  ],
+  "kanjiWidth": 6.2,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     },
+     {
+      "stroke": 2,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
   "id": "ka-kata",
   "kana": "カ",
   "kanji": "加",
   "script": "katakana",
-  "summary": "「カ」取自「加」的左半邊「力」。",
   "disputed": false,
   "sources": [
    {
@@ -7554,16 +7991,17 @@
     "url": "https://kotobank.jp/word/%E3%81%8B-456254"
    }
   ],
+  "summary": "「カ」取自「加」左邊的「力」。",
   "stages": [
    {
     "label": "漢字",
     "title": "漢字「加」",
-    "text": "左邊是「力」，右邊是「口」，一共五筆。"
+    "text": "一共五筆。"
    },
    {
     "label": "取一部分",
-    "title": "只留下「力」",
-    "text": "右邊的「口」淡出，紅色的「力」就是被取用的部分。"
+    "title": "只留下左邊的「力」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
    },
    {
     "label": "假名",
@@ -7575,7 +8013,7 @@
   "kanaWidth": 9,
   "tracks": [
    {
-    "label": "力 第一筆",
+    "label": "第一筆",
     "from": [
      {
       "stroke": 0,
@@ -7588,7 +8026,7 @@
     }
    },
    {
-    "label": "力 第二筆",
+    "label": "第二筆",
     "from": [
      {
       "stroke": 1,
@@ -7612,6 +8050,3353 @@
    },
    {
     "stroke": 4,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ki-kata",
+  "kana": "キ",
+  "kanji": "幾",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%8D-471819"
+   }
+  ],
+  "summary": "「キ」取自「幾」寫快以後的上半部。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「幾」",
+    "text": "一共十二筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下寫快以後的上半部",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「キ」",
+    "text": "剩兩橫一斜，比平假名「き」少了底下的彎。"
+   }
+  ],
+  "kanjiWidth": 4.9,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     },
+     {
+      "stroke": 1,
+      "brush": "stop"
+     },
+     {
+      "stroke": 2,
+      "brush": "dot"
+     },
+     {
+      "stroke": 3,
+      "brush": "stop"
+     },
+     {
+      "stroke": 4,
+      "brush": "stop"
+     },
+     {
+      "stroke": 5,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 6,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 9,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 7,
+    "brush": "stop"
+   },
+   {
+    "stroke": 8,
+    "brush": "stop"
+   },
+   {
+    "stroke": 10,
+    "brush": "stop"
+   },
+   {
+    "stroke": 11,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ku-kata",
+  "kana": "ク",
+  "kanji": "久",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%8F-482023"
+   }
+  ],
+  "summary": "「ク」取自「久」前兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「久」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ク」",
+    "text": "去掉最後的捺，就是「ク」。"
+   }
+  ],
+  "kanjiWidth": 8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ke-kata",
+  "kana": "ケ",
+  "kanji": "介",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%91-487968"
+   }
+  ],
+  "summary": "「ケ」取自「介」前三筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「介」",
+    "text": "一共四筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前三筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ケ」",
+    "text": "右邊的捺變成一橫，下面留一撇。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 3,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ko-kata",
+  "kana": "コ",
+  "kanji": "己",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%93-493368"
+   }
+  ],
+  "summary": "「コ」取自「己」前兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「己」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「コ」",
+    "text": "只留上半，就是「コ」。"
+   }
+  ],
+  "kanjiWidth": 7.6,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "sa-kata",
+  "kana": "サ",
+  "kanji": "散",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%95-506834"
+   }
+  ],
+  "summary": "「サ」取自「散」左上角的三筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「散」",
+    "text": "一共十二筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下左上角的三筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「サ」",
+    "text": "三筆放大，就是「サ」。"
+   }
+  ],
+  "kanjiWidth": 5.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   },
+   {
+    "stroke": 8,
+    "brush": "stop"
+   },
+   {
+    "stroke": 9,
+    "brush": "stop"
+   },
+   {
+    "stroke": 10,
+    "brush": "stop"
+   },
+   {
+    "stroke": 11,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "shi-kata",
+  "kana": "シ",
+  "kanji": "之",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%97-515145"
+   }
+  ],
+  "summary": "「シ」由整個「之」字變來。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「之」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "整個字",
+    "title": "每一筆都留下",
+    "text": "這個字筆畫少，整個都用上了。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「シ」",
+    "text": "寫快以後前兩筆縮成點，最後一筆往上挑。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "dot"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "dot"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "hook"
+    }
+   }
+  ],
+  "fade": []
+ },
+ {
+  "id": "su-kata",
+  "kana": "ス",
+  "kanji": "須",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%99-539377"
+   }
+  ],
+  "summary": "「ス」取自「須」寫快以後右下角的三筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「須」",
+    "text": "一共十二筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下寫快以後右下角的三筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ス」",
+    "text": "橫和撇連成一筆，再加一捺。"
+   }
+  ],
+  "kanjiWidth": 5.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 9,
+      "brush": "stop"
+     },
+     {
+      "stroke": 10,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 11,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   },
+   {
+    "stroke": 8,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "se-kata",
+  "kana": "セ",
+  "kanji": "世",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%9B-544340"
+   }
+  ],
+  "summary": "「セ」取自「世」寫快以後的橫和左邊的豎折。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「世」",
+    "text": "一共五筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下寫快以後的橫和左邊的豎折",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「セ」",
+    "text": "中間的筆畫省掉，只剩兩筆。"
+   }
+  ],
+  "kanjiWidth": 7.2,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 4,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "so-kata",
+  "kana": "ソ",
+  "kanji": "曽",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%9D-551569"
+   }
+  ],
+  "summary": "「ソ」取自「曽」頭上的兩點。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「曽」",
+    "text": "一共十一筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下頭上的兩點",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ソ」",
+    "text": "兩點放大，右邊那點拉長。"
+   }
+  ],
+  "kanjiWidth": 5.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "dot"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   },
+   {
+    "stroke": 8,
+    "brush": "stop"
+   },
+   {
+    "stroke": 9,
+    "brush": "stop"
+   },
+   {
+    "stroke": 10,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ta-kata",
+  "kana": "タ",
+  "kanji": "多",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%9F-556028"
+   }
+  ],
+  "summary": "「タ」取自「多」上面的「夕」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「多」",
+    "text": "一共六筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下上面的「夕」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「タ」",
+    "text": "半個「多」，就是「タ」。"
+   }
+  ],
+  "kanjiWidth": 7,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "dot"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "chi-kata",
+  "kana": "チ",
+  "kanji": "千",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%A1-564849"
+   }
+  ],
+  "summary": "「チ」由整個「千」字變來。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「千」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "整個字",
+    "title": "每一筆都留下",
+    "text": "這個字筆畫少，整個都用上了。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「チ」",
+    "text": "豎往左彎，其他不變。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": []
+ },
+ {
+  "id": "tsu-kata",
+  "kana": "ツ",
+  "kanji": "川",
+  "script": "katakana",
+  "disputed": true,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%A4-570135"
+   }
+  ],
+  "summary": "「ツ」的字源有不同說法：「川」或「州」。這裡用「川」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「川」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "整個字",
+    "title": "每一筆都留下",
+    "text": "這個字筆畫少，整個都用上了。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ツ」",
+    "text": "前兩筆縮成點，最後一筆往左下撇。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "dot"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "dot"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": []
+ },
+ {
+  "id": "te-kata",
+  "kana": "テ",
+  "kanji": "天",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%A6-573101"
+   }
+  ],
+  "summary": "「テ」取自「天」前三筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「天」",
+    "text": "一共四筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前三筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「テ」",
+    "text": "去掉右邊的捺，撇改從第二橫下面開始。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 3,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "to-kata",
+  "kana": "ト",
+  "kanji": "止",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%A8-579147"
+   }
+  ],
+  "summary": "「ト」取自「止」前兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「止」",
+    "text": "一共四筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ト」",
+    "text": "一豎留著，小橫往下斜。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "dot"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "na-kata",
+  "kana": "ナ",
+  "kanji": "奈",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%AA-586863"
+   }
+  ],
+  "summary": "「ナ」取自「奈」前兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「奈」",
+    "text": "一共八筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ナ」",
+    "text": "一橫一撇，就是「ナ」。"
+   }
+  ],
+  "kanjiWidth": 6.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ni-kata",
+  "kana": "ニ",
+  "kanji": "二",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%AB-590835"
+   }
+  ],
+  "summary": "「ニ」由整個「二」字變來。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「二」",
+    "text": "一共二筆。"
+   },
+   {
+    "label": "整個字",
+    "title": "每一筆都留下",
+    "text": "這個字筆畫少，整個都用上了。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ニ」",
+    "text": "和漢字「二」幾乎一樣。"
+   }
+  ],
+  "kanjiWidth": 8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": []
+ },
+ {
+  "id": "nu-kata",
+  "kana": "ヌ",
+  "kanji": "奴",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%AC-593884"
+   }
+  ],
+  "summary": "「ヌ」取自「奴」右邊的「又」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「奴」",
+    "text": "一共五筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下右邊的「又」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ヌ」",
+    "text": "「又」的捺縮短成一點。"
+   }
+  ],
+  "kanjiWidth": 7,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 4,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "dot"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ne-kata",
+  "kana": "ネ",
+  "kanji": "祢",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%AD-594445"
+   }
+  ],
+  "summary": "「ネ」取自「祢」左邊的「礻」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「祢」",
+    "text": "一共九筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下左邊的「礻」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ネ」",
+    "text": "「礻」放大，就是「ネ」。"
+   }
+  ],
+  "kanjiWidth": 6.2,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "dot"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第四筆",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 3,
+     "brush": "dot"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   },
+   {
+    "stroke": 8,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "no-kata",
+  "kana": "ノ",
+  "kanji": "乃",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%AE-596099"
+   }
+  ],
+  "summary": "「ノ」取自「乃」第一筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「乃」",
+    "text": "一共二筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下第一筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ノ」",
+    "text": "只剩一撇。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 1,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ha-kata",
+  "kana": "ハ",
+  "kanji": "八",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%AF-597777"
+   }
+  ],
+  "summary": "「ハ」由整個「八」字變來。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「八」",
+    "text": "一共二筆。"
+   },
+   {
+    "label": "整個字",
+    "title": "每一筆都留下",
+    "text": "這個字筆畫少，整個都用上了。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ハ」",
+    "text": "和漢字「八」幾乎一樣。"
+   }
+  ],
+  "kanjiWidth": 8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": []
+ },
+ {
+  "id": "hi-kata",
+  "kana": "ヒ",
+  "kanji": "比",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%B2-607486"
+   }
+  ],
+  "summary": "「ヒ」取自「比」右半邊。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「比」",
+    "text": "一共四筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下右半邊",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ヒ」",
+    "text": "右半邊的撇變成一橫。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "sweep",
+      "reverse": true
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "fu-kata",
+  "kana": "フ",
+  "kanji": "不",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%B5-614866"
+   }
+  ],
+  "summary": "「フ」取自「不」前兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「不」",
+    "text": "一共四筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「フ」",
+    "text": "一橫一撇連成一筆。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     },
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "he-kata",
+  "kana": "ヘ",
+  "kanji": "部",
+  "script": "katakana",
+  "disputed": true,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%B8-623662"
+   }
+  ],
+  "summary": "「ヘ」只取「部」右邊的「阝」，由它的草書變來。其他書也可能有不同說法。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「部」",
+    "text": "一共十一筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下寫快以後右邊的「阝」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ヘ」",
+    "text": "只剩一筆，和平假名「へ」幾乎一樣。"
+   }
+  ],
+  "kanjiWidth": 5,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 8,
+      "brush": "stop"
+     },
+     {
+      "stroke": 9,
+      "brush": "hook"
+     },
+     {
+      "stroke": 10,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ho-kata",
+  "kana": "ホ",
+  "kanji": "保",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%BB-626694"
+   }
+  ],
+  "summary": "「ホ」取自「保」右下角的「木」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「保」",
+    "text": "一共九筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下右下角的「木」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ホ」",
+    "text": "「木」的撇和捺縮短，和中間分開。"
+   }
+  ],
+  "kanjiWidth": 6,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 5,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 6,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 7,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第四筆",
+    "from": [
+     {
+      "stroke": 8,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 3,
+     "brush": "dot"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ma-kata",
+  "kana": "マ",
+  "kanji": "末",
+  "script": "katakana",
+  "disputed": true,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%BE-632656"
+   }
+  ],
+  "summary": "「マ」的字源有不同說法：「末」，也可能和「万」的開頭混在一起。這裡用「末」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「末」",
+    "text": "一共五筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「マ」",
+    "text": "第一橫多一個折，第二橫縮成一點。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "dot"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "mi-kata",
+  "kana": "ミ",
+  "kanji": "三",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%81%BF-636904"
+   }
+  ],
+  "summary": "「ミ」由整個「三」字變來。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「三」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "整個字",
+    "title": "每一筆都留下",
+    "text": "這個字筆畫少，整個都用上了。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ミ」",
+    "text": "三橫都斜著寫。"
+   }
+  ],
+  "kanjiWidth": 8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": []
+ },
+ {
+  "id": "mu-kata",
+  "kana": "ム",
+  "kanji": "牟",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%80-640726"
+   }
+  ],
+  "summary": "「ム」取自「牟」頭上的「厶」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「牟」",
+    "text": "一共六筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下頭上的「厶」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ム」",
+    "text": "「厶」放大，就是「ム」。"
+   }
+  ],
+  "kanjiWidth": 7,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "dot"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "me-kata",
+  "kana": "メ",
+  "kanji": "女",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%81-642651"
+   }
+  ],
+  "summary": "「メ」取自「女」交叉的兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「女」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下交叉的兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「メ」",
+    "text": "橫變成斜斜的一點，和撇交叉。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "mo-kata",
+  "kana": "モ",
+  "kanji": "毛",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%82-644757"
+   }
+  ],
+  "summary": "「モ」取自「毛」後三筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「毛」",
+    "text": "一共四筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下後三筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「モ」",
+    "text": "去掉最上面一撇，就是「モ」。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ya-kata",
+  "kana": "ヤ",
+  "kanji": "也",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%84-647430"
+   }
+  ],
+  "summary": "「ヤ」取自「也」寫快以後的前兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「也」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下寫快以後的前兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ヤ」",
+    "text": "外面的彎省掉，中間的豎變斜。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "yu-kata",
+  "kana": "ユ",
+  "kanji": "由",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%86-650032"
+   }
+  ],
+  "summary": "「ユ」取自「由」最後兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「由」",
+    "text": "一共五筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下最後兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ユ」",
+    "text": "上面一橫多一個折，下面一橫往右伸。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 4,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "yo-kata",
+  "kana": "ヨ",
+  "kanji": "与",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%88-652517"
+   }
+  ],
+  "summary": "「ヨ」由整個「与」字變來。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「与」",
+    "text": "一共三筆。"
+   },
+   {
+    "label": "整個字",
+    "title": "每一筆都留下",
+    "text": "這個字筆畫少，整個都用上了。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ヨ」",
+    "text": "三筆擺正，變成三橫一豎。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": []
+ },
+ {
+  "id": "ra-kata",
+  "kana": "ラ",
+  "kanji": "良",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%89-655372"
+   }
+  ],
+  "summary": "「ラ」取自「良」前兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「良」",
+    "text": "一共七筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ラ」",
+    "text": "上面一點變成橫，下面的折往左撇。"
+   }
+  ],
+  "kanjiWidth": 6.6,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ri-kata",
+  "kana": "リ",
+  "kanji": "利",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%8A-656986"
+   }
+  ],
+  "summary": "「リ」取自「利」右邊的「刂」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「利」",
+    "text": "一共七筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下右邊的「刂」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「リ」",
+    "text": "「刂」放大，就是「リ」。"
+   }
+  ],
+  "kanjiWidth": 6.6,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 5,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 6,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ru-kata",
+  "kana": "ル",
+  "kanji": "流",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%8B-660246"
+   }
+  ],
+  "summary": "「ル」取自「流」最後兩筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「流」",
+    "text": "一共十筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下最後兩筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ル」",
+    "text": "一撇，再一豎往右上挑。"
+   }
+  ],
+  "kanjiWidth": 5.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 8,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "sweep"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 9,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "hook"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 7,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "re-kata",
+  "kana": "レ",
+  "kanji": "礼",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%8C-660780"
+   }
+  ],
+  "summary": "「レ」取自「礼」右邊的「乚」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「礼」",
+    "text": "一共五筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下右邊的「乚」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「レ」",
+    "text": "只剩一筆，往右上挑。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 4,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "ro-kata",
+  "kana": "ロ",
+  "kanji": "呂",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%8D-662356"
+   }
+  ],
+  "summary": "「ロ」取自「呂」上面的「口」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「呂」",
+    "text": "一共七筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下上面的「口」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ロ」",
+    "text": "半個「呂」，就是「ロ」。"
+   }
+  ],
+  "kanjiWidth": 6.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 5,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "wa-kata",
+  "kana": "ワ",
+  "kanji": "和",
+  "script": "katakana",
+  "disputed": true,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%8F-664176"
+   }
+  ],
+  "summary": "「ワ」的字源有不同說法：「和」的右邊，或是車輪形狀的記號「○」。這裡用「和」。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「和」",
+    "text": "一共八筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下寫快以後右邊的「口」",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ワ」",
+    "text": "「口」的右邊和底連成一筆，往左下撇。"
+   }
+  ],
+  "kanjiWidth": 6.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 5,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 6,
+      "brush": "hook"
+     },
+     {
+      "stroke": 7,
+      "brush": "stop",
+      "reverse": true
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 0,
+    "brush": "stop"
+   },
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 2,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "wo-kata",
+  "kana": "ヲ",
+  "kanji": "乎",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%92-666108"
+   }
+  ],
+  "summary": "「ヲ」取自「乎」前三筆。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「乎」",
+    "text": "一共五筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下前三筆",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ヲ」",
+    "text": "前兩筆變成兩橫，第三筆拉長往左下撇。"
+   }
+  ],
+  "kanjiWidth": 7.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "sweep",
+      "reverse": true
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "dot"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "sweep"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   }
+  ]
+ },
+ {
+  "id": "wi-kata",
+  "kana": "ヰ",
+  "kanji": "井",
+  "script": "katakana",
+  "disputed": false,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%90-666105"
+   }
+  ],
+  "summary": "「ヰ」由整個「井」字變來。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「井」",
+    "text": "一共四筆。"
+   },
+   {
+    "label": "整個字",
+    "title": "每一筆都留下",
+    "text": "這個字筆畫少，整個都用上了。"
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ヰ」",
+    "text": "左邊的撇縮短，夾在兩橫中間。"
+   }
+  ],
+  "kanjiWidth": 7.8,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 2,
+      "brush": "sweep"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 1,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第四筆",
+    "from": [
+     {
+      "stroke": 3,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 3,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": []
+ },
+ {
+  "id": "we-kata",
+  "kana": "ヱ",
+  "kanji": "恵",
+  "script": "katakana",
+  "disputed": true,
+  "sources": [
+   {
+    "name": "デジタル大辞泉、精選版 日本国語大辞典、日本大百科全書（コトバンク）",
+    "url": "https://kotobank.jp/word/%E3%82%91-666106"
+   }
+  ],
+  "summary": "「ヱ」可能由「恵」的草書變來，辭典也沒有完全確定。",
+  "stages": [
+   {
+    "label": "漢字",
+    "title": "漢字「恵」",
+    "text": "一共十筆。"
+   },
+   {
+    "label": "取一部分",
+    "title": "只留下寫快以後的骨架",
+    "text": "其餘的筆畫淡出，紅色的就是被取用的部分。",
+    "schematic": true
+   },
+   {
+    "label": "假名",
+    "title": "片假名「ヱ」",
+    "text": "只剩一個折、一短豎、一長橫。"
+   }
+  ],
+  "kanjiWidth": 5.4,
+  "kanaWidth": 9,
+  "tracks": [
+   {
+    "label": "第一筆",
+    "from": [
+     {
+      "stroke": 0,
+      "brush": "stop"
+     },
+     {
+      "stroke": 2,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 0,
+     "brush": "hook"
+    }
+   },
+   {
+    "label": "第二筆",
+    "from": [
+     {
+      "stroke": 5,
+      "brush": "stop"
+     }
+    ],
+    "to": {
+     "stroke": 1,
+     "brush": "stop"
+    }
+   },
+   {
+    "label": "第三筆",
+    "from": [
+     {
+      "stroke": 7,
+      "brush": "hook"
+     }
+    ],
+    "to": {
+     "stroke": 2,
+     "brush": "stop"
+    }
+   }
+  ],
+  "fade": [
+   {
+    "stroke": 1,
+    "brush": "stop"
+   },
+   {
+    "stroke": 3,
+    "brush": "stop"
+   },
+   {
+    "stroke": 4,
+    "brush": "stop"
+   },
+   {
+    "stroke": 6,
+    "brush": "stop"
+   },
+   {
+    "stroke": 8,
+    "brush": "stop"
+   },
+   {
+    "stroke": 9,
     "brush": "stop"
    }
   ]

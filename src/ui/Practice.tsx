@@ -1,19 +1,20 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
-import { KANA, kanaByChar, kanaById, LESSONS, sound as soundKey, type Kana } from '../lib/content'
+import { audioOf, KANA, kanaByChar, kanaById, LESSONS, partner, sound as soundKey, type Kana } from '../lib/content'
 import { buildDrill } from '../lib/drill'
+import { score, uid } from '../lib/score'
 import { isCorrect, normalize, romaji, tokens } from '../lib/romaji'
 import { buildSession, itemOf, options, planToday, quickTest, requeue, skipTest, writeDrill, type Step } from '../lib/session'
-import { grade, gradeWrite, isDue, schedule, showRomaji, usualTime, type Mode, type Skill } from '../lib/srs'
+import { schedule, showRomaji, type Mode, type Skill } from '../lib/srs'
 import { play, preload } from '../lib/sound'
 import type { Store } from '../lib/store'
 import { useStore } from './app'
+import { Game } from './Game'
 import { Icon } from './icons'
 import { Write } from './Write'
 
-const PHASE = { review: '複習', write: '寫字', new: '新字', quiz: '快速測驗', drill: '專練', skip: '跳級測試' }
+const PHASE = { review: '複習', write: '寫字', new: '新字', quiz: '快速測驗', drill: '專練', skip: '跳級測試', game: '小遊戲' }
 const glyphClass = (t: string) => `glyph ${t.length > 4 ? 'longer' : t.length > 2 ? 'long' : t.length > 1 ? 'duo' : ''}`
-const uid = () => (crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`)
-const soundOf = (s: Step): readonly [string, string] => (s.type === 'word' ? ([`w-${s.word.id}`, s.word.written] as const) : ([`k-${s.kana.id}`, s.kana.kana] as const))
+const soundOf = (s: Exclude<Step, { type: 'game' }>): readonly [string, string] => (s.type === 'word' ? ([`w-${s.word.id}`, s.word.written] as const) : ([audioOf(s.kana), s.kana.kana] as const))
 
 /** 只算畫面看得見的時間：中途切出去回訊息，不會被當成想很久。 */
 function useTimer(key: unknown) {
@@ -56,20 +57,18 @@ export function Practice({ kind, arg }: { kind: string; arg?: string }) {
   const introduced = useRef(new Set(KANA.filter((k) => store.cards.has(`${k.id}:read`)).map((k) => k.id)))
   const step = queue[0], total = turn + queue.length
 
-  useEffect(() => { preload(first.map((s) => soundOf(s)[0])); if (!store.meta.started) store.setMeta({ started: Date.now() }) }, [])
+  useEffect(() => { preload(first.flatMap((s) => (s.type === 'game' ? [] : [soundOf(s)[0]]))); if (!store.meta.started) store.setMeta({ started: Date.now() }) }, [])
   useEffect(() => { if (!step && first.length && kind === 'today') store.setMeta({ lastDone: Date.now() }) }, [!step])
 
   const next = (again = false) => {
     if (step.type === 'intro') introduced.current.add(step.kana.id)
     setQueue(again && kind !== 'skip' ? requeue(queue.slice(1), step) : queue.slice(1)); setTurn(turn + 1); scrollTo(0, 0)
   }
-  /** 每個字每種能力，一次練習只有第一次作答影響排程；之後的重考只留紀錄。 */
   const answer = (ok: boolean, rt: number, picked?: string, clean = true) => {
-    if (step.type === 'intro') return
+    if (step.type === 'intro' || step.type === 'game') return
     const now = Date.now(), st = stats.current
     const [item, skill, mode]: [string, Skill, Mode] = step.type === 'word' ? [`w:${step.word.id}`, 'read', 'word'] : step.type === 'write' ? [step.kana.id, 'write', 'write'] : [itemOf(step.kana), step.skill, step.mode]
     st.n++; if (ok) st.ok++; else st.miss.set(item, step.type === 'word' ? step.word.kana : step.kana.kana)
-    const id = `${item}:${skill}`, prev = store.cards.get(id)
     if (kind === 'skip') {
       store.record({ id: uid(), item, skill, mode, ok, rt, at: now, picked })
       const left = exam.current.get(item)
@@ -80,12 +79,7 @@ export function Practice({ kind, arg }: { kind: string; arg?: string }) {
       } else if (left) exam.current.set(item, left - 1)
       return
     }
-    const fromPlan = step.type !== 'word' && !step.retry && !scored.current.has(id)
-    // 考到還沒到期的字：答對不提前加長間隔，答錯才重新安排。寫字只排清音
-    const count = fromPlan && (!ok || !prev || isDue(prev, now)) && (step.type !== 'write' || step.kana.kind === 'seion')
-    const rating = step.type === 'write' ? gradeWrite(ok, clean) : grade(ok, rt, usualTime(store.logs, mode), !prev)
-    if (fromPlan) scored.current.add(id)
-    store.record({ id: uid(), item, skill, mode, ok, rt, at: now, picked, ...(count && { rating }) }, count ? schedule(prev, item, skill, rating, now) : undefined)
+    score(store, scored.current, { item, skill, mode, ok, rt, picked, clean, logOnly: step.type === 'word' || step.retry || (step.type === 'write' && step.kana.kind !== 'seion') }, now)
   }
 
   if (!step) return <Done empty={!first.length} st={stats.current} kind={kind} passed={passed.current} />
@@ -97,7 +91,7 @@ export function Practice({ kind, arg }: { kind: string; arg?: string }) {
         <div class="bar" role="progressbar" aria-label="練習進度" aria-valuemin={0} aria-valuemax={total} aria-valuenow={turn}><i style={{ width: `${(turn / total) * 100}%` }} /></div>
         <span class="soft">{label}</span>
       </header>
-      {step.type === 'intro' ? <Intro key={turn} k={step.kana} next={next} />
+      {step.type === 'game' ? <Game key={turn} fresh={step.fresh} end={() => next()} /> : step.type === 'intro' ? <Intro key={turn} k={step.kana} next={next} />
         : step.type === 'write' ? <Writing key={turn} step={step} answer={answer} next={next} />
         : step.type === 'word' || step.mode === 'flash' ? <Flash key={turn} step={step} answer={answer} next={next} />
           : step.mode === 'type' ? <Typing key={turn} k={step.kana} exam={kind === 'skip'} answer={answer} next={next} />
@@ -122,7 +116,7 @@ function useKeys(map: Record<string, () => void>) {
 
 function Intro({ k, next }: { k: Kana; next: () => void }) {
   const [open, setOpen] = useState(false)
-  const reveal = () => { setOpen(true); play(`k-${k.id}`, k.kana) }
+  const reveal = () => { setOpen(true); play(audioOf(k), k.kana) }
   const go = open ? next : reveal
   useKeys({ ' ': go, Enter: go })
   return (
@@ -132,7 +126,8 @@ function Intro({ k, next }: { k: Kana; next: () => void }) {
         {open ? (
           <div class="back">
             <p class="romaji">{k.romaji}</p>
-            {k.pair ? <div class="compare"><SoundButton s={[`k-${k.id}`, k.kana]} text={`${k.kana} ${k.zh}`} /><SoundButton s={[`k-${k.id}-x`, k.pair.kana]} text={`${k.pair.kana} ${k.pair.zh}`} /></div> : <SoundButton s={[`k-${k.id}`, k.kana]} />}
+            {k.script === 'katakana' && partner(k) && <p>平假名是 <span lang="ja" class="twin">{partner(k)!.kana}</span></p>}
+            {k.pair ? <div class="compare"><SoundButton s={[audioOf(k), k.kana]} text={`${k.kana} ${k.zh}`} /><SoundButton s={[`k-${k.id}-x`, k.pair.kana]} text={`${k.pair.kana} ${k.pair.zh}`} /></div> : <SoundButton s={[audioOf(k), k.kana]} />}
             <p>{k.mnemonic}</p>
             {k.usage && <p>{k.usage}</p>}
             {k.readingNote && <p class="soft">「{k.origin}」粵語 {k.jyutping}、國語 {k.pinyin}。{k.readingNote}</p>}
@@ -152,9 +147,10 @@ function Writing({ step, answer, next }: AskProps & { step: Extract<Step, { type
 /** 新字先猜再看：清音從漢字猜，濁音和拗音從學過的字猜，促音和長音跟短的那個詞比。 */
 function Clue({ k }: { k: Kana }) {
   const J = ({ c }: { c: string }) => <span lang="ja">{c}</span>, base = k.base && kanaById.get(k.base)!
-  if (k.pair) return <p class="ask">「<J c={k.pair.kana} />」讀 {k.pair.romaji}。<br />{k.kind === 'sokuon' ? <>中間多了小「<J c="っ" />」，</> : '多了一個拉長的音，'}猜猜怎麼讀？</p>
+  if (k.pair) return <p class="ask">「<J c={k.pair.kana} />」讀 {k.pair.romaji}。<br />{k.kind === 'sokuon' ? <>中間多了小「<J c={k.script === 'katakana' ? 'ッ' : 'っ'} />」，</> : '多了一個拉長的音，'}猜猜怎麼讀？</p>
   if (k.kind === 'yoon' && base) return <p class="ask"><J c={base.kana} />（{base.romaji}）加上小的「<J c={k.kana[1]} />」。<br />猜猜怎麼讀？</p>
   if (base) return <p class="ask"><J c={base.kana} />（{base.romaji}）{k.kind === 'handakuon' ? '加上小圈' : '加上兩點'}。<br />猜猜怎麼讀？</p>
+  if (k.script === 'katakana') return <p class="ask">{k.origin ? <>它取自漢字「<J c={k.origin} />」。</> : '它可能是一個記號變來的。'}<br />想想是哪個平假名的音？</p>
   return <p class="ask">它是從漢字「<J c={k.origin!} />」變來的。<br />猜猜怎麼讀？</p>
 }
 
@@ -164,7 +160,7 @@ function Flash({ step, answer, next }: AskProps & { step: Extract<Step, { type: 
   const store = useStore(), time = useTimer(0), rt = useRef(0), done = useRef(false)
   const [open, setOpen] = useState(false), [dx, setDx] = useState(0), from = useRef<{ x: number; y: number } | null>(null)
   const s = soundOf(step), word = step.type === 'word' ? step.word : null, kana = word ? word.kana : (step as any).kana.kana as string
-  const [hint, setHint] = useState(() => step.type === 'ask' ? showRomaji(store.cards.get(`${itemOf(step.kana)}:read`)) : tokens(kana).some((c) => c !== 'っ' && showRomaji(store.cards.get(`${kanaByChar.get(c)?.id}:read`))))
+  const [hint, setHint] = useState(() => step.type === 'ask' ? showRomaji(store.cards.get(`${itemOf(step.kana)}:read`)) : tokens(kana).some((c) => !'っッー'.includes(c) && showRomaji(store.cards.get(`${kanaByChar.get(c)?.id}:read`))))
   const meaning = word ?? (step.type === 'ask' && step.kana.written ? step.kana : null)
   const reveal = () => { if (open) return; rt.current = time(); setOpen(true); play(...s) }
   const judge = (ok: boolean) => { if (!open || done.current) return; done.current = true; answer(ok, rt.current); next(!ok) }
@@ -201,7 +197,7 @@ function Result({ k, picked, next }: { k: Kana; picked?: Kana; next: () => void 
     <div class="result" role="status">
       <p>正確答案是 <b lang="ja">{k.kana}</b> <b>{k.romaji}</b>。{picked && <>你選的是 <span lang="ja">{picked.kana}</span> {picked.romaji}。</>}</p>
       <p>{tip ?? k.mnemonic}</p>
-      <div class="two"><SoundButton s={[`k-${k.id}`, k.kana]} /><button class="main" onClick={next}>繼續</button></div>
+      <div class="two"><SoundButton s={[audioOf(k), k.kana]} /><button class="main" onClick={next}>繼續</button></div>
     </div>
   )
 }
@@ -209,7 +205,7 @@ function Result({ k, picked, next }: { k: Kana; picked?: Kana; next: () => void 
 function Choice({ k, listen, known, among, exam, answer, next }: AskProps & { k: Kana; listen: boolean; known: Set<string>; among?: Kana[]; exam: boolean }) {
   const store = useStore(), time = useTimer(0), list = useMemo(() => options(k, known, store.logs, Math.random, 4, among), [])
   const [picked, setPicked] = useState<Kana | null>(null), [unsure, setUnsure] = useState(false), [blocked, setBlocked] = useState(false), timer = useRef(0)
-  const s = [`k-${k.id}`, k.kana] as const
+  const s = [audioOf(k), k.kana] as const
   useEffect(() => { if (listen) play(...s).then((ok) => setBlocked(!ok)); return () => clearTimeout(timer.current) }, [])
   const giveUp = () => { answer(false, time()); setUnsure(true); if (!listen) play(...s) }
   const choose = (o: Kana) => {
@@ -248,13 +244,13 @@ function Choice({ k, listen, known, among, exam, answer, next }: AskProps & { k:
 function Typing({ k, exam, answer, next }: AskProps & { k: Kana; exam: boolean }) {
   const time = useTimer(0), [text, setText] = useState(''), [res, setRes] = useState<null | boolean>(null), input = useRef<HTMLInputElement>(null), timer = useRef(0)
   useEffect(() => { input.current?.focus(); return () => clearTimeout(timer.current) }, [])
-  const typed = () => KANA.find((x) => !x.pair && soundKey(x) !== soundKey(k) && isCorrect(x.kana, text)), wrong = res === false ? typed() : undefined
+  const typed = () => KANA.find((x) => !x.pair && x.script === k.script && soundKey(x) !== soundKey(k) && isCorrect(x.kana, text)), wrong = res === false ? typed() : undefined
   const submit = (e: Event) => {
     e.preventDefault()
     if (res !== null || !normalize(text)) return
     const ok = isCorrect(k.kana, text)
     answer(ok, time(), ok ? undefined : typed()?.id)
-    setRes(ok); play(`k-${k.id}`, k.kana); input.current?.blur()
+    setRes(ok); play(audioOf(k), k.kana); input.current?.blur()
     if (ok) timer.current = window.setTimeout(() => next(), 900)
   }
   return (
@@ -263,7 +259,7 @@ function Typing({ k, exam, answer, next }: AskProps & { k: Kana; exam: boolean }
       <form class="actions" onSubmit={submit}>
         <input id="answer" ref={input} class={res === null ? '' : res ? 'right' : 'wrong'} value={text} readOnly={res !== null} onInput={(e) => setText(e.currentTarget.value)}
           autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck={false} enterkeyhint="done" aria-label="羅馬音" />
-        {res === null ? <><button class="main">確定</button>{exam && <button type="button" onClick={() => { answer(false, time()); setRes(false); play(`k-${k.id}`, k.kana) }}>這個還不會</button>}</> : res ? <p class="good"><Icon name="ok" /> 對了</p> : <Result k={k} picked={wrong} next={() => next(true)} />}
+        {res === null ? <><button class="main">確定</button>{exam && <button type="button" onClick={() => { answer(false, time()); setRes(false); play(audioOf(k), k.kana) }}>這個還不會</button>}</> : res ? <p class="good"><Icon name="ok" /> 對了</p> : <Result k={k} picked={wrong} next={() => next(true)} />}
       </form>
     </>
   )
