@@ -1,11 +1,12 @@
+import type { Theme } from './theme'
 import { gives, has, KANA, kanaByChar, kanaById, sound, wordsUsing, type Kana, type Lesson, type Word } from './content'
 import { dayOf, isDue, recall, type Log, type Mode, type Progress, type Skill } from './srs'
 
 export const REVIEW_CAP = 40
 /** 每天最多學寫幾個字；複習已經很多的那天不加。 */
 export const WRITE_NEW = 3, WRITE_ROOM = 25
-export interface Settings { newPerDay: number; answer: 'choice' | 'type'; write: boolean }
-export const DEFAULTS: Settings = { newPerDay: 5, answer: 'choice', write: true }
+export interface Settings { newPerDay: number; answer: 'choice' | 'type'; write: boolean; theme: Theme }
+export const DEFAULTS: Settings = { newPerDay: 5, answer: 'choice', write: true, theme: 'auto' }
 export type Step =
   | { type: 'intro'; kana: Kana }
   | { type: 'ask'; phase: Phase; kana: Kana; skill: Skill; mode: Mode; retry?: boolean; among?: Kana[] }

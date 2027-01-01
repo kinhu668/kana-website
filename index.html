@@ -5,8 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>每日五十音</title>
 <meta name="description" content="給中文母語者的日語五十音練習：從漢字字源認識假名，每天幾分鐘。">
-<meta name="theme-color" content="#e9ecea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#15191b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e9ecea">
+<script>
+// 規則和 src/lib/theme.ts 一樣；放在最前面，晚上打開才不會先閃白
+(function () {
+  var t = 'auto', h = new Date().getHours()
+  try { t = localStorage.getItem('kana-theme') || t } catch (e) {}
+  var dark = t === 'dark' || (t !== 'light' && (h >= 19 || h < 7 || matchMedia('(prefers-color-scheme: dark)').matches))
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+})()
+</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="五十音">
 <link rel="manifest" href="manifest.webmanifest">

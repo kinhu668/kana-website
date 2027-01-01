@@ -1,3 +1,4 @@
+import { THEME_EVENT } from '../lib/theme'
 import type { ComponentChildren } from 'preact'
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
 import { BrushRenderer, type Palette } from '../lib/brush'
@@ -43,10 +44,9 @@ function Paper({ frame, label, children }: { frame: Frame; label: string; childr
     const el = box.current!, r = (brush.current = new BrushRenderer(cv.current!, palette(el)))
     const fit = () => { r.resize(Math.round(el.clientWidth * Math.min(2, devicePixelRatio || 1))); r.draw(latest.current) }
     const ro = new ResizeObserver(fit); ro.observe(el); fit()
-    const dark = matchMedia('(prefers-color-scheme: dark)')
     const recolor = () => { r.setPalette(palette(el)); r.draw(latest.current) }
-    dark.addEventListener('change', recolor)
-    return () => { ro.disconnect(); dark.removeEventListener('change', recolor) }
+    addEventListener(THEME_EVENT, recolor)
+    return () => { ro.disconnect(); removeEventListener(THEME_EVENT, recolor) }
   }, [])
   useEffect(() => brush.current?.draw(frame), [frame])
   return (

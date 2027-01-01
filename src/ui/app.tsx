@@ -1,6 +1,7 @@
 import { createContext } from 'preact'
-import { useContext, useEffect, useReducer, useState } from 'preact/hooks'
+import { useContext, useEffect, useLayoutEffect, useReducer, useState } from 'preact/hooks'
 import type { Store } from '../lib/store'
+import { applyTheme } from '../lib/theme'
 import { Detail } from './Detail'
 import { Drill, Skip } from './Drill'
 import { GamePage } from './Game'
@@ -21,7 +22,8 @@ const TABS = [{ to: '', icon: 'today', t: '今日' }, { to: 'drill', icon: 'dril
 
 export function App() {
   const [route, setRoute] = useState(path)
-  const store = useStore()
+  const store = useStore(), theme = store.meta.settings.theme
+  useLayoutEffect(() => applyTheme(theme), [theme])
   useEffect(() => {
     const f = () => { setRoute(path()); scrollTo(0, 0) }
     addEventListener('hashchange', f); return () => removeEventListener('hashchange', f)

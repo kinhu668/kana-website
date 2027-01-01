@@ -1,9 +1,11 @@
-import { useState } from 'preact/hooks'
+import { useEffect, useState } from 'preact/hooks'
 import { minutes, planToday } from '../lib/session'
 import { dayOf } from '../lib/srs'
+import { darkNow, flipped, THEME_EVENT } from '../lib/theme'
 import { unlock } from '../lib/sound'
 import { KANA, kanaById, type Script } from '../lib/content'
 import { useStore } from './app'
+import { Icon } from './icons'
 import { Grid, Legend, ScriptTabs, sections } from './Table'
 
 const isIos = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
@@ -11,6 +13,11 @@ export const installed = () => matchMedia('(display-mode: standalone)').matches 
 
 const show5 = (fresh: unknown[]) => (fresh.length ? 8 : 5)
 
+function ThemeButton() {
+  const store = useStore(), [dark, setDark] = useState(darkNow)
+  useEffect(() => { const f = () => setDark(darkNow()); f(); addEventListener(THEME_EVENT, f); return () => removeEventListener(THEME_EVENT, f) }, [])
+  return <button onClick={() => store.setMeta({ settings: { ...store.meta.settings, theme: flipped() } })}><Icon name={dark ? 'sun' : 'moon'} size={20} />{dark ? '白天' : '黑夜'}</button>
+}
 export function Home() {
   const store = useStore(), { cards, meta } = store, now = Date.now()
   const plan = planToday(cards, meta.settings, now), todo = plan.reviews.length + plan.fresh.length + plan.writes.length
@@ -23,7 +30,7 @@ export function Home() {
   return (
     <>
       <section class="today">
-        <h1>今日任務</h1>
+        <header><h1>今日任務</h1><ThemeButton /></header>
         {todo > 0 ? (
           <>
             <p class={`chars ${show.some((k) => k.kana.length > 1) ? 'small' : ''}`} lang="ja">{show.map((k) => <span key={k.id}>{k.kana}</span>)}</p>

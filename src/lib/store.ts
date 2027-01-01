@@ -80,7 +80,7 @@ export function fromFile(text: string): Snapshot {
 export function cleanMeta(m: any): Partial<Meta> {
   const s = m?.settings, n = (v: unknown) => (Number.isFinite(v) ? (v as number) : 0)
   return {
-    settings: { newPerDay: [3, 5, 8].includes(s?.newPerDay) ? s.newPerDay : DEFAULTS.newPerDay, answer: s?.answer === 'type' ? 'type' : 'choice', write: s?.write !== false },
+    settings: { newPerDay: [3, 5, 8].includes(s?.newPerDay) ? s.newPerDay : DEFAULTS.newPerDay, answer: s?.answer === 'type' ? 'type' : 'choice', write: s?.write !== false, theme: ['light', 'dark'].includes(s?.theme) ? s.theme : 'auto' },
     lastBackup: n(m?.lastBackup), started: n(m?.started), lastDone: n(m?.lastDone), hideInstall: m?.hideInstall === true,
     best: { fast: n(m?.best?.fast), fall: n(m?.best?.fall), match: n(m?.best?.match) },
   }

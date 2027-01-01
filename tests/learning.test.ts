@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
-import { existsSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { audioOf, evolutionOf, gives, glyphs, KANA, kanaByChar, kanaById, LESSONS, partner, WORDS, wordsFor, wordsLater, wordsUsing, type Kana } from '../src/lib/content'
 import { buildDrill, groups } from '../src/lib/drill'
 import { dealMatch, drawer, fallSeconds, gameOfDay, matchable, playable, spawnSeconds } from '../src/lib/games'
@@ -8,6 +8,7 @@ import { score } from '../src/lib/score'
 import { isCorrect, romaji } from '../src/lib/romaji'
 import { buildSession, DEFAULTS, minutes, options, planToday, quickTest, requeue, REVIEW_CAP, skipTest, type Step } from '../src/lib/session'
 import { dayOf, grade, isDue, level, schedule, usualTime, type Log, type Progress, type Skill } from '../src/lib/srs'
+import { flipped, isDark } from '../src/lib/theme'
 import { cleanMeta, fromFile, indexedDb, merge, Store, toFile } from '../src/lib/store'
 
 const NOW = new Date(2027, 0, 10, 20).getTime(), DAY = 86400000
@@ -100,7 +101,7 @@ describe('今日任務', () => {
 describe('進度保存', () => {
   it('寫進去、重開還在；匯出再匯入到另一台一樣', async () => {
     const s = new Store(await indexedDb('t1')); await s.init()
-    await s.record(log({ id: 'x' }), schedule(undefined, 'a', 'read', 3, NOW)); await s.setMeta({ settings: { newPerDay: 3, answer: 'type', write: false } })
+    await s.record(log({ id: 'x' }), schedule(undefined, 'a', 'read', 3, NOW)); await s.setMeta({ settings: { newPerDay: 3, answer: 'type', write: false, theme: 'dark' } })
     const again = new Store(await indexedDb('t1')); await again.init()
     expect(again.cards.get('a:read')?.reps).toBe(1); expect(again.meta.settings.newPerDay).toBe(3)
     const other = new Store(await indexedDb('t2')); await other.init()
@@ -223,6 +224,25 @@ describe('三個月的負擔', () => {
 it('手機時間倒退也不會出錯', () => {
   const p = schedule(undefined, 'a', 'read', 3, NOW + 15 * DAY)
   for (const r of [1, 3] as const) { const q = schedule(p, 'a', 'read', r, NOW); expect(q.last).toBe(NOW + 15 * DAY); expect(q.due).toBeGreaterThan(q.last) }
+})
+describe('白天和黑夜', () => {
+  it('自動：晚上七點到早上七點，或手機是深色', () => {
+    expect([6, 7, 18, 19, 0].map((h) => isDark('auto', h, false))).toEqual([true, false, false, true, true])
+    expect(isDark('auto', 12, true)).toBe(true); expect(isDark('light', 23, true)).toBe(false); expect(isDark('dark', 12, false)).toBe(true)
+  })
+  it('index.html 開頭的小程式規則相同', () => {
+    const code = readFileSync('index.html', 'utf8').match(/<script>([\s\S]*?)<\/script>/)![1]
+    for (const t of [null, 'auto', 'light', 'dark'] as const) for (const sys of [true, false]) for (let h = 0; h < 24; h++) {
+      const document = { documentElement: { dataset: {} as { theme?: string } } }
+      new Function('document', 'localStorage', 'matchMedia', 'Date', code)(document, { getItem: () => t }, () => ({ matches: sys }), class { getHours() { return h } })
+      expect(document.documentElement.dataset.theme).toBe(isDark(t ?? 'auto', h, sys) ? 'dark' : 'light')
+    }
+  })
+  it('按鈕一定換成另一種；和自動一樣時回到自動', () => {
+    for (const d of [true, false]) for (const a of [true, false]) { const t = flipped(d, a); expect(t === 'auto' ? a : t === 'dark').toBe(!d) }
+    expect(flipped(false, true)).toBe('auto'); expect(flipped(true, true)).toBe('light')
+  })
+  it('舊備份沒有這項設定就是自動', () => expect(cleanMeta({ settings: { newPerDay: 3 } }).settings!.theme).toBe('auto'))
 })
 describe('小遊戲', () => {
   const some = (ids: string[]) => learn(ids, NOW), hira = KANA.filter((k) => k.script === 'hiragana' && !k.pair).map((k) => k.id), both = [...hira, ...hira.map((i) => `kt-${i}`)]

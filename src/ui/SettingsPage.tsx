@@ -34,6 +34,9 @@ export function SettingsPage() {
     <div class="settings">
       <h1>設定</h1>
       <section>
+        <h2>畫面顏色</h2>
+        <Pick name="畫面顏色" value={settings.theme} list={[['auto', '自動'], ['light', '白天'], ['dark', '黑夜']]} on={(v) => set({ theme: v })} />
+        <p class="soft">自動：晚上 7 點到早上 7 點用黑夜；手機開了深色模式時也用黑夜。</p>
         <h2>每天學幾個新字</h2>
         <Pick name="每天新字" value={settings.newPerDay} list={[[3, '3 個'], [5, '5 個'], [8, '8 個']]} on={(v) => set({ newPerDay: v })} />
         <h2>看字認音怎麼答</h2>
